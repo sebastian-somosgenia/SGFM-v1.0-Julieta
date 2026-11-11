@@ -31,6 +31,6 @@ Somos Genia ofrece por separado manuales, material explicativo y versiones a med
 
 ## Cita
 
-DOI: [PEGAR DOI DE ZENODO]
+Martinez, S. (2026). Somos Genia Framework Modular V1.0 - Julieta (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.24057863
 
 Copyright (c) 2026 Sebastián Martínez, bajo el nombre Somos Genia
