@@ -14,16 +14,16 @@ We approach AI generation as a scientific process. Every visual asset is the res
 
 You can explore our documented **Case Studies** to see the framework applied across different models (Stable Diffusion, Flux, Midjourney, etc.):
 
-*   **[Study 01: Motion Capture & Lighting](./studies/01_mocap_studio)** - Precision in complex lighting and material textures.
-*   **[Study 02: Architectural Evolution](./studies/02_architecture_evolution)** - From empty space to full environment, controlling every layer.
-*   **[Study 03: 3D Editorial Economy](./studies/03_3d_economy)** - Micro-detailing and corporate 3D rendering.
+*   **[Study 01: Motion Capture & Lighting](./studies/motion_capture)** - Precision in complex lighting and material textures.
+*   **[Study 02: Architectural Evolution](./studies/architecture)** - From empty space to full environment, controlling every layer.
+*   **[Study 03: 3D Editorial Economy](./studies/3d_commercial)** - Micro-detailing and corporate 3D rendering.
 
 *(Note: This repository is constantly updated as we test new models and checkpoints).*
 
 ## 🖼️ Showcase
 | Motion Capture | Architectural Visualization | 3D Editorial |
 | :---: | :---: | :---: |
-| ![Mocap](URL_A_TU_IMAGEN_MOCAP) | ![Arch](URL_A_TU_IMAGEN_ARQUITECTURA) | ![3D](URL_A_TU_IMAGEN_ECONOMIA) |
+| ![Mocap](studies/motion_capture/motion_001.jpg) | ![Arch](/studies/architecture/living_001.jpg) | ![3D](studies/3d_commercial/3d_001.jpg) |
 
 ## 📖 Framework Overview (M0-M6)
 The framework replaces randomness with a **7-layer modular system**:
