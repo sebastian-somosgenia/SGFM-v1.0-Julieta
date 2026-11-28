@@ -1,41 +1,73 @@
-# SGFM v1.0 – Julieta Framework
+# SGFM v1.0 - Julieta Framework
 ### The End of Stochasticity in AI Image Generation
+
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24057863.svg)](https://doi.org/10.5281/zenodo.24057863)
 
 > *"The beauty that is exhibited lives and dies fleetingly; the one that is truly born is beautiful forever."* — Unknown Poet.
 
-The **SGFM Julieta Framework** replaces randomness with a **7-module technical structure (M0-M6)**. We don't just generate images; we engineer the exact moment of light.
+The **SGFM Julieta Framework** replaces randomness with a **7-module technical structure (M0-M6)**. We treat AI as a probabilistic calculation machine. We don't just generate images; we engineer the exact moment of light.
+
+---
 
 ## 🏆 The Ultimate Proof: "El Obelisco" (20,000-Word Stress Test)
 We pushed the limits of the AI's context window with a massive **20,000-word prompt** describing the Obelisco filled with hundreds of unique micro-scenes. Result: **Zero hallucination. 100% Cache Adherence.**
 
 <div align="center">
-  <a href="./assets/proyectos/obelisco"><img src="assets/proyectos/obelisco/obelisco-001.jpg" width="600"></a>
+  <a href="./assets/proyectos/obelisco">
+    <img src="assets/proyectos/obelisco/obelisco-001.jpg" width="600">
+  </a>
   <br>
   <i>Click the image to explore the 20k Prompt Project</i>
 </div>
 
 ---
 
-## 🎬 Full Production Projects (Video & Iteration)
-These folders contain complete projects with video tests, action sequences, and multi-scene iterations.
-*   🥷 **[Samurai](./assets/proyectos/samurai)** - Armor, cultural accuracy, and combat motion.
-*   ⚔️ **[Guerrero](./assets/proyectos/guerrero)** - Combat poses, lighting, and armor textures.
-*   🤖 **[Robots](./assets/proyectos/robots)** - Hard surface modeling, metallic reflections, and LED lighting.
-*   🎥 **[Naranja y Connie](./assets/proyectos/naranja%20y%20connie)** - Stylized animation and character interactions.
-*   🎭 **[Motion Capture](./casos-de-estudio/mocion)** - VFX, Mocap suits, and anatomical integrity.
+## 🖼️ The Gallery: Engine-Agnostic Projects
 
-## 🖼️ Versatility Showcase (Static Tests)
-These folders demonstrate the framework's adaptability across different subjects and environments.
-*   👨‍🚀 **[Astronauta](./assets/proyectos/astronauta)** - Sci-fi environments and spacesuit textures.
-*   🐈 **[Gatos](./assets/proyectos/gatos)** - Feline anatomy, fur micro-details, and dramatic lighting.
-*   🏔️ **[Montañas](./assets/proyectos/montañas)** - Landscapes, atmospheric perspective, and god rays.
+### Characters & Creatures
+*   🥷 **[Samurai](./assets/proyectos/samurai)** - Armor textures, motion, and cultural accuracy.
+*   ⚔️ **[Guerrero](./assets/proyectos/guerrero)** - Combat poses and dynamic lighting.
+*   🤖 **[Robots](./assets/proyectos/robots)** - Hard surface modeling and LED reflections.
 
-## 🛠️ Technical Case Studies (R&D)
-Step-by-step breakdowns of industrial and architectural precision.
-*   ⚙️ **[Motor (Blueprint)](./casos-de-estudio/motor)** - Exploded views, BOMs, and engineering schematics.
-*   🧃 **[Licuadora (Datasheet)](./casos-de-estudio/licuadora)** - Product design, material specs, and technical renders.
-*   🏛️ **[Arquitectura (Interiors)](./casos-de-estudio/architecture)** - High-end interior visualization (Iteration process kept private for v2.0).
-*   🦍 **[Gorila](./casos-de-estudio/gorila)** - Hyperrealistic animal textures and skin pores.
+<div align="center">
+  <a href="./assets/proyectos/samurai">
+    <img src="assets/proyectos/samurai/samurai-001.webp" width="300">
+  </a>
+</div>
+
+### Sci-Fi & Environments
+*   👨‍🚀 **[Astronauta](./assets/proyectos/astronauta)** - Spacesuit materials and sci-fi lighting.
+*   🏔️ **[Montanas](./assets/proyectos/montanas)** - Landscapes and atmospheric perspective.
+*   🦊 **[Naranja y Connie](./assets/proyectos/naranja-y-connie)** - Stylized character animation.
+
+<div align="center">
+  <a href="./assets/proyectos/naranja-y-connie">
+    <img src="assets/proyectos/naranja-y-connie/dibujos%20animados/Fotos%201-001.jpeg" width="300">
+  </a>
+</div>
+
+### Industrial & Technical Design
+*   ⚙️ **[Motor (Blueprint)](./assets/proyectos/motor)** - Automotive exploded views.
+*   🧃 **[Licuadora](./casos-de-estudio/licuadora)** - Product datasheets and materials.
+*   🎴 **[Tarjetas](./assets/proyectos/tarjetas)** - Testing Style Cards (M6 variations).
+
+<div align="center">
+  <a href="./assets/proyectos/motor">
+    <img src="assets/proyectos/motor/motor_001.jpg" width="300">
+  </a>
+</div>
+
+### Case Studies (R&D)
+*   🏛️ **[Architecture](./casos-de-estudio/architecture)** - High-end interior visualization.
+*   🦍 **[Gorila](./casos-de-estudio/gorila)** - Hyperrealistic animal textures.
+*   🎥 **[Mocion](./casos-de-estudio/motion)** - VFX, Mocap suits, and anatomical integrity.
+
+<div align="center">
+  <a href="./casos-de-estudio/architecture">
+    <img src="casos-de-estudio/architecture/architecture-001.jpg" width="300">
+  </a>
+</div>
 
 ---
 
@@ -52,12 +84,35 @@ Step-by-step breakdowns of industrial and architectural precision.
 
 ---
 
-## ⚖️ Open Source vs. Paid
-**What is FREE:** The conceptual M0-M6 methodology and this visual repository (CC BY-SA 4.0).
-**What is PAID:** The Shortcut & Enterprise. 
-1.  **The Official Manual (147 Pages) + Fast Skill Prompt:** 👉 **[Get it on Gumroad](LINK_A_TU_GUMROAD)**
-2.  **Enterprise API & MCP:** Contact for Enterprise License.
-3.  **Private Community:** 👉 **[Join the Discord](LINK_A_TU_DISCORD)**
+## ⚖️ Open Source vs. Premium Ecosystem
+
+**What is FREE (Open Source Core):**
+*   The conceptual M0-M6 methodology and this visual repository (CC BY-SA 4.0).
+*   License to use it for personal or academic research.
+
+**What is PAID (The Shortcut & Enterprise):**
+
+🔥 **LAUNCH OFFER: 50% OFF until December 31st. Installments available.**
+
+👉 **[Get the Spanish Bundle (Castellano) on Gumroad](https://4441142908390.gumroad.com/l/pyinws)**
+👉 **[Get the English Bundle on Gumroad](https://4441142908390.gumroad.com/l/eezgod)**
+*(Or visit our profile at [somosgenia.gumroad.com](https://somosgenia.gumroad.com))*
+
+The Premium Bundle includes:
+1.  **The Official Manual:** 147 pages of step-by-step methodology.
+2.  **The Fast Skill Prompt:** The pre-configured text prompt to anchor any LLM to the Julieta Methodology instantly.
+3.  **25 Style Cards:** Pre-configured M6 variations for specific aesthetics.
+4.  **Chapter 2 Prompts:** Ready-to-use technical prompts.
+5.  **Private Discord Access:** Join our community of researchers and designers.
+
+**Enterprise & Studio (Coming Soon):**
+*   **Enterprise API & MCP:** Direct backend connection for agencies to automate workflows without token costs. *(Contact for Enterprise Licensing)*.
+*   **SGFM Studio Web App:** Our proprietary web-based canvas for deterministic generation will be enabled in **January**.
+
+## 🌐 Community & Updates
+*   **YouTube:** [@somosgenia](https://youtube.com/@somosgenia)
+*   **Discord:** [Join the Server](https://discord.gg/x7JCg9PDq)
+*   **Website:** [somosgenia.com](https://www.somosgenia.com)
 
 ## 📚 Citation
-> Martínez, S. (2026). Somos Genia Framework Modular V1.0 - Julieta. Zenodo. https://doi.org/10.5281/zenodo.24057863
+> Martinez, S. (2026). Somos Genia Framework Modular V1.0 - Julieta. Zenodo. https://doi.org/10.5281/zenodo.24057863
