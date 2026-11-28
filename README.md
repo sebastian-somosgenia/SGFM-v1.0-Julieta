@@ -32,7 +32,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 <div align="center">
   <a href="./casos-de-estudio/architecture">
-    <img src="casos-de-estudio/architecture/architecture.png" width="300">
+    <img src="casos-de-estudio/architecture/architecture.png" width="500">
   </a>
 </div>
 
@@ -43,7 +43,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 <div align="center">
   <a href="./assets/proyectos/motor">
-    <img src="assets/proyectos/motor/motor_001.jpg" width="300">
+    <img src="assets/proyectos/motor/motor_001.jpg" width="500">
   </a>
 </div>
 
@@ -54,7 +54,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 <div align="center">
   <a href="./assets/proyectos/samurai">
-    <img src="assets/proyectos/samurai/samurai-001.webp" width="300">
+    <img src="assets/proyectos/samurai/samurai-001.webp" width="500">
   </a>
 </div>
 
@@ -65,7 +65,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 <div align="center">
   <a href="./assets/proyectos/naranja-y-connie">
-    <img src="assets/proyectos/naranja-y-connie/imagenes-checkpoints/imagenes-checkpoints-007.jpeg" width="300">
+    <img src="assets/proyectos/naranja-y-connie/imagenes-checkpoints/imagenes-checkpoints-007.jpeg" width="500">
   </a>
 </div>
 
