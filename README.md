@@ -23,7 +23,7 @@ You can explore our documented **Case Studies** to see the framework applied acr
 ## 🖼️ Showcase
 | Motion Capture | Architectural Visualization | 3D Editorial |
 | :---: | :---: | :---: |
-| ![Mocap](studies/motion_capture/motion_001.jpg) | ![Arch](/studies/architecture/living_001.jpg) | ![3D](studies/3d_commercial/3d_001.jpg) |
+| ![Mocap](studies/motion_capture/motion_001.jpg) | ![Arch](/studies/architecture/living_005.jpg) | ![3D](studies/3d_commercial/3d_001.jpg) |
 
 ## 📖 Framework Overview (M0-M6)
 The framework replaces randomness with a **7-layer modular system**:
