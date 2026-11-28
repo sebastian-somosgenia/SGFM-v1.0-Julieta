@@ -28,7 +28,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 ### Case Studies (R&D)
 *   🏛️ **[Architecture](./casos-de-estudio/architecture)** - High-end interior visualization.
 *   🦍 **[Gorila](./casos-de-estudio/gorila)** - Hyperrealistic animal textures.
-*   🎥 **[Mocion](./casos-de-estudio/motion)** - VFX, Mocap suits, and anatomical integrity.
+*   🎥 **[Motion](./casos-de-estudio/motion)** - VFX, Mocap suits, and anatomical integrity.
 
 <div align="center">
   <a href="./casos-de-estudio/architecture">
@@ -69,8 +69,6 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
   </a>
 </div>
 
-
-
 ---
 
 ## 🧠 How it Works: The M0-M6 Architecture
@@ -86,13 +84,22 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 ---
 
-## ⚖️ Open Source vs. Premium Ecosystem
+## 🛡️ Pure Text. Zero Headaches.
+Forget about complex setups. The Julieta Framework was designed for pure, accessible text-based generation.
 
-**What is FREE (Open Source Core):**
-*   The conceptual M0-M6 methodology and this visual repository (CC BY-SA 4.0).
-*   License to use it for personal or academic research.
+*   ❌ **NO LoRA training required.**
+*   ❌ **NO IP-Adapters or ControlNet.**
+*   ❌ **NO ComfyUI nodes or complex workflows.**
 
-**What is PAID (The Shortcut & Enterprise):**
+You only need a standard prompt window (Midjourney, Flux, DALL-E, Stable Diffusion). We give you the exact text structure to force the AI into deterministic behavior.
+
+---
+
+## 🎁 The Premium Shortcut (What you get)
+
+The core methodology in this repository is **Free and Open Source (CC BY-SA 4.0)**. You can use it, read it, and apply it to your own projects forever.
+
+However, if you want the **Shortcut**, the ready-to-use assets, and the pre-configured logic to save hundreds of hours, we offer the Premium Ecosystem:
 
 🔥 **LAUNCH OFFER: 50% OFF until December 31st. Installments available.**
 
@@ -100,14 +107,16 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 👉 **[Get the English Bundle on Gumroad](https://4441142908390.gumroad.com/l/eezgod)**
 *(Or visit our profile at [somosgenia.gumroad.com](https://somosgenia.gumroad.com))*
 
-The Premium Bundle includes:
-1.  **The Official Manual:** 147 pages of step-by-step methodology.
-2.  **The Fast Skill Prompt:** The pre-configured text prompt to anchor any LLM to the Julieta Methodology instantly.
-3.  **25 Style Cards:** Pre-configured M6 variations for specific aesthetics.
-4.  **Chapter 2 Prompts:** Ready-to-use technical prompts.
-5.  **Private Discord Access:** Join our community of researchers and designers.
+**What's inside the Premium Bundle?**
+1.  📘 **The Official Manual:** 147 pages of step-by-step methodology.
+2.  🧠 **The Fast Skill Prompt:** A pre-configured text prompt you copy and paste into ChatGPT/Claude to anchor the AI to the Julieta Methodology instantly.
+3.  🎁 **3 FREE Style Cards (Gift):** To start iterating immediately, plus the full collection of 25 Style Cards to unlock specific aesthetics.
+4.  📝 **Chapter 2 Prompts:** Ready-to-use technical prompts for immediate results.
+5.  💬 **Private Discord Access:** Join our community of researchers and designers.
 
-**Enterprise & Studio (Coming Soon):**
+*(Note: The manual, style cards, and prompt structures are protected under copyright. Commercial resale of the assets is prohibited, but you retain 100% commercial rights to the images you generate).*
+
+### ⚙️ Enterprise & Studio (Coming Soon)
 *   **Enterprise API & MCP:** Direct backend connection for agencies to automate workflows without token costs. *(Contact for Enterprise Licensing)*.
 *   **SGFM Studio Web App:** Our proprietary web-based canvas for deterministic generation will be enabled in **January**.
 
