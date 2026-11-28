@@ -43,7 +43,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 <div align="center">
   <a href="./assets/proyectos/naranja-y-connie">
-    <img src="assets/proyectos/naranja-y-connie/imagenes-checkpoints/imagenes-checkpoints-007.jpg" width="300">
+    <img src="assets/proyectos/naranja-y-connie/imagenes-checkpoints/imagenes-checkpoints-007.jpeg" width="300">
   </a>
 </div>
 
