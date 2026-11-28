@@ -25,6 +25,28 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 ## 🖼️ The Gallery: Engine-Agnostic Projects
 
+### Case Studies (R&D)
+*   🏛️ **[Architecture](./casos-de-estudio/architecture)** - High-end interior visualization.
+*   🦍 **[Gorila](./casos-de-estudio/gorila)** - Hyperrealistic animal textures.
+*   🎥 **[Mocion](./casos-de-estudio/motion)** - VFX, Mocap suits, and anatomical integrity.
+
+<div align="center">
+  <a href="./casos-de-estudio/architecture">
+    <img src="casos-de-estudio/architecture/architecture.png" width="300">
+  </a>
+</div>
+
+### Industrial & Technical Design
+*   ⚙️ **[Motor (Blueprint)](./assets/proyectos/motor)** - Automotive exploded views.
+*   🧃 **[Licuadora](./casos-de-estudio/licuadora)** - Product datasheets and materials.
+*   🎴 **[Tarjetas](./assets/proyectos/tarjetas)** - Testing Style Cards (M6 variations).
+
+<div align="center">
+  <a href="./assets/proyectos/motor">
+    <img src="assets/proyectos/motor/motor_001.jpg" width="300">
+  </a>
+</div>
+
 ### Characters & Creatures
 *   🥷 **[Samurai](./assets/proyectos/samurai)** - Armor textures, motion, and cultural accuracy.
 *   ⚔️ **[Guerrero](./assets/proyectos/guerrero)** - Combat poses and dynamic lighting.
@@ -47,27 +69,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
   </a>
 </div>
 
-### Industrial & Technical Design
-*   ⚙️ **[Motor (Blueprint)](./assets/proyectos/motor)** - Automotive exploded views.
-*   🧃 **[Licuadora](./casos-de-estudio/licuadora)** - Product datasheets and materials.
-*   🎴 **[Tarjetas](./assets/proyectos/tarjetas)** - Testing Style Cards (M6 variations).
 
-<div align="center">
-  <a href="./assets/proyectos/motor">
-    <img src="assets/proyectos/motor/motor_001.jpg" width="300">
-  </a>
-</div>
-
-### Case Studies (R&D)
-*   🏛️ **[Architecture](./casos-de-estudio/architecture)** - High-end interior visualization.
-*   🦍 **[Gorila](./casos-de-estudio/gorila)** - Hyperrealistic animal textures.
-*   🎥 **[Mocion](./casos-de-estudio/motion)** - VFX, Mocap suits, and anatomical integrity.
-
-<div align="center">
-  <a href="./casos-de-estudio/architecture">
-    <img src="casos-de-estudio/architecture/architecture-001.jpg" width="300">
-  </a>
-</div>
 
 ---
 
