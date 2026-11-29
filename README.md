@@ -171,8 +171,6 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 ### `assets/projects/astronaut/`
 3 images · 0 videos · 0 texts
 
-<table><tbody><tr><td><a href="./assets/projects/astronaut/astronaut-001.png"><img src="./assets/projects/astronaut/astronaut-001.png" width="72"></a></td><td><a href="./assets/projects/astronaut/astronaut-002.png"><img src="./assets/projects/astronaut/astronaut-002.png" width="72"></a></td><td><a href="./assets/projects/astronaut/astronaut-003.png"><img src="./assets/projects/astronaut/astronaut-003.png" width="72"></a></td></tr></tbody></table>
-
 - 🖼️ Images: [astronaut-001.png](./assets/projects/astronaut/astronaut-001.png), [astronaut-002.png](./assets/projects/astronaut/astronaut-002.png), [astronaut-003.png](./assets/projects/astronaut/astronaut-003.png)
 
 ### `assets/projects/cats/`
@@ -198,23 +196,17 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 ### `assets/projects/engine/`
 3 images · 0 videos · 0 texts
 
-<table><tbody><tr><td><a href="./assets/projects/engine/engine-001.jpg"><img src="./assets/projects/engine/engine-001.jpg" width="72"></a></td><td><a href="./assets/projects/engine/engine-002.jpg"><img src="./assets/projects/engine/engine-002.jpg" width="72"></a></td><td><a href="./assets/projects/engine/engine-003.jpg"><img src="./assets/projects/engine/engine-003.jpg" width="72"></a></td></tr></tbody></table>
-
 - 🖼️ Images: [engine-001.jpg](./assets/projects/engine/engine-001.jpg), [engine-002.jpg](./assets/projects/engine/engine-002.jpg), [engine-003.jpg](./assets/projects/engine/engine-003.jpg)
 
 ### `assets/projects/mountains/`
 3 images · 0 videos · 0 texts
 
-<table><tbody><tr><td><a href="./assets/projects/mountains/mountains-001.jpg"><img src="./assets/projects/mountains/mountains-001.jpg" width="72"></a></td><td><a href="./assets/projects/mountains/mountains-002.jpg"><img src="./assets/projects/mountains/mountains-002.jpg" width="72"></a></td><td><a href="./assets/projects/mountains/mountains-003.jpg"><img src="./assets/projects/mountains/mountains-003.jpg" width="72"></a></td></tr></tbody></table>
-
 - 🖼️ Images: [mountains-001.jpg](./assets/projects/mountains/mountains-001.jpg), [mountains-002.jpg](./assets/projects/mountains/mountains-002.jpg), [mountains-003.jpg](./assets/projects/mountains/mountains-003.jpg)
 
 ### `assets/projects/obelisco/`
-6 images · 1 video · 0 texts
+5 images · 1 video · 0 texts
 
-<table><tbody><tr><td><a href="./assets/projects/obelisco/obelisco-001.jpg"><img src="./assets/projects/obelisco/obelisco-001.jpg" width="72"></a></td><td><a href="./assets/projects/obelisco/obelisco-002.jpg"><img src="./assets/projects/obelisco/obelisco-002.jpg" width="72"></a></td><td><a href="./assets/projects/obelisco/obelisco-003.jpg"><img src="./assets/projects/obelisco/obelisco-003.jpg" width="72"></a></td><td><a href="./assets/projects/obelisco/obelisco-004.jpg"><img src="./assets/projects/obelisco/obelisco-004.jpg" width="72"></a></td><td><a href="./assets/projects/obelisco/obelisco-005.jpg"><img src="./assets/projects/obelisco/obelisco-005.jpg" width="72"></a></td><td><a href="./assets/projects/obelisco/obelisco-006.jpg"><img src="./assets/projects/obelisco/obelisco-006.jpg" width="72"></a></td></tr></tbody></table>
-
-- 🖼️ Images: [obelisco-001.jpg](./assets/projects/obelisco/obelisco-001.jpg), [obelisco-002.jpg](./assets/projects/obelisco/obelisco-002.jpg), [obelisco-003.jpg](./assets/projects/obelisco/obelisco-003.jpg), [obelisco-004.jpg](./assets/projects/obelisco/obelisco-004.jpg), [obelisco-005.jpg](./assets/projects/obelisco/obelisco-005.jpg), [obelisco-006.jpg](./assets/projects/obelisco/obelisco-006.jpg)
+- 🖼️ Images: [obelisco-001.jpg](./assets/projects/obelisco/obelisco-001.jpg), [obelisco-003.jpg](./assets/projects/obelisco/obelisco-003.jpg), [obelisco-004.jpg](./assets/projects/obelisco/obelisco-004.jpg), [obelisco-005.jpg](./assets/projects/obelisco/obelisco-005.jpg), [obelisco-006.jpg](./assets/projects/obelisco/obelisco-006.jpg)
 - 🎬 Video: [obelisco-001.mp4](./assets/projects/obelisco/obelisco-001.mp4)
 
 ### `assets/projects/orange-and-connie/`
@@ -234,15 +226,12 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 ### `assets/projects/orange-and-connie/checkpoint-images/`
 8 images · 0 videos · 0 texts
 
-<table><tbody><tr><td><a href="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-001.jpg"><img src="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-001.jpg" width="72"></a></td><td><a href="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-002.png"><img src="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-002.png" width="72"></a></td><td><a href="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-003.jpg"><img src="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-003.jpg" width="72"></a></td><td><a href="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-004.webp"><img src="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-004.webp" width="72"></a></td><td><a href="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-005.jpg"><img src="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-005.jpg" width="72"></a></td><td><a href="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-006.webp"><img src="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-006.webp" width="72"></a></td></tr><tr><td><a href="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-007.jpeg"><img src="./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-007.jpeg" width="72"></a></td><td><a href="./assets/projects/orange-and-connie/checkpoint-images/cover.jpg"><img src="./assets/projects/orange-and-connie/checkpoint-images/cover.jpg" width="72"></a></td></tr></tbody></table>
-
 - 🖼️ Images: [checkpoint-images-001.jpg](./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-001.jpg), [checkpoint-images-002.png](./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-002.png), [checkpoint-images-003.jpg](./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-003.jpg), [checkpoint-images-004.webp](./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-004.webp), [checkpoint-images-005.jpg](./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-005.jpg), [checkpoint-images-006.webp](./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-006.webp), [checkpoint-images-007.jpeg](./assets/projects/orange-and-connie/checkpoint-images/checkpoint-images-007.jpeg), [cover.jpg](./assets/projects/orange-and-connie/checkpoint-images/cover.jpg)
 
 ### `assets/projects/robots/`
 6 images · 1 video · 0 texts
 
 - 🎥 [video-01.mp4](./assets/projects/robots/video-01.mp4)
-<table><tbody><tr><td><a href="./assets/projects/robots/robots-001.png"><img src="./assets/projects/robots/robots-001.png" width="72"></a></td><td><a href="./assets/projects/robots/robots-002.png"><img src="./assets/projects/robots/robots-002.png" width="72"></a></td><td><a href="./assets/projects/robots/robots-003.png"><img src="./assets/projects/robots/robots-003.png" width="72"></a></td><td><a href="./assets/projects/robots/robots-004.png"><img src="./assets/projects/robots/robots-004.png" width="72"></a></td><td><a href="./assets/projects/robots/robots-005.png"><img src="./assets/projects/robots/robots-005.png" width="72"></a></td><td><a href="./assets/projects/robots/robots-006.png"><img src="./assets/projects/robots/robots-006.png" width="72"></a></td></tr></tbody></table>
 
 - 🖼️ Images: [robots-001.png](./assets/projects/robots/robots-001.png), [robots-002.png](./assets/projects/robots/robots-002.png), [robots-003.png](./assets/projects/robots/robots-003.png), [robots-004.png](./assets/projects/robots/robots-004.png), [robots-005.png](./assets/projects/robots/robots-005.png), [robots-006.png](./assets/projects/robots/robots-006.png)
 
@@ -251,7 +240,6 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 
 - 🎥 [video-01.mp4](./assets/projects/samurai/video-01.mp4)
 - 🎥 [video-02.mp4](./assets/projects/samurai/video-02.mp4)
-<table><tbody><tr><td><a href="./assets/projects/samurai/cover.webp"><img src="./assets/projects/samurai/cover.webp" width="72"></a></td><td><a href="./assets/projects/samurai/samurai-001.webp"><img src="./assets/projects/samurai/samurai-001.webp" width="72"></a></td><td><a href="./assets/projects/samurai/samurai-002.webp"><img src="./assets/projects/samurai/samurai-002.webp" width="72"></a></td><td><a href="./assets/projects/samurai/samurai-003.webp"><img src="./assets/projects/samurai/samurai-003.webp" width="72"></a></td><td><a href="./assets/projects/samurai/samurai-004.webp"><img src="./assets/projects/samurai/samurai-004.webp" width="72"></a></td><td><a href="./assets/projects/samurai/samurai-005.webp"><img src="./assets/projects/samurai/samurai-005.webp" width="72"></a></td></tr><tr><td><a href="./assets/projects/samurai/samurai-006.webp"><img src="./assets/projects/samurai/samurai-006.webp" width="72"></a></td></tr></tbody></table>
 
 - 🖼️ Images: [cover.webp](./assets/projects/samurai/cover.webp), [samurai-001.webp](./assets/projects/samurai/samurai-001.webp), [samurai-002.webp](./assets/projects/samurai/samurai-002.webp), [samurai-003.webp](./assets/projects/samurai/samurai-003.webp), [samurai-004.webp](./assets/projects/samurai/samurai-004.webp), [samurai-005.webp](./assets/projects/samurai/samurai-005.webp), [samurai-006.webp](./assets/projects/samurai/samurai-006.webp)
 
@@ -259,7 +247,6 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 12 images · 1 video · 0 texts
 
 - 🎥 [video-01.mp4](./assets/projects/warrior/video-01.mp4)
-<table><tbody><tr><td><a href="./assets/projects/warrior/warrior-001.webp"><img src="./assets/projects/warrior/warrior-001.webp" width="72"></a></td><td><a href="./assets/projects/warrior/warrior-002.webp"><img src="./assets/projects/warrior/warrior-002.webp" width="72"></a></td><td><a href="./assets/projects/warrior/warrior-003.webp"><img src="./assets/projects/warrior/warrior-003.webp" width="72"></a></td><td><a href="./assets/projects/warrior/warrior-004.webp"><img src="./assets/projects/warrior/warrior-004.webp" width="72"></a></td><td><a href="./assets/projects/warrior/warrior-005.webp"><img src="./assets/projects/warrior/warrior-005.webp" width="72"></a></td><td><a href="./assets/projects/warrior/warrior-006.webp"><img src="./assets/projects/warrior/warrior-006.webp" width="72"></a></td></tr><tr><td><a href="./assets/projects/warrior/warrior-007.jpg"><img src="./assets/projects/warrior/warrior-007.jpg" width="72"></a></td><td><a href="./assets/projects/warrior/warrior-008.webp"><img src="./assets/projects/warrior/warrior-008.webp" width="72"></a></td><td><a href="./assets/projects/warrior/warrior-009.webp"><img src="./assets/projects/warrior/warrior-009.webp" width="72"></a></td><td><a href="./assets/projects/warrior/warrior-010.webp"><img src="./assets/projects/warrior/warrior-010.webp" width="72"></a></td><td><a href="./assets/projects/warrior/warrior-011.jpg"><img src="./assets/projects/warrior/warrior-011.jpg" width="72"></a></td><td><a href="./assets/projects/warrior/warrior-012.jpg"><img src="./assets/projects/warrior/warrior-012.jpg" width="72"></a></td></tr></tbody></table>
 
 - 🖼️ Images: [warrior-001.webp](./assets/projects/warrior/warrior-001.webp), [warrior-002.webp](./assets/projects/warrior/warrior-002.webp), [warrior-003.webp](./assets/projects/warrior/warrior-003.webp), [warrior-004.webp](./assets/projects/warrior/warrior-004.webp), [warrior-005.webp](./assets/projects/warrior/warrior-005.webp), [warrior-006.webp](./assets/projects/warrior/warrior-006.webp), [warrior-007.jpg](./assets/projects/warrior/warrior-007.jpg), [warrior-008.webp](./assets/projects/warrior/warrior-008.webp), [warrior-009.webp](./assets/projects/warrior/warrior-009.webp), [warrior-010.webp](./assets/projects/warrior/warrior-010.webp), [warrior-011.jpg](./assets/projects/warrior/warrior-011.jpg), [warrior-012.jpg](./assets/projects/warrior/warrior-012.jpg)
 
@@ -267,7 +254,6 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 3 images · 0 videos · 1 text
 
 - 📝 [prompt.txt](./case-studies/3d/prompt.txt)
-<table><tbody><tr><td><a href="./case-studies/3d/3d-001.jpg"><img src="./case-studies/3d/3d-001.jpg" width="72"></a></td><td><a href="./case-studies/3d/3d-002.jpg"><img src="./case-studies/3d/3d-002.jpg" width="72"></a></td><td><a href="./case-studies/3d/3d-003.jpg"><img src="./case-studies/3d/3d-003.jpg" width="72"></a></td></tr></tbody></table>
 
 - 🖼️ Images: [3d-001.jpg](./case-studies/3d/3d-001.jpg), [3d-002.jpg](./case-studies/3d/3d-002.jpg), [3d-003.jpg](./case-studies/3d/3d-003.jpg)
 
@@ -275,7 +261,6 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 12 images · 0 videos · 1 text
 
 - 📝 [prompt.txt](./case-studies/architecture/prompt.txt)
-<table><tbody><tr><td><a href="./case-studies/architecture/architecture-001.jpg"><img src="./case-studies/architecture/architecture-001.jpg" width="72"></a></td><td><a href="./case-studies/architecture/architecture-002.jpg"><img src="./case-studies/architecture/architecture-002.jpg" width="72"></a></td><td><a href="./case-studies/architecture/architecture-003.jpg"><img src="./case-studies/architecture/architecture-003.jpg" width="72"></a></td><td><a href="./case-studies/architecture/architecture-004.jpg"><img src="./case-studies/architecture/architecture-004.jpg" width="72"></a></td><td><a href="./case-studies/architecture/architecture-005.jpg"><img src="./case-studies/architecture/architecture-005.jpg" width="72"></a></td><td><a href="./case-studies/architecture/architecture-006.jpg"><img src="./case-studies/architecture/architecture-006.jpg" width="72"></a></td></tr><tr><td><a href="./case-studies/architecture/architecture-007.jpg"><img src="./case-studies/architecture/architecture-007.jpg" width="72"></a></td><td><a href="./case-studies/architecture/architecture-008.jpg"><img src="./case-studies/architecture/architecture-008.jpg" width="72"></a></td><td><a href="./case-studies/architecture/architecture-009.jpg"><img src="./case-studies/architecture/architecture-009.jpg" width="72"></a></td><td><a href="./case-studies/architecture/architecture-010.jpg"><img src="./case-studies/architecture/architecture-010.jpg" width="72"></a></td><td><a href="./case-studies/architecture/architecture-011.jpg"><img src="./case-studies/architecture/architecture-011.jpg" width="72"></a></td><td><a href="./case-studies/architecture/architecture.png"><img src="./case-studies/architecture/architecture.png" width="72"></a></td></tr></tbody></table>
 
 - 🖼️ Images: [architecture-001.jpg](./case-studies/architecture/architecture-001.jpg), [architecture-002.jpg](./case-studies/architecture/architecture-002.jpg), [architecture-003.jpg](./case-studies/architecture/architecture-003.jpg), [architecture-004.jpg](./case-studies/architecture/architecture-004.jpg), [architecture-005.jpg](./case-studies/architecture/architecture-005.jpg), [architecture-006.jpg](./case-studies/architecture/architecture-006.jpg), [architecture-007.jpg](./case-studies/architecture/architecture-007.jpg), [architecture-008.jpg](./case-studies/architecture/architecture-008.jpg), [architecture-009.jpg](./case-studies/architecture/architecture-009.jpg), [architecture-010.jpg](./case-studies/architecture/architecture-010.jpg), [architecture-011.jpg](./case-studies/architecture/architecture-011.jpg), [architecture.png](./case-studies/architecture/architecture.png)
 
@@ -332,7 +317,6 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 3 images · 0 videos · 1 text
 
 - 📝 [prompt.txt](./case-studies/motion/prompt.txt)
-<table><tbody><tr><td><a href="./case-studies/motion/motion-001.jpg"><img src="./case-studies/motion/motion-001.jpg" width="72"></a></td><td><a href="./case-studies/motion/motion-002.jpg"><img src="./case-studies/motion/motion-002.jpg" width="72"></a></td><td><a href="./case-studies/motion/motion-003.jpg"><img src="./case-studies/motion/motion-003.jpg" width="72"></a></td></tr></tbody></table>
 
 - 🖼️ Images: [motion-001.jpg](./case-studies/motion/motion-001.jpg), [motion-002.jpg](./case-studies/motion/motion-002.jpg), [motion-003.jpg](./case-studies/motion/motion-003.jpg)
 
