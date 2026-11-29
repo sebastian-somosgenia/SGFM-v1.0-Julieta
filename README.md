@@ -53,7 +53,7 @@ Built for corporate and professional use: product design, architecture, corporat
 *   🧊 **[3D Editorial](./case-studies/3d)** - Demonstrates corporate communication: clean infographics with consistent typography and color, ready for business use.
 *   🧃 **[Kitchen Blender](./case-studies/kitchen-blender)** - Demonstrates product and industrial design: datasheet pages, materials and product presentation for companies.
 
-### ⚙️ Technical & Characters
+### ⚙️ Technical, Characters & Control
 <div align="center">
   <a href="./assets/projects/engine"><img src="assets/projects/engine/engine-001.jpg" width="500"></a>
 </div>
@@ -62,6 +62,7 @@ Built for corporate and professional use: product design, architecture, corporat
 *   🎴 **[Cards](./assets/cards)** - Demonstrates that a text configuration alone changes the render style (M6).
 *   ⚔️ **[Warrior](./assets/projects/warrior)** - Demonstrates dynamic poses and armor reflections under dramatic light.
 *   🤖 **[Robots](./assets/projects/robots)** - Demonstrates hard-surface detail and LED reflections.
+*   🦍 **[Gorilla](./case-studies/gorilla)** - Demonstrates controlled composition and lighting across several generators, with the same type of subject.
 
 ### 🦊 Animals, Motion & Environments
 <div align="center">
@@ -70,7 +71,6 @@ Built for corporate and professional use: product design, architecture, corporat
 
 *   🦊 **[Orange and Connie](./assets/projects/orange-and-connie)** - Demonstrates stylized character animation across cartoon styles.
 *   🐱 **[Cats](./assets/projects/cats)** - Demonstrates fine fur and pose control across photos and video.
-*   🦍 **[Gorilla](./case-studies/gorilla)** - Demonstrates controlled composition and lighting across several generators, with the same type of subject.
 *   🎥 **[Motion](./case-studies/motion)** - Demonstrates anatomical integrity and studio lighting in human motion.
 *   👨‍🚀 **[Astronaut](./assets/projects/astronaut)** - Demonstrates material detail and sci-fi lighting.
 *   🏔️ **[Mountains](./assets/projects/mountains)** - Demonstrates atmospheric perspective in landscapes.
