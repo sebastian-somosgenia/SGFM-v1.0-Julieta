@@ -1,4 +1,4 @@
-# 🗼 El Obelisco: The 20,000-Word Stress Test
+# 🗼 The Obelisk: The 20,000-Word Stress Test
 
 **Objective:** To push the absolute limits of the AI's context window and prompt adherence. 
 
@@ -8,7 +8,7 @@ We generated a 20,000-word prompt detailing the Obelisco (Buenos Aires) filled w
 
 | Overview | Street Level Detail | Micro-Scene |
 | :---: | :---: | :---: |
-| ![Obelisco 1](obelisk-001.jpg) | ![Obelisco 2](obelisk-002.jpg) | ![Obelisco 3](obelisk-003.jpg) |
+| ![Obelisk 1](obelisk-001.jpg) | ![Obelisk 2](obelisk-002.jpg) | ![Obelisk 3](obelisk-003.jpg) |
 
 *(The 20k prompt text is available inside this folder).*
 

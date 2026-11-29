@@ -16,10 +16,10 @@ Testing the framework's ability to generate hyperrealistic fur, eye reflections,
 <video src="video-01.mp4" controls width="100%"></video>
 
 
-## Subcarpetas
+## Subfolders
 
-*   📁 [Fotos 1](./photos-1)
-*   📁 [Fotos 2](./photos-2)
+*   📁 [Photos 1](./photos-1)
+*   📁 [Photos 2](./photos-2)
 
 ---
 [⬅️ Back to Projects](../)

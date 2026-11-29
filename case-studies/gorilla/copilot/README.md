@@ -1,4 +1,4 @@
-# Copiloto
+# Copilot
 
 Imágenes de la carpeta `copiloto`.
 
@@ -8,4 +8,4 @@ Imágenes de la carpeta `copiloto`.
 | ![copiloto 4](copilot-004.jpg) | ![copiloto 5](copilot-005.jpg) | ![copiloto 6](copilot-006.jpg) |
 
 ---
-[⬅️ Back to Gorila](../)
+[⬅️ Back to Gorilla](../)

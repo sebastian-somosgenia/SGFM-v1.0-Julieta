@@ -13,7 +13,7 @@ Below you will find prompt samples and examples where you can observe the versat
 
 We are also leaving 3 complimentary style cards so you can start working right away; these cards are pre-tested presets that, through their node configuration, allow you to achieve different image styles without having to resort to a LoRA or external software.
 
-## 🏆 The Ultimate Proof: "El Obelisco" (20,000-Word Stress Test)
+## 🏆 The Ultimate Proof: "The Obelisk" (20,000-Word Stress Test)
 We pushed the limits of the AI's context window with a massive **20,000-word prompt** describing the Obelisco filled with hundreds of unique micro-scenes. Result: **Zero hallucination. 100% Cache Adherence.**
 
 <div align="center">
@@ -30,8 +30,8 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 ### Case Studies (R&D)
 *   🏛️ **[Architecture](./case-studies/architecture)** - High-end interior visualization.
-*   🐱 **[Gatos](./assets/projects/cats)** - Cat photos and videos.
-*   🦍 **[Gorila](./case-studies/gorilla)** - Hyperrealistic animal textures.
+*   🐱 **[Cats](./assets/projects/cats)** - Cat photos and videos.
+*   🦍 **[Gorilla](./case-studies/gorilla)** - Hyperrealistic animal textures.
 *   🎥 **[Motion](./case-studies/motion)** - VFX, Mocap suits, and anatomical integrity.
 
 <div align="center">
@@ -41,9 +41,9 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 </div>
 
 ### Industrial & Technical Design
-*   ⚙️ **[Motor (Blueprint)](./assets/projects/engine)** - Automotive exploded views.
-*   🧃 **[Licuadora](./case-studies/blender)** - Product datasheets and materials.
-*   🎴 **[Tarjetas](./assets/cards)** - Testing Style Cards (M6 variations).
+*   ⚙️ **[Engine (Blueprint)](./assets/projects/engine)** - Automotive exploded views.
+*   🧃 **[Blender](./case-studies/blender)** - Product datasheets and materials.
+*   🎴 **[Cards](./assets/cards)** - Testing Style Cards (M6 variations).
 
 <div align="center">
   <a href="./assets/projects/engine">
@@ -53,7 +53,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 ### Characters & Creatures
 *   🥷 **[Samurai](./assets/projects/samurai)** - Armor textures, motion, and cultural accuracy.
-*   ⚔️ **[Guerrero](./assets/projects/warrior)** - Combat poses and dynamic lighting.
+*   ⚔️ **[Warrior](./assets/projects/warrior)** - Combat poses and dynamic lighting.
 *   🤖 **[Robots](./assets/projects/robots)** - Hard surface modeling and LED reflections.
 
 <div align="center">
@@ -63,9 +63,9 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 </div>
 
 ### Sci-Fi & Environments
-*   👨‍🚀 **[Astronauta](./assets/projects/astronaut)** - Spacesuit materials and sci-fi lighting.
-*   🏔️ **[Montanas](./assets/projects/mountains)** - Landscapes and atmospheric perspective.
-*   🦊 **[Naranja y Connie](./assets/projects/orange-and-connie)** - Stylized character animation.
+*   👨‍🚀 **[Astronaut](./assets/projects/astronaut)** - Spacesuit materials and sci-fi lighting.
+*   🏔️ **[Mountains](./assets/projects/mountains)** - Landscapes and atmospheric perspective.
+*   🦊 **[Orange and Connie](./assets/projects/orange-and-connie)** - Stylized character animation.
 
 <div align="center">
   <a href="./assets/projects/orange-and-connie">
@@ -140,7 +140,7 @@ However, if you want the **Shortcut**, the ready-to-use assets, and the pre-conf
 
 ## 🗂️ Índice completo del repositorio
 
-Todo lo que contiene el repo, carpeta por carpeta. Cada enlace lleva al archivo directamente.
+Everything in the repository, folder by folder. Each link goes directly to the file.
 
 ### Repository root
 

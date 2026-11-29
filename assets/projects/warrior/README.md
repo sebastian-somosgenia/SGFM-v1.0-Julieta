@@ -1,4 +1,4 @@
-# ⚔️ Guerrero: Combat Poses & Armor
+# ⚔️ Warrior: Combat Poses & Armor
 
 Testing dynamic action poses, metallic armor reflections, and dramatic combat lighting.
 
@@ -8,7 +8,7 @@ Testing dynamic action poses, metallic armor reflections, and dramatic combat li
 ### Image Iterations
 | 1 | 2 | 3 |
 | :---: | :---: | :---: |
-| ![Guerrero 1](warrior-001.webp) | ![Guerrero 2](warrior-002.webp) | ![Guerrero 3](warrior-003.webp) |
+| ![Warrior 1](warrior-001.webp) | ![Warrior 2](warrior-002.webp) | ![Warrior 3](warrior-003.webp) |
 
 ---
 [⬅️ Back to Projects](../)

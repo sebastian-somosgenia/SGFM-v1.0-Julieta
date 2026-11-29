@@ -4,4 +4,4 @@
 
 | Datasheet | Render Detail | Exploded View |
 | :---: | :---: | :---: |
-| ![Licuadora 1](blender-001.jpg) | ![Licuadora 2](blender-002.jpg) | ![Licuadora 3](blender-003.jpg) |
+| ![Blender 1](blender-001.jpg) | ![Blender 2](blender-002.jpg) | ![Blender 3](blender-003.jpg) |

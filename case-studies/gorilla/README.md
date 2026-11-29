@@ -4,14 +4,14 @@ Testing deep skin pores, fur micro-details, and dramatic lighting on animal subj
 
 | Portrait | Detail | Lighting |
 | :---: | :---: | :---: |
-| ![Gorila 1](meta/meta-001.jpg) | ![Gorila 2](meta/meta-002.jpg) | ![Gorila 3](meta/meta-003.jpg) |
+| ![Gorilla 1](meta/meta-001.jpg) | ![Gorilla 2](meta/meta-002.jpg) | ![Gorilla 3](meta/meta-003.jpg) |
 
 
-## Subcarpetas
+## Subfolders
 
-*   📁 [Copiloto](./copilot)
+*   📁 [Copilot](./copilot)
 *   📁 [Meta](./meta)
-*   📁 [Modelos fast](./fast-models)
+*   📁 [Fast models](./fast-models)
 *   📁 [Nano Banana 2.1](./nano-banana-2.1)
 *   📁 [Videos](./videos)
 

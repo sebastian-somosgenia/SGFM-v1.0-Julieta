@@ -1,4 +1,4 @@
-# 🎥 Naranja y Connie: Stylized Animation
+# 🎥 Orange and Connie: Stylized Animation
 
 Character interaction, stylized lighting, and 3D animation style transfer.
 

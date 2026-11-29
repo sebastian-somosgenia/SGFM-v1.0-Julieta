@@ -10,12 +10,12 @@ This section documents the application of pre-configured "Style Cards" (M6 - Pos
 ## Final Applications
 | Card 1 | Card 2 | Card 3 |
 | :---: | :---: | :---: |
-| ![Tarjeta 1](cards-001.jpg) | ![Tarjeta 2](cards-002.jpg) | ![Tarjeta 3](cards-003.jpg) |
+| ![Card 1](cards-001.jpg) | ![Card 2](cards-002.jpg) | ![Card 3](cards-003.jpg) |
 
 
-## Subcarpetas
+## Subfolders
 
-*   📁 [Tipos](./types)
+*   📁 [Types](./types)
 
 ---
 [⬅️ Back to Projects](../)
