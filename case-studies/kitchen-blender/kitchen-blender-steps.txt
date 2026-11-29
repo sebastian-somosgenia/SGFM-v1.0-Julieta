@@ -211,9 +211,9 @@ Defines the camera angle, the physical perspective, and the optical distortion o
 
 · Camera angles: eye-level, high angle (picado), low angle (contrapicado), top-down/bird's-eye view (90°), nadir/worm's-eye view (90°), ground level, table level, low/high perspective, supine, Dutch/tilted (rotated camera), aberrant.
 · Physical proximity: very close, close, far, extreme.
-· Optical distortion: no barrel distortion, barrel distortion, pincushion distortion, natural peripheral distortion, extreme wide angle, forced perspective, fisheye.
+· Optical distortion: zero barrel distortion, barrel distortion, pincushion distortion, natural peripheral distortion, extreme wide angle, forced perspective, fisheye.
 · Lens-implied perspective: 35mm (naturally slightly wide), 50mm (natural), 85mm (background compression), 200mm (extreme compression).
-· Examples: eye-level angle; high angle from above; low angle from below; absolute top-down/bird's-eye view; nadir from ground level; very low table-level perspective; camera at ground level; tilted Dutch angle; no barrel distortion; fisheye; forced perspective with a wide angle; background compression with 85mm.
+· Examples: eye-level angle; high angle from above; low angle from below; absolute top-down/bird's-eye view; nadir from ground level; very low table-level perspective; camera at ground level; tilted Dutch angle; zero barrel distortion; fisheye; forced perspective with a wide angle; background compression with 85mm.
 
 N8 = Aspect Ratio
 Dimensional proportion of the final frame. It can be stated explicitly (16:9, 3:2, 1:1, 21:9, 9:16) or inferred from the target format. It can also be deduced from the camera/sensor type (full frame 3:2, Micro Four Thirds 4:3). It includes cinematic formats (2.39:1, 1.85:1) and vertical formats for social media (9:16, 4:5).
