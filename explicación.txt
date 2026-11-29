@@ -1,0 +1,25 @@
+SGFM versión 10 Framework Julieta
+
+El fin de la estocasticidad en la generación de imágenes con IA
+
+La belleza que se exhibe vive y muere fugazmente pero la que nace de verdad es bella para siempre Poeta desconocido
+
+De Somos Genia
+
+Es un gusto para nosotros presentar una nueva perspectiva en el campo de IA presmcisamenre el marco de genereración de imágen. Hemos diseñado el El metodo Julieta cual es liberado a partir de hoy bajo licencia Creative Commons 4.0 BY-SA. El mismo se utiliza para reemplazar el azar con una estructura técnica de siete módulos, para esto se sirve del sistema de comunicacion con el que el ordenador fue programado, utilizando la estructura compatible dejando a este en función solo de despliegue. Las técnicas utilizadas no se limitan solamente al framework, también se utiliza para mapear las relaciónes vectoriales de la ventana de contexto de modelos LLM multilodales, permitiendo esto realizar iteraciones especificas y en lenguaje natural. Buscamos con todo esto condtruir el instante de luz con el la cámara retrata el mundo
+
+La prueba definitiva el obelisco. Prueba de estrés de 20.000 palabras, llevamos a límites la ventana de contexto prompt masivo de 20.000 palabras que describe el obelisco repleto de cientos de microescenas únicas, el resultado 100% por ciento de adherencia al prompt y 80% de adherencia al caché
+
+Haz clic en la imagen para probar el proyecto de 20k La galería
+
+
+La estructura del metodo hace que el resultado sea portable y universal, esto significa poder utilizar el mismo prompt en cualquier generador de imágen basado en difusión, presentando soluciónes reales
+altamente accesible al costo computacional y la compleja configuración de nodos en ComfyUI, uso de CrontolNet, IP-Adapter, entrenamiento de LoRAs, etc...
+
+A continuación encontrarán muestras y ejemplos de  prompts donde podran observar la versatilidad del método, tanto imágenes realistas como en dibujos animados blueprints, etc. Tambien habrá ejemplos de videos los cuales pueden se iterados con el mismo prompt de imágen.
+
+También encontrarán 3 tarjetas de estilo gratis para que puedan empezar a trabajar, estas tarjetas son presets ya testeados qie a través de su cinfiguración de nodos permiten lograr diferentes estilos de imágen, sin tener que concurrir a un LoRA o un preset externo.
+
+Recordamos que el framework está bajo licencia CC-4.0-BY-SA y dejamos a la venta para quien quiera interiorizarse más en el sistema, un manual explicativo de 147 páginas sobre como se genera el determinismo, por que el ordenador lo acepta, ejemplos, tecnica de caché en LLM y nucho más. También incluye un prompt de habilidad para insertar en un LLM y poder iterar de manera inmediata con el framework, 25 tarjetas de estilo, prompts de capítulos del manual y acceso a la comunidad de Discord.
+
+ Esperamos que disfruten y que les sirva para su desempeño diario Atentamente Somos Genia

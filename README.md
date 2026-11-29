@@ -4,11 +4,14 @@
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24057863.svg)](https://doi.org/10.5281/zenodo.24057863)
 
-> *"The beauty that is exhibited lives and dies fleetingly; the one that is truly born is beautiful forever."* — Unknown Poet.
+## SOMOS GENIA MODULAR FRAMEWORK V1.0 - JULIETA
 
-The **SGFM Julieta Framework** replaces randomness with a **7-module technical structure (M0-M6)**. We treat AI as a probabilistic calculation machine. We don't just generate images; we engineer the exact moment of light.
+By Somos Genia
+It is a pleasure for us to present a new perspective in the field of AI, specifically within the framework of image generation. We have designed the Modular v1.0 - Julieta framework. It is used to orchestrate deterministic results based on a technical structure of seven modules; to do this, it draws on the communication system with which the computer was programmed, using the compatible structure and leaving it solely in a rendering/deployment function. Techniques include vector relationship mapping within the context window of multimodal LLM models, natural language iteration, image parameter extraction, and more.
 
----
+Below you will find prompt samples and examples where you can observe the versatility of the method, including realistic images as well as cartoons, blueprints, etc. There will also be video examples that can be iterated using the same prompt.
+
+We are also leaving 3 complimentary style cards so you can start working right away; these cards are pre-tested presets that, through their node configuration, allow you to achieve different image styles without having to resort to a LoRA or external software.
 
 ## 🏆 The Ultimate Proof: "El Obelisco" (20,000-Word Stress Test)
 We pushed the limits of the AI's context window with a massive **20,000-word prompt** describing the Obelisco filled with hundreds of unique micro-scenes. Result: **Zero hallucination. 100% Cache Adherence.**
@@ -54,7 +57,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 <div align="center">
   <a href="./assets/proyectos/samurai">
-    <img src="assets/proyectos/samurai/samurai-001.webp" width="500">
+    <img src="assets/proyectos/samurai/portada.webp" width="500">
   </a>
 </div>
 
@@ -65,7 +68,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 <div align="center">
   <a href="./assets/proyectos/naranja-y-connie">
-    <img src="assets/proyectos/naranja-y-connie/imagenes-checkpoints/imagenes-checkpoints-007.jpeg" width="500">
+    <img src="assets/proyectos/naranja-y-connie/imagenes-checkpoints/portada.jpg" width="500">
   </a>
 </div>
 
