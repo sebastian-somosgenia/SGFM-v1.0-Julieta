@@ -37,6 +37,7 @@ The Obelisco rendered with fine detail: signage, people, vehicles and architectu
 ## 🖼️ The Gallery: Engine-Agnostic Projects
 
 ### Case Studies (R&D)
+*   🧊 **[3D Editorial](./case-studies/3d)** - Commercial infographics and corporate rendering.
 *   🏛️ **[Architecture](./case-studies/architecture)** - High-end interior visualization.
 *   🐱 **[Cats](./assets/projects/cats)** - Cat photos and videos.
 *   🦍 **[Gorilla](./case-studies/gorilla)** - A system for controlled, predictable and repeatable results.
@@ -154,6 +155,15 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 - 📄 [README.md](./README.md)
 - 📄 [SGFM-v1.0-JULIETA.md](./SGFM-v1.0-JULIETA.md)
 
+### `case-studies/3d/`
+3 images · 0 videos · 1 text
+
+- 📝 [prompt.txt](./case-studies/3d/prompt.txt)
+
+<table><tbody><tr><td><a href="./case-studies/3d/3d-001.jpg"><img src="./case-studies/3d/3d-001.jpg" width="72"></a></td><td><a href="./case-studies/3d/3d-002.jpg"><img src="./case-studies/3d/3d-002.jpg" width="72"></a></td><td><a href="./case-studies/3d/3d-003.jpg"><img src="./case-studies/3d/3d-003.jpg" width="72"></a></td></tr></tbody></table>
+
+- 🖼️ Images: [3d-001.jpg](./case-studies/3d/3d-001.jpg), [3d-002.jpg](./case-studies/3d/3d-002.jpg), [3d-003.jpg](./case-studies/3d/3d-003.jpg)
+
 ### `assets/cards/`
 3 images · 0 videos · 0 texts
 
@@ -249,13 +259,6 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 - 🎥 [video-01.mp4](./assets/projects/warrior/video-01.mp4)
 
 - 🖼️ Images: [warrior-001.webp](./assets/projects/warrior/warrior-001.webp), [warrior-002.webp](./assets/projects/warrior/warrior-002.webp), [warrior-003.webp](./assets/projects/warrior/warrior-003.webp), [warrior-004.webp](./assets/projects/warrior/warrior-004.webp), [warrior-005.webp](./assets/projects/warrior/warrior-005.webp), [warrior-006.webp](./assets/projects/warrior/warrior-006.webp), [warrior-007.jpg](./assets/projects/warrior/warrior-007.jpg), [warrior-008.webp](./assets/projects/warrior/warrior-008.webp), [warrior-009.webp](./assets/projects/warrior/warrior-009.webp), [warrior-010.webp](./assets/projects/warrior/warrior-010.webp), [warrior-011.jpg](./assets/projects/warrior/warrior-011.jpg), [warrior-012.jpg](./assets/projects/warrior/warrior-012.jpg)
-
-### `case-studies/3d/`
-3 images · 0 videos · 1 text
-
-- 📝 [prompt.txt](./case-studies/3d/prompt.txt)
-
-- 🖼️ Images: [3d-001.jpg](./case-studies/3d/3d-001.jpg), [3d-002.jpg](./case-studies/3d/3d-002.jpg), [3d-003.jpg](./case-studies/3d/3d-003.jpg)
 
 ### `case-studies/architecture/`
 12 images · 0 videos · 1 text
