@@ -5,12 +5,12 @@ Testing the framework's ability to generate hyperrealistic fur, eye reflections,
 ## Batch 01
 | 1 | 2 | 3 |
 | :---: | :---: | :---: |
-| ![Gato 1](assets/proyectos/cats/fotos-1/assets/proyectos/cats/Fotos 1/fotos-1-001.jpeg) | ![Gato 2](assets/proyectos/cats/fotos-1/assets/proyectos/cats/Fotos 1/fotos-1-002.jpeg) | ![Gato 3](assets/proyectos/cats/fotos-1/assets/proyectos/cats/Fotos 1/fotos-1-003.jpeg) |
+| ![Cat 1](photos-1/photos-1-001.jpeg) | ![Cat 2](photos-1/photos-1-002.jpeg) | ![Cat 3](photos-1/photos-1-003.jpeg) |
 
 ## Batch 02
 | 1 | 2 | 3 |
 | :---: | :---: | :---: |
-| ![Gato 4](assets/proyectos/cats/fotos-2/assets/proyectos/cats/Fotos 2/fotos-2-001.jpeg) | ![Gato 5](assets/proyectos/cats/fotos-2/assets/proyectos/cats/Fotos 2/fotos-2-002.jpeg) | ![Gato 6](assets/proyectos/cats/fotos-2/assets/proyectos/cats/Fotos 2/fotos-2-003.jpeg) |
+| ![Cat 4](photos-2/photos-2-001.jpeg) | ![Cat 5](photos-2/photos-2-002.jpeg) | ![Cat 6](photos-2/photos-2-003.jpeg) |
 
 ### Video Tests
 <video src="video-01.mp4" controls width="100%"></video>
