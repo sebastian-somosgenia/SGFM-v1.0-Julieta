@@ -138,6 +138,8 @@ However, if you want the **Shortcut**, the ready-to-use assets, and the pre-conf
 
 ---
 
+---
+
 ## 🗂️ Complete repository index
 
 Everything in the repository, folder by folder. Each link goes directly to the file.
@@ -147,7 +149,6 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 - 📄 [LICENSE.txt](./LICENSE.txt)
 - 📄 [README.md](./README.md)
 - 📄 [SGFM-v1.0-JULIETA.md](./SGFM-v1.0-JULIETA.md)
-- 📄 [explanation.txt](./explanation.txt)
 
 ### `assets/cards/`
 3 images · 0 videos · 0 texts
