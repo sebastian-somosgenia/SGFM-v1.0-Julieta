@@ -13,7 +13,7 @@ A massive database of of **159 media files** (139 images and 14 videos) generate
 ## 🌍 Environments & Sci-Fi
 *   👨‍🚀 **[Astronaut](./astronaut)** - Spacesuit materials and sci-fi lighting.
 *   🏔️ **[Mountains](./mountains)** - Landscapes and atmospheric perspective.
-*   🗼 **[Obelisco](./obelisco)** - **The 20,000-word prompt stress test.**
+*   🗼 **[Obelisco](./obelisco)** - High-detail showcase with video.
 
 ## 🛠️ Technical & Industrial
 *   ⚙️ **[Engine](./engine)** - Automotive blueprints and exploded views.

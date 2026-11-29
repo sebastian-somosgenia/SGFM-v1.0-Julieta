@@ -1,16 +1,19 @@
-# 🗼 The Obelisco: The 20,000-Word Stress Test
+# 🗼 The Obelisco: High-Detail Showcase
 
-**Objective:** To push the absolute limits of the AI's context window and prompt adherence. 
+A scene of Buenos Aires built around the Obelisco, rendered with fine detail: street signage, people, vehicles, buses, trees and building facades all in one frame.
 
-We generated a 20,000-word prompt detailing the Obelisco (Buenos Aires) filled with hundreds of specific micro-scenes, people, and objects. 
+## 🎬 Video
 
-**Result:** The AI followed the spatial matrix (M5).
+<div align="center">
+  <video src="obelisco-001.mp4" controls width="720"></video>
+</div>
+
+## 🖼️ Stills
 
 | Overview | Street Level Detail | Micro-Scene |
 | :---: | :---: | :---: |
 | ![Obelisco 1](obelisco-001.jpg) | ![Obelisco 2](obelisco-002.jpg) | ![Obelisco 3](obelisco-003.jpg) |
-
-**Prompt status:** the 20,000-word prompt is not published. It was written for a beta model that delivers very high precision in fine details, and the beta terms do not allow us to release the prompt with it. The images in this folder show the result.
+| ![Obelisco 4](obelisco-004.jpg) | ![Obelisco 5](obelisco-005.jpg) | ![Obelisco 6](obelisco-006.jpg) |
 
 ---
 [⬅️ Back to Projects](../)

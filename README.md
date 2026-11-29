@@ -21,15 +21,15 @@ We are also leaving 3 complimentary style cards so you can start working right a
   <i>The 3 free style cards (click to open the folder)</i>
 </div>
 
-## 🏆 The Ultimate Proof: "The Obelisco" (20,000-Word Stress Test)
-We pushed the limits of the AI's context window with a massive **20,000-word prompt** describing the Obelisco filled with hundreds of unique micro-scenes.
+## 🏆 Showcase: The Obelisco in High Detail
+The Obelisco rendered with fine detail: signage, people, vehicles and architecture in a single scene.
 
 <div align="center">
   <a href="./assets/projects/obelisco">
     <img src="assets/projects/obelisco/obelisco-001.jpg" width="600">
   </a>
   <br>
-  <i>Click the image to open the project folder. The prompt is not published while the model is in beta.</i>
+  <i>Click the image to open the Obelisco showcase (includes video)</i>
 </div>
 
 ---
@@ -196,9 +196,10 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 - 🖼️ Images: [mountains-001.jpg](./assets/projects/mountains/mountains-001.jpg), [mountains-002.jpg](./assets/projects/mountains/mountains-002.jpg), [mountains-003.jpg](./assets/projects/mountains/mountains-003.jpg)
 
 ### `assets/projects/obelisco/`
-6 images · 0 videos · 0 texts
+6 images · 1 video · 0 texts
 
 - 🖼️ Images: [obelisco-001.jpg](./assets/projects/obelisco/obelisco-001.jpg), [obelisco-002.jpg](./assets/projects/obelisco/obelisco-002.jpg), [obelisco-003.jpg](./assets/projects/obelisco/obelisco-003.jpg), [obelisco-004.jpg](./assets/projects/obelisco/obelisco-004.jpg), [obelisco-005.jpg](./assets/projects/obelisco/obelisco-005.jpg), [obelisco-006.jpg](./assets/projects/obelisco/obelisco-006.jpg)
+- 🎬 Video: [obelisco-001.mp4](./assets/projects/obelisco/obelisco-001.mp4)
 
 ### `assets/projects/orange-and-connie/`
 0 images · 1 video · 0 texts
