@@ -105,6 +105,8 @@ Forget about complex setups. The Julieta Framework was designed for pure, access
 
 You only need a standard prompt window (Midjourney, Flux, DALL-E, Stable Diffusion). We give you the exact text structure to force the AI into controlled, repeatable behavior.
 
+👉 **[How to test the framework yourself](./TESTING.md)** (open test protocol, with prompts, checklist and results template).
+
 ---
 
 ## 🎁 The Premium Shortcut (What you get)
