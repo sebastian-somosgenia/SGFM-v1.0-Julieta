@@ -139,6 +139,8 @@ This repository is updated constantly with new examples and news.
 *   **Discord:** [Join the Server](https://discord.gg/x7JCg9PDq)
 *   **Website:** [somosgenia.com](https://www.somosgenia.com)
 
+> **Disclosure:** parts of this repository (file organization, writing and text review) were prepared with artificial intelligence assistance. Content decisions, testing and responsibility for what is published belong to Somos Genia.
+
 ## 📚 Citation
 > Martinez, S. (2026). Somos Genia Framework Modular V1.0 - Julieta. Zenodo. https://doi.org/10.5281/zenodo.24057863
 
