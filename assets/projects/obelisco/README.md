@@ -10,7 +10,7 @@ We generated a 20,000-word prompt detailing the Obelisco (Buenos Aires) filled w
 | :---: | :---: | :---: |
 | ![Obelisco 1](obelisco-001.jpg) | ![Obelisco 2](obelisco-002.jpg) | ![Obelisco 3](obelisco-003.jpg) |
 
-*(The 20k prompt text is available inside this folder).*
+**Prompt status:** the 20,000-word prompt is not published. It was written for a beta model that delivers very high precision in fine details, and the beta terms do not allow us to release the prompt with it. The images in this folder show the result.
 
 ---
 [⬅️ Back to Projects](../)

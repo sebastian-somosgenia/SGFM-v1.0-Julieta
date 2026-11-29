@@ -29,7 +29,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
     <img src="assets/projects/obelisco/obelisco-001.jpg" width="600">
   </a>
   <br>
-  <i>Click the image to explore the 20k Prompt Project</i>
+  <i>Click the image to open the project folder. The prompt is not published while the model is in beta.</i>
 </div>
 
 ---
