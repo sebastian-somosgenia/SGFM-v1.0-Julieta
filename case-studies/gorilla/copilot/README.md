@@ -1,11 +1,11 @@
 # Copilot
 
-Imágenes de la carpeta `copiloto`.
+Gorilla images generated with MAI-Image.
 
 | | | |
 | :---: | :---: | :---: |
-| ![copiloto 1](copilot-001.jpg) | ![copiloto 2](copilot-002.jpg) | ![copiloto 3](copilot-003.jpg) |
-| ![copiloto 4](copilot-004.jpg) | ![copiloto 5](copilot-005.jpg) | ![copiloto 6](copilot-006.jpg) |
+| ![copilot 1](copilot-001.jpg) | ![copilot 2](copilot-002.jpg) | ![copilot 3](copilot-003.jpg) |
+| ![copilot 4](copilot-004.jpg) | ![copilot 5](copilot-005.jpg) | ![copilot 6](copilot-006.jpg) |
 
 ---
 [⬅️ Back to Gorilla](../)

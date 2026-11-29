@@ -1,25 +1,25 @@
-SGFM versión 10 Framework Julieta
+SGFM v1.0 – Julieta Framework
+The end of stochasticity in AI image generation
 
-El fin de la estocasticidad en la generación de imágenes con IA
+The beauty that is displayed lives and dies fleetingly, but the one that is truly born is beautiful forever. — Unknown poet
 
-La belleza que se exhibe vive y muere fugazmente pero la que nace de verdad es bella para siempre Poeta desconocido
+From Somos Genia
 
-De Somos Genia
+It is a pleasure for us to present a new perspective in the field of AI, specifically in the framework of image generation. We have designed the Julieta method, which is released today under the Creative Commons BY-SA 4.0 license. It is used to replace chance with a technical structure of seven modules. To do this, it draws on the communication system the computer was programmed with, using a compatible structure and leaving the computer solely in charge of rendering. The techniques used are not limited to the framework: they are also used to map the vector relationships within the context window of multimodal LLM models, which makes specific, natural-language iteration possible. With all of this, we seek to build the instant of light the camera captures of the world.
 
-Es un gusto para nosotros presentar una nueva perspectiva en el campo de IA presmcisamenre el marco de genereración de imágen. Hemos diseñado el El metodo Julieta cual es liberado a partir de hoy bajo licencia Creative Commons 4.0 BY-SA. El mismo se utiliza para reemplazar el azar con una estructura técnica de siete módulos, para esto se sirve del sistema de comunicacion con el que el ordenador fue programado, utilizando la estructura compatible dejando a este en función solo de despliegue. Las técnicas utilizadas no se limitan solamente al framework, también se utiliza para mapear las relaciónes vectoriales de la ventana de contexto de modelos LLM multilodales, permitiendo esto realizar iteraciones especificas y en lenguaje natural. Buscamos con todo esto condtruir el instante de luz con el la cámara retrata el mundo
+The definitive proof: the Obelisk. A 20,000-word stress test. We pushed the limits of the context window with a massive 20,000-word prompt describing the Obelisk, filled with hundreds of unique micro-scenes. The result: 100% adherence to the prompt and 80% cache adherence.
 
-La prueba definitiva el obelisco. Prueba de estrés de 20.000 palabras, llevamos a límites la ventana de contexto prompt masivo de 20.000 palabras que describe el obelisco repleto de cientos de microescenas únicas, el resultado 100% por ciento de adherencia al prompt y 80% de adherencia al caché
+Click the image to try the 20k project. The gallery.
 
-Haz clic en la imagen para probar el proyecto de 20k La galería
+The structure of the method makes the result portable and universal. This means you can use the same prompt in any diffusion-based image generator, offering real solutions that are highly accessible in terms of computational cost and the complex node configuration in ComfyUI, the use of ControlNet, IP-Adapter, LoRA training, and so on.
 
+Below you will find samples and examples of prompts, where you can see the versatility of the method: realistic images as well as cartoons, blueprints, and more. There are also video examples that can be iterated using the same image prompt.
 
-La estructura del metodo hace que el resultado sea portable y universal, esto significa poder utilizar el mismo prompt en cualquier generador de imágen basado en difusión, presentando soluciónes reales
-altamente accesible al costo computacional y la compleja configuración de nodos en ComfyUI, uso de CrontolNet, IP-Adapter, entrenamiento de LoRAs, etc...
+You will also find 3 free style cards so you can start working right away. These cards are pre-tested presets that, through their node configuration, let you achieve different image styles without resorting to a LoRA or an external preset.
 
-A continuación encontrarán muestras y ejemplos de  prompts donde podran observar la versatilidad del método, tanto imágenes realistas como en dibujos animados blueprints, etc. Tambien habrá ejemplos de videos los cuales pueden se iterados con el mismo prompt de imágen.
+We remind you that the framework is under the CC BY-SA 4.0 license. We also offer, for anyone who wants to learn more about the system, a 147-page explanatory manual on how determinism is generated, why the computer accepts it, examples, the caching technique in LLMs, and much more. It also includes a skill prompt to insert into an LLM so you can iterate with the framework immediately, 25 style cards, prompts from the manual's chapters, and access to the Discord community.
 
-También encontrarán 3 tarjetas de estilo gratis para que puedan empezar a trabajar, estas tarjetas son presets ya testeados qie a través de su cinfiguración de nodos permiten lograr diferentes estilos de imágen, sin tener que concurrir a un LoRA o un preset externo.
+We hope you enjoy it and that it serves you well in your daily work.
 
-Recordamos que el framework está bajo licencia CC-4.0-BY-SA y dejamos a la venta para quien quiera interiorizarse más en el sistema, un manual explicativo de 147 páginas sobre como se genera el determinismo, por que el ordenador lo acepta, ejemplos, tecnica de caché en LLM y nucho más. También incluye un prompt de habilidad para insertar en un LLM y poder iterar de manera inmediata con el framework, 25 tarjetas de estilo, prompts de capítulos del manual y acceso a la comunidad de Discord.
-
- Esperamos que disfruten y que les sirva para su desempeño diario Atentamente Somos Genia
+Sincerely,
+Somos Genia
