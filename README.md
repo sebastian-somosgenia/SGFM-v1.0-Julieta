@@ -13,6 +13,14 @@ Below you will find prompt samples and examples where you can observe the versat
 
 We are also leaving 3 complimentary style cards so you can start working right away; these cards are pre-tested presets that, through their text configuration, allow you to achieve different image styles without having to resort to a LoRA or external software.
 
+<div align="center">
+  <a href="./assets/cards"><img src="assets/cards/cards-001.jpg" width="240"></a>
+  <a href="./assets/cards"><img src="assets/cards/cards-002.jpg" width="240"></a>
+  <a href="./assets/cards"><img src="assets/cards/cards-003.jpg" width="240"></a>
+  <br>
+  <i>The 3 free style cards (click to open the folder)</i>
+</div>
+
 ## 🏆 The Ultimate Proof: "The Obelisk" (20,000-Word Stress Test)
 We pushed the limits of the AI's context window with a massive **20,000-word prompt** describing the Obelisco filled with hundreds of unique micro-scenes. Result: **Zero hallucination.**
 
@@ -101,7 +109,7 @@ You only need a standard prompt window (Midjourney, Flux, DALL-E, Stable Diffusi
 
 ## 🎁 The Premium Shortcut (What you get)
 
-The core methodology in this repository is **Free and Open Source (CC BY-SA 4.0)**. You can use it, read it, and apply it to your own projects forever.
+The framework in this repository, including its text and the 3 free style cards, is **Free and Open Source (CC BY-SA 4.0)**. You can use it, read it, and apply it to your own projects forever.
 
 However, if you want the **Shortcut**, the ready-to-use assets, and the pre-configured logic to save hundreds of hours, we offer the Premium Ecosystem:
 
@@ -112,10 +120,10 @@ However, if you want the **Shortcut**, the ready-to-use assets, and the pre-conf
 *(Or visit our profile at [somosgenia.gumroad.com](https://somosgenia.gumroad.com))*
 
 **What's inside the Premium Bundle?**
-1.  📘 **The Official Manual:** 147 pages of step-by-step methodology.
-2.  🧠 **The Fast Skill Prompt:** A pre-configured text prompt you copy and paste into ChatGPT/Claude to anchor the AI to the Julieta Methodology instantly.
-3.  🎁 **3 FREE Style Cards (Gift):** To start iterating immediately, plus the full collection of 25 Style Cards to unlock specific aesthetics.
-4.  📝 **Chapter 2 Prompts:** Ready-to-use technical prompts for immediate results.
+1.  📘 **The Official Manual:** 147 pages of step-by-step methodology, explaining the framework.
+2.  🧠 **The Skill:** A pre-configured skill that anchors the AI to the Julieta Methodology instantly.
+3.  🎨 **25 Style Cards:** The full collection to unlock specific aesthetics. (The 3 free cards are already included in this repository.)
+4.  📝 **Chapter 2 Prompts:** The chapter that explains the framework, with ready-to-use prompts.
 5.  💬 **Private Discord Access:** Join our community of researchers and designers.
 
 *(Note: The manual, style cards, and prompt structures are protected under copyright. Commercial resale of the assets is prohibited, but you retain 100% commercial rights to the images you generate).*
