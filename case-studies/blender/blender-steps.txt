@@ -1,507 +1,492 @@
-Redacton una serie de pasos, realizar uno por ves
+Write a series of steps, carry out one at a time.
 
-Paso 1
+Step 1
 
-Internalizar el framework Julieta
+Internalize the Julieta framework
 
 SGFM v1.0 – Julieta
 
-M0 – Núcleo Narrativo (El Sujeto y la Acción)
+M0 – Narrative Core (The Subject and the Action)
 
-N1 = Sujeto Principal
-Identidad, edad, rasgos físicos (cabello, barba, líneas de expresión), etnia/diversidad, vestimenta (prendas, capas), accesorios (gafas, sombrero), estado de la vestimenta (polvoriento, impecable), y naturaleza (humano / no humano).
+N1 = Main Subject
+Identity, age, physical traits (hair, beard, expression lines), ethnicity/diversity, clothing (garments, layers), accessories (glasses, hat), condition of the clothing (dusty, pristine), and nature (human / non-human).
 
-· Ejemplos: hombre de barba roja con sudadera verde; doctora de 50 años con bata de algodón sobre blusa azul; astronauta en traje de nylon blanco polvoriento; entidad de cromo líquido sin cabello ni poros.
+· Examples: man with a red beard in a green sweatshirt; 50-year-old doctor in a cotton lab coat over a blue blouse; astronaut in a dusty white nylon suit; liquid chrome entity with no hair or pores.
 
-N2 = Conjunto de Sujetos (Cantidad + Relación Afectiva/Social + Naturaleza/Especie)
-Define el grupo presente en la escena como una unidad descriptiva. Incluye la cantidad de sujetos, el tipo de vínculo afectivo o social entre ellos, y la naturaleza o especie de cada uno.
+N2 = Set of Subjects (Quantity + Affective/Social Relationship + Nature/Species)
+Defines the group present in the scene as a descriptive unit. Includes the number of subjects, the type of affective or social bond between them, and the nature or species of each.
 
-· Ejemplos: dos amigos terrestres; pareja joven diversa; tres científicos humanos y una entidad no humana; familia multigeneracional; médico y paciente; grupo de desconocidos.
+· Examples: two terrestrial friends; diverse young couple; three human scientists and one non-human entity; multigenerational family; doctor and patient; group of strangers.
 
-N3 = Jerarquía de Sujetos
-Define quién es el foco principal y quiénes son secundarios o acompañamiento. Puede expresarse por proporción de ocupación en el encuadre (70/30), por foco/nitidez selectiva (foco en el hablante), por detalle descriptivo (sujeto con más atributos), por orden de mención, o por rol social implícito (médico vs paciente).
+N3 = Hierarchy of Subjects
+Defines who is the main focus and who is secondary or supporting. It can be expressed by the proportion of frame occupancy (70/30), by selective focus/sharpness (focus on the speaker), by descriptive detail (subject with more attributes), by order of mention, or by implicit social role (doctor vs. patient).
 
-· Integración con coordenadas: la ocupación puede expresarse por rangos X/Y sobre el lienzo.
-  · Ejemplo: sujeto principal (X: 15-85%, Y: 10-95%); acompañamiento (X: 85-100%, Y: 30-90%).
-· Ejemplos: sujeto principal ocupa 70% y acompañamiento 30%; foco crítico solo en el hablante; doctora protagonista y paciente secundario; astronauta principal y entidad secundaria.
+· Integration with coordinates: occupancy can be expressed as X/Y ranges on the canvas.
+  · Example: main subject (X: 15-85%, Y: 10-95%); supporting subject (X: 85-100%, Y: 30-90%).
+· Examples: main subject occupies 70% and supporting subject 30%; critical focus only on the speaker; doctor as protagonist and patient as secondary; main astronaut and secondary entity.
 
-N4 = Integridad Anatómica y Estructural (anclada)
-Define la conservación y coherencia anatómica de los sujetos. Incluye preservación de rasgos faciales (pómulos, mandíbula), definición de tendones, integridad en extremidades y detalles (dedos, dientes, ojos), integridad en accesorios (gafas, ropa), y bordes estructurales nítidos. También contempla integridad en sujetos no humanos o entidades (superficies no convencionales, geometrías complejas). Puede ser implícita en escenas realistas si no se menciona explícitamente.
+N4 = Anatomical and Structural Integrity (anchored)
+Defines the preservation and anatomical consistency of the subjects. Includes preservation of facial features (cheekbones, jaw), tendon definition, integrity of limbs and details (fingers, teeth, eyes), integrity of accessories (glasses, clothing), and sharp structural edges. It also covers integrity in non-human subjects or entities (unconventional surfaces, complex geometries). It can be implicit in realistic scenes if not explicitly stated.
 
-· Ejemplos: preservación de pómulos y mandíbula marcados; nitidez quirúrgica en dedos, dientes, ojos, gafas; bordes estructurales sharp; integridad en entidad de cromo con micro-relieve fractal; definición de tendones.
+· Examples: preservation of prominent cheekbones and jaw; surgical sharpness on fingers, teeth, eyes, glasses; sharp structural edges; integrity of a chrome entity with fractal micro-relief; tendon definition.
 
-N5 = Acción Específica
-Qué está haciendo o diciendo, dinámica del instante, interacción física con o entre sujetos u objetos compartidos, proximidad física, acciones de sujetos no humanos, y manifestación externa de emociones.
+N5 = Specific Action
+What is being done or said, the dynamics of the moment, physical interaction with or between shared subjects or objects, physical proximity, actions of non-human subjects, and external expression of emotion.
 
-· Ejemplos: riendo genuinamente alrededor de una laptop; conversando; compartiendo comida; guante a milímetros del rostro; entidad emergiendo de una pared; contemplando en silencio.
+· Examples: laughing genuinely around a laptop; conversing; sharing food; glove millimeters from the face; entity emerging from a wall; silently contemplating.
 
-N6 = Postura y Dinámica
-Actitud física del cuerpo, postura estática o dinámica, inclinación, interacción postural con objetos o sujetos, tensión o relajación corporal.
+N6 = Posture and Dynamics
+Physical attitude of the body, static or dynamic posture, inclination, postural interaction with objects or subjects, body tension or relaxation.
 
-· Ejemplos: cabezas echadas hacia atrás, sin posar, espontáneo, inclinados hacia adelante sobre la laptop, erguido, encorvado, guante a milímetros del rostro, conversando cara a cara.
+· Examples: heads thrown back, unposed, spontaneous; leaning forward over the laptop; upright; hunched over; glove millimeters from the face; talking face to face.
 
-N7 = Expresión Facial
-Detalle micro-expresivo, emoción visible en el rostro, intensidad de la expresión, expresión neutra/inexpresiva, rasgos faciales estáticos y dirección de la mirada.
+N7 = Facial Expression
+Micro-expressive detail, visible emotion on the face, intensity of the expression, neutral/inexpressive expression, static facial features, and direction of gaze.
 
-· Ejemplos: ojos cerrados, narices arrugadas, mirada empática, inexpresiva, sonrisa amplia, cejas levantadas, líneas de expresión visibles, mirada al frente.
+· Examples: eyes closed; wrinkled nose; empathetic gaze; inexpressive; broad smile; raised eyebrows; visible expression lines; looking straight ahead.
 
-N8 = Emoción y Estado
-Detalle psicológico, atmósfera emocional, nivel de espontaneidad, intensidad emocional, autenticidad, estado de inexpresividad, emoción relacional/colectiva y contexto emocional general.
+N8 = Emotion and State
+Psychological detail, emotional atmosphere, level of spontaneity, emotional intensity, authenticity, state of inexpressiveness, relational/collective emotion, and general emotional context.
 
-· Ejemplos: alegría cruda, asombro dramático, conexión empática, desordenados, riendo genuinamente, sin poses, inexpresiva, emoción elevada y dramática tipo comercial, familia compartiendo con calidez.
+· Examples: raw joy; dramatic amazement; empathetic connection; disorganized; laughing genuinely; unposed; inexpressive; heightened, dramatic commercial-style emotion; family sharing warmly.
 
 N9 = Implanting (Add-on)
-Implantación de elementos externos en la escena.
+Implantation of external elements into the scene.
 
-· Nota: Módulo abierto para futuras ampliaciones (sujetos, objetos, fondos, etc.).
+· Note: open module for future expansions (subjects, objects, backgrounds, etc.).
 
-M1 – El Mundo Material (Entorno, Geometría y Objetos)
+M1 – The Material World (Environment, Geometry and Objects)
 
-Si no se especifica dónde transcurre la escena, la máquina suele ubicar a los sujetos en espacios abstractos, planos o desorganizados. M1 construye la arquitectura del entorno y ancla la escena en un mundo físico creíble. Define la locación, las superficies donde se apoyan las personas o cosas, y la distribución exacta de los objetos cotidianos. El entorno deja de ser un telón de fondo y se convierte en un escenario con atmósfera, textura social y peso visual.
-Los objetos se tratan como sujetos: tienen identidad, estado, función y participación en la escena. Pueden tener más preponderancia que los sujetos.
+If the setting of the scene is not specified, the machine usually places the subjects in abstract, flat, or disorganized spaces. M1 builds the architecture of the environment and anchors the scene in a believable physical world. It defines the location, the surfaces where people or things rest, and the exact distribution of everyday objects. The environment stops being a backdrop and becomes a stage with atmosphere, social texture, and visual weight.
+Objects are treated as subjects: they have identity, state, function, and participation in the scene. They can have more prominence than the subjects.
 
-N1 = Escenario/Fondo
-Define dónde están los sujetos: tipo de locación (bodegón, biblioteca, coffee shop, coworking, consultorio, spa en el bosque), calidad del espacio (premium, profesional, moderno, antiguo, rústico, lujoso) y sensación que transmite el lugar (paz, euforia, claustrofobia, calidez, bullicio, solemnidad).
-La condición lumínica se excluye de este nodo y se trabaja en M3.
-La materialidad se aborda en N3 de este bloque.
+N1 = Setting/Background
+Defines where the subjects are located: type of location (tavern, library, coffee shop, coworking space, doctor's office, forest spa), quality of the space (premium, professional, modern, antique, rustic, luxurious), and the feeling the place conveys (peace, euphoria, claustrophobia, warmth, bustle, solemnity).
+Lighting conditions are excluded from this node and handled in M3.
+Materiality is addressed in N3 of this block.
 
-· Integración con coordenadas: estructuras de fondo pueden mapearse en X/Y.
-· Ejemplo: pared de ladrillo (X: 25-100%, Y: 0-100%); ventana industrial (X: 0-25%, Y: 0-90%).
-· Ejemplos: bodegón bullicioso; biblioteca con estanterías de madera; coffee shop moderno premium; coworking moderno premium; spa en el bosque con sensación de paz; caverna subterránea claustrofóbica en Marte.
+· Integration with coordinates: background structures can be mapped in X/Y.
+· Example: brick wall (X: 25-100%, Y: 0-100%); industrial window (X: 0-25%, Y: 0-90%).
+· Examples: bustling tavern; library with wooden shelves; premium modern coffee shop; premium modern coworking space; forest spa with a sense of peace; claustrophobic underground cavern on Mars.
 
-N2 = Temporalidad y Momento
-Cuándo ocurre la escena: hora del día (noche, golden hour, mediodía), condición climática/atmosférica (bañada por sol, lluvia, niebla), estación del año, y época histórica/futurista.
+N2 = Temporality and Moment
+When the scene takes place: time of day (night, golden hour, midday), weather/atmospheric condition (sun-drenched, rain, fog), season of the year, and historical/futuristic era.
 
-· Ejemplos: noche; golden hour; mediodía; bañada por sol; lluvia; primavera; años 80.
+· Examples: night; golden hour; midday; sun-drenched; rain; spring; the 1980s.
 
-N3 = Mobiliario y Superficies
-Elementos estructurales del entorno donde se apoyan o rodean los sujetos. Incluye el tipo de mobiliario/superficie y su descripción semántica/estado (rústica, sencilla, moderna, abarrotada).
+N3 = Furniture and Surfaces
+Structural elements of the environment where the subjects rest or are surrounded. Includes the type of furniture/surface and its semantic description/state (rustic, simple, modern, cluttered).
 
-· Integración con coordenadas: cada mueble/superficie puede delimitarse por rangos X/Y.
-· Ejemplo: mesa de madera rústica (X: 0-100%, Y: 85-100%); estantería de 4 niveles (X: 38-100%, Y: 15-90%).
-· Ejemplos: mesa de madera rústica; estanterías de madera sencillas; paredes de ladrillo visto; pisos de cemento; manta de lana; pared de cromo; mesada de mármol moderno.
+· Integration with coordinates: each piece of furniture/surface can be delimited by X/Y ranges.
+· Example: rustic wooden table (X: 0-100%, Y: 85-100%); 4-tier shelving unit (X: 38-100%, Y: 15-90%).
+· Examples: rustic wooden table; simple wooden shelves; exposed brick walls; concrete floors; wool blanket; chrome wall; modern marble countertop.
 
-N4 = Objetos/Distribución
-Accesorios y props presentes en la escena, clasificados por categoría funcional (consumo: tazas, copas, comida; trabajo/estudio: laptops, cuadernos; tecnológicos; soporte/escritura).
-Incluye ubicación relativa en el espacio (sobre la mesa, al costado, en primer plano, al fondo) y forma de ocupación espacial (desordenados, apiñados, dispersos, ordenados).
-También contempla estado de los objetos (abiertos, cerrados, llenos, vacíos, rotos, desgastados, a medio terminar).
+N4 = Objects/Distribution
+Accessories and props present in the scene, classified by functional category (consumption: cups, glasses, food; work/study: laptops, notebooks; technology; support/writing).
+Includes relative location in the space (on the table, to the side, in the foreground, in the background) and form of spatial occupation (disordered, piled up, scattered, ordered).
+Also covers the state of the objects (open, closed, full, empty, broken, worn, unfinished).
 
-· Integración con coordenadas: cada objeto se numera y se le asigna rango X/Y.
-· Formato: [N]. [Objeto] (X: [inicio]-[fin]%, Y: [inicio]-[fin]%): [descripción].
-· Ejemplo: 1. Gran florero de vidrio con eucalipto (X: 20-35%, Y: 50-95%): damajuana grande con agua y ramas altas de eucalipto fresco.
-· Ejemplos: laptops abiertas sobre la mesa; tazas a medio llenar apiñadas al costado; copas de vino dispersas; cubiertos desordenados sobre el plato; restos de comida; cuadernos abiertos al centro; botella de agua cerrada en primer plano.
+· Integration with coordinates: each object is numbered and assigned an X/Y range.
+· Format: [N]. [Object] (X: [start]-[end]%, Y: [start]-[end]%): [description].
+· Example: 1. Large glass vase with eucalyptus (X: 20-35%, Y: 50-95%): large demijohn with water and tall branches of fresh eucalyptus.
+· Examples: laptops open on the table; half-full cups piled up to the side; wine glasses scattered about; cutlery jumbled on the plate; food scraps; notebooks open in the center; closed water bottle in the foreground.
 
-N5 = Atmósfera Espacial
-Sensación general del entorno inmediato. Incluye:
+N5 = Spatial Atmosphere
+General feeling of the immediate environment. Includes:
 
-· Sensación psicológica/emocional: claustrofóbica, relajada, seria, opresiva, acogedora.
-· Sensación social: bulliciosa, silenciosa, caótica, íntima.
-· Sensación de calidad/aspiracional: premium, profesional, alta gama, editorial.
-· Sensación térmica: cálida, fría, templada.
-· Estado de orden/desorden: abarrotado, caos, ordenado, limpio.
-· Ejemplos: bodegón bullicioso; coworking moderno; atmósfera densa con sujetos luminosos.
+· Psychological/emotional feeling: claustrophobic, relaxed, serious, oppressive, welcoming.
+· Social feeling: bustling, quiet, chaotic, intimate.
+· Quality/aspirational feeling: premium, professional, high-end, editorial.
+· Thermal feeling: warm, cold, temperate.
+· State of order/disorder: crowded, chaotic, tidy, clean.
+· Examples: bustling tavern; modern coworking space; dense atmosphere with luminous subjects.
 
-M2 – Textura y Sensorialidad Orgánica (La Materia Física)
+M2 – Organic Texture and Sensoriality (Physical Matter)
 
-El mayor delator de una imagen generada por la máquina es la piel de plástico perfectamente lisa, los materiales sintéticos irreales y la ausencia de tacto en los objetos. M2 existe para devolverle la rugosidad, la densidad y la textura a la materia física de la escena. Este módulo no busca aplicar efectos de cámara ni estilos de renderizado, sino definir la superficie tangible de lo que existe dentro del mundo fotografiado: desde los poros y arrugas de la piel hasta el entramado de una tela, la veta de una madera o las partículas suspendidas en el aire. Es el módulo que engaña al ojo humano haciéndole sentir la rugosidad y la temperatura real de lo que está viendo.
+The biggest giveaway of a machine-generated image is perfectly smooth plastic skin, unrealistic synthetic materials, and the absence of tactile feedback in objects. M2 exists to restore roughness, density, and texture to the physical matter of the scene. This module does not apply camera effects or rendering styles; it defines the tangible surface of what exists within the photographed world: from the pores and wrinkles of skin to the weave of fabric, the grain of wood, or particles suspended in the air. It is the module that tricks the human eye into feeling the real roughness and temperature of what it is seeing.
 
-N1 = Calidad de Superficie/Piel
-Tratamiento epidérmico y táctil de los sujetos. Va desde el realismo orgánico extremo (poros visibles, aceites naturales, arrugas, piel sin filtrar) hasta acabados editoriales pulidos o superficies sintéticas no humanas (ausencia de poros en cromo o metal).
+N1 = Surface/Skin Quality
+Epidermal and tactile treatment of the subjects. It ranges from extreme organic realism (visible pores, natural oils, wrinkles, unfiltered skin) to polished editorial finishes or non-human synthetic surfaces (no pores on chrome or metal).
 
-· Ejemplos: poros visibles y aceites naturales; piel sin filtrar; textura suave epidérmica sin retocar; cutis maduro con líneas de expresión profundas; superficie sintética lisa sin poros en entidad no humana.
+· Examples: visible pores and natural oils; unfiltered skin; smooth, unretouched skin texture; mature complexion with deep expression lines; smooth, pore-free synthetic surface on a non-human entity.
 
-N2 = Detalle de Tejidos y Materiales
-Especificidad táctil y textura física de todos los elementos presentes en la escena. Abarca textiles (lana gruesa, algodón, nylon polvoriento, denim desgastado), materiales sólidos (madera con veta marcada, ladrillo rugoso, cemento pulido, vidrio grueso) y líquidos o metales.
+N2 = Fabric and Material Detail
+Tactile specificity and physical texture of all elements in the scene. Covers textiles (thick wool, cotton, dusty nylon, worn denim), solid materials (wood with a pronounced grain, rough brick, polished concrete, thick glass), and liquids or metals.
 
-· Ejemplos: tejido de lana gruesa con hilado visible; veta rústica de madera de algarrobo; textura porosa de cemento; nylon blanco con pátina de polvo; metal líquido con acabado espejo.
+· Examples: thick wool fabric with visible yarn; rustic carob wood grain; porous concrete texture; white nylon with a dust patina; liquid metal with a mirror finish.
 
-N3 = Partículas en Suspensión
-Materia física volumétrica flotando en el entorno inmediato. Define elementos tangibles en el aire como partículas de polvo, harina, ceniza, neblina de hierro o gotas de humedad suspendidas.
+N3 = Suspended Particles
+Volumetric physical matter floating in the immediate environment. Defines tangible elements in the air such as dust particles, flour, ash, iron mist, or suspended moisture droplets.
 
-· Ejemplos: partículas de polvo flotando en el ambiente; neblina ligera de polvo de hierro; micro-gotas de humedad; partículas de ceniza suspendidas.
+· Examples: dust particles floating in the air; light mist of iron dust; micro-droplets of moisture; suspended ash particles.
 
-M3 – Fotometría, Luz y Cromatismo (Dirección de Arte) – v5.0
+M3 – Photometry, Light and Chromaticism (Art Direction) – v5.0
 
-Por defecto, la máquina tiende a iluminar las escenas con una luz plana, de estudio genérico o con contrastes digitales demasiado duros e irrealizables. M3 asume el rol del director de fotografía para esculpir la escena mediante la luz. Resuelve la falta de intención lumínica definiendo de dónde viene la luz, qué calidad tiene, cómo rebota en las superficies, cómo se comportan las sombras y qué paleta cromática domina el ambiente. Permite pasar de una iluminación ordinaria a un tratamiento cinematográfico o editorial lleno de atmósferas y emociones tonales.
+By default, the machine tends to light scenes with flat, generic studio light or with overly harsh and unrealistic digital contrast. M3 takes on the role of the cinematographer to sculpt the scene with light. It resolves the lack of lighting intent by defining where the light comes from, its quality, how it bounces off surfaces, how shadows behave, and which color palette dominates the environment. It allows a move from ordinary lighting to a cinematic or editorial treatment full of atmosphere and tonal emotion.
 
-N1 = Fuente de Luz
-Define el origen y naturaleza de la iluminación. Incluye fuentes naturales (ventana, golden hour, sol) y artificiales (tungsteno, LED, luz de casco), junto con su calidad (difusa, suave, dura, comercial).
-Si hay una sola fuente, se especifica acá. Si hay varias fuentes, se especifican en N6.
+N1 = Light Source
+Defines the origin and nature of the lighting. Includes natural sources (window, golden hour, sun) and artificial sources (tungsten, LED, headlamp), along with their quality (diffused, soft, hard, commercial).
+If there is a single source, it is specified here. If there are several sources, they are specified in N6.
 
-· Ejemplos: tungsteno; ventana; LED; luz de casco; golden hour.
+· Examples: tungsten; window; LED; headlamp; golden hour.
 
-N2 = Dirección y Esquema
-Ángulo técnico y comportamiento espacial de los haces de luz. Abarca direcciones simples o combinadas (contraluz, lateral, Rembrandt, cenital, split lighting) y ratio de contraste lumínico asociado (3:1, 2:1).
+N2 = Direction and Scheme
+Technical angle and spatial behavior of the light beams. Covers simple or combined directions (backlight, side, Rembrandt, overhead, split lighting) and the associated light contrast ratio (3:1, 2:1).
 
-· Integración con coordenadas: la fuente puede ubicarse en el lienzo.
-· Ejemplo: ventana lateral izquierda (X: 0%, Y: 0-90%); contraluz desde atrás (X: 50-100%, Y: 0-20%).
-· Ejemplos: iluminación Rembrandt; lateral izquierda a 45 grados; backlight de golden hour; mezcla de contraluz cálido y relleno frontal.
+· Integration with coordinates: the light source can be placed on the canvas.
+· Example: left-side window (X: 0%, Y: 0-90%); backlight from behind (X: 50-100%, Y: 0-20%).
+· Examples: Rembrandt lighting; left side at 45 degrees; golden hour backlight; mix of warm backlight and frontal fill.
 
-N3 = Paleta de Color y Cromatismo
-Estilo tonal y temperatura cromática dominante en la escena.
+N3 = Color Palette and Chromaticism
+Tonal style and dominant color temperature in the scene.
 
-· Estilos: vintage, desaturada, neón, cinematográfica, editorial, monocromática.
-· Temperatura: cálida, fría, neutra, mixta.
-· Dominancia: esquemas complementarios (teal/naranja, cian/rojo) con distribución porcentual (70%/30%).
-· Ejemplos: paleta cálida dominada por tonos madera y terracota; teal y naranja desaturado; contraste violento 70% rojo marciano / 30% cian eléctrico; paleta editorial neutra.
+· Styles: vintage, desaturated, neon, cinematic, editorial, monochromatic.
+· Temperature: warm, cool, neutral, mixed.
+· Dominance: complementary schemes (teal/orange, cyan/red) with percentage distribution (70%/30%).
+· Examples: warm palette dominated by wood and terracotta tones; desaturated teal and orange; violent contrast 70% Martian red / 30% electric cyan; neutral editorial palette.
 
-N4 = Fenómenos y Efectos Lumínicos
-Comportamiento físico de la luz al interactuar con el aire y las superficies. Incluye bloom/sangrado de luz, glow/resplandor, dispersión subsuperficial (SSS en piel), halación, flares anamórficos y conos volumétricos.
+N4 = Light Phenomena and Effects
+Physical behavior of light when it interacts with air and surfaces. Includes bloom/light bleed, glow, subsurface scattering (SSS on skin), halation, anamorphic flares, and volumetric cones.
 
-· Ejemplos: SSS profundo en piel dando calidez orgánica; bloom por difusión de ventana; halación en luces altas; flares anamórficos azules; conos de luz volumétrica.
+· Examples: deep SSS in skin giving organic warmth; bloom from window diffusion; halation on highlights; blue anamorphic flares; volumetric light cones.
 
-N5 = Contraste, Rango Dinámico y Tratamiento de Negros
-Gestión global de la curva de tonos, la exposición y las sombras. Define desde la gradación de tonos oscuros (negros lavados/lifted, negros profundos aplastados, sombras abiertas con detalle) hasta el manejo del rango dinámico (HDR natural, contraste dramático).
+N5 = Contrast, Dynamic Range and Black Treatment
+Global management of the tone curve, exposure, and shadows. Defines everything from the gradation of dark tones (lifted blacks, crushed deep blacks, open shadows with detail) to dynamic range management (natural HDR, dramatic contrast).
 
-· Ejemplos: HDR con contraste natural y sombras abiertas; negros lavados de estilo fílmico (lifted blacks); contraste violento con sombras aplastadas; exposición equilibrada comercial con altas luces controladas.
+· Examples: HDR with natural contrast and open shadows; film-style lifted blacks; violent contrast with crushed shadows; balanced commercial exposure with controlled highlights.
 
-N6 = Esquema de Iluminación Compuesto
-Combinación de múltiples fuentes, direcciones o calidades de luz simultáneas. Incluye mezclas de luz natural y artificial (ventana + interior estilizada), múltiples fuentes puntuales (conos de luz, emisiones de dispositivos), combinación de direcciones opuestas (contraluz + relleno frontal), y combinación de esquemas clásicos con fuentes naturales (Rembrandt + ventana). También abarca estilos de iluminación globales (comercial de alta gama, vivaz) que integran varias fuentes en una sola atmósfera lumínica.
+N6 = Composite Lighting Scheme
+Combination of several simultaneous light sources, directions, or qualities. Includes mixes of natural and artificial light (window + stylized interior), multiple point sources (light cones, device emissions), combinations of opposing directions (backlight + frontal fill), and combinations of classic schemes with natural sources (Rembrandt + window). It also covers global lighting styles (high-end commercial, vibrant) that integrate several sources into one lighting atmosphere.
 
-· Ejemplos: luz multi-direccional comercial (natural + interior estilizada); mezcla de tungsteno cálido y luz fría de ventana; dos conos de luz desde el casco + tungsteno; luz natural difusa + Rembrandt; luz comercial de alta gama con glows direccionales.
+· Examples: multi-directional commercial lighting (natural + stylized interior); mix of warm tungsten and cool window light; two light cones from the headlamp + tungsten; diffused natural light + Rembrandt; high-end commercial lighting with directional glows.
 
-M4 – Óptica, Captura y Planimetría (La Lente)
+M4 – Optics, Capture and Planimetry (The Lens)
 
-N1 = Cámara/Sensor
-Define el cuerpo de cámara simulado: marca y modelo específico (Fujifilm GFX100s, Sony A7R IV, Fujifilm X-T4), formato de sensor (full frame, medio formato, APS-C), y estilo de cámara/época si se desea (analógica, digital, cine, teléfono).
+N1 = Camera/Sensor
+Defines the simulated camera body: specific make and model (Fujifilm GFX100s, Sony A7R IV, Fujifilm X-T4), sensor format (full frame, medium format, APS-C), and camera style/era if desired (analog, digital, cinema, phone).
 
-· Ejemplos: Fujifilm GFX100s (medio formato); Sony A7R IV (full frame); Fujifilm X-T4 (APS-C); cámara analógica de los 80; cámara de cine digital.
+· Examples: Fujifilm GFX100s (medium format); Sony A7R IV (full frame); Fujifilm X-T4 (APS-C); 1980s analog camera; digital cinema camera.
 
-N2 = Lente y Distancia Focal
-Óptica utilizada: distancia focal específica (35mm, 50mm, 85mm), tipo de lente (prime, zoom, macro, ultra rápida), y marca o serie (G-Master, Canon L, Sigma Art). La apertura se define en N3.
+N2 = Lens and Focal Length
+Optics used: specific focal length (35mm, 50mm, 85mm), lens type (prime, zoom, macro, ultra-fast), and brand or series (G-Master, Canon L, Sigma Art). The aperture is defined in N3.
 
-· Ejemplos: 35mm prime; 85mm; 50mm ultra rápida; 35mm G-Master; 85mm; lente sin focal especificada.
+· Examples: 35mm prime; 85mm; 50mm ultra-fast; 35mm G-Master; 85mm; lens with unspecified focal length.
 
-N3 = Apertura (f/stop)
-Define la apertura del diafragma como valor f/stop exacto. Controla la cantidad de luz que entra a la lente y la profundidad de campo resultante. Se clasifica según su rapidez: ultra rápida (f/0.7), muy rápida (f/1.2–f/1.4), rápida (f/1.8–f/2.0) y media (f/2.8–f/4.0).
+N3 = Aperture (f/stop)
+Defines the diaphragm aperture as an exact f/stop value. It controls the amount of light entering the lens and the resulting depth of field. It is classified by speed: ultra-fast (f/0.7), very fast (f/1.2–f/1.4), fast (f/1.8–f/2.0), and medium (f/2.8–f/4.0).
 
-· Ejemplos: f/1.2; f/1.4; f/1.8; f/0.7 ultra rápida; f/2.8; f/4.0.
+· Examples: f/1.2; f/1.4; f/1.8; f/0.7 ultra-fast; f/2.8; f/4.0.
 
-N4 = Tipo de Plano y Encuadre
-Define la distancia y el encuadre del sujeto en la escena. Incluye: primer plano (close-up), medio primer plano (MCU), medio (MS), americano, general, gran plano general, plano detalle.
+N4 = Shot Type and Framing
+Defines the distance and framing of the subject in the scene. Includes: close-up, medium close-up (MCU), medium shot (MS), American shot, wide shot, extreme wide shot, and detail shot.
 
-· Integración con coordenadas: la ocupación porcentual puede expresarse en X/Y.
-  · Ejemplo: sujeto principal (X: 15-85%, Y: 5-95%); primer plano invasivo inferior (X: 0-100%, Y: 85-100%).
-· Ejemplos: primer plano; plano medio; MCU; plano americano; plano general; gran plano general; plano detalle.
+· Integration with coordinates: the percentage of space occupied can be expressed as X/Y.
+  · Example: main subject (X: 15-85%, Y: 5-95%); invasive bottom close-up (X: 0-100%, Y: 85-100%).
+· Examples: close-up; medium shot; MCU; American shot; wide shot; extreme wide shot; detail shot.
 
-N5 = Profundidad de Campo (DOF) y Desenfoque
-Define el comportamiento del desenfoque en la imagen: tipo de bokeh (extremo, profundo, cremoso, orgánico, suave/mantecoso, definido), profundidad de campo (reducida/shallow, amplia, intermedia) y progresión física del desenfoque (gradual, progresivo). Puede inferirse de la apertura (N3) cuando no se indica explícitamente.
+N5 = Depth of Field (DOF) and Blur
+Defines the blur behavior in the image: bokeh type (extreme, deep, creamy, organic, smooth/buttery, defined), depth of field (shallow, wide, intermediate), and physical blur progression (gradual, progressive). It can be inferred from the aperture (N3) when not explicitly stated.
 
-· Integración con coordenadas: las capas de desenfoque pueden delimitarse en X/Y.
-  · Ejemplo: primer plano desenfocado (X: 0-100%, Y: 85-100%); plano medio nítido (X: 20-80%, Y: 30-85%); fondo bokeh (X: 0-100%, Y: 0-30%).
-· Ejemplos: bokeh extremo en primer plano; bokeh profundo en fondo; shallow DOF; bokeh cremoso y orgánico; bokeh físicamente progresivo; desenfoque implícito por f/1.2.
+· Integration with coordinates: blur layers can be delimited in X/Y.
+  · Example: blurred foreground (X: 0-100%, Y: 85-100%); sharp midground (X: 20-80%, Y: 30-85%); bokeh background (X: 0-100%, Y: 0-30%).
+· Examples: extreme foreground bokeh; deep background bokeh; shallow DOF; creamy, organic bokeh; physically progressive bokeh; blur implied by f/1.2.
 
-N6 = Punto de Foco Crítico
-Define dónde está la máxima nitidez de la imagen. Se indica como "foco en..." seguido del punto exacto, sujeto o acción.
-Posibles focos:
+N6 = Critical Focus Point
+Defines where the image is sharpest. It is indicated as "focus on..." followed by the exact point, subject, or action.
+Possible focal points:
 
-· Foco en una parte del cuerpo: foco en el ojo, iris; foco en la cara; foco en las manos; foco en los labios.
-· Foco en el sujeto activo o hablante: foco en el hablante; foco en el que ríe; foco en el médico.
-· Foco en el acompañante o sujeto secundario: foco en el acompañante; foco en el paciente; foco en la mujer.
-· Foco en la acción principal: foco en la acción de compartir comida; foco en el gesto de señalar; foco en el brindis.
-· Foco en objetos o entre objetos: foco en la laptop; foco en la taza; foco entre la copa y el plato.
-· Foco en un punto de interacción física: foco en el punto de contacto; foco entre la mano y el rostro; foco en el guante a milímetros del rostro.
-· Foco implícito por desenfoque: cuando no se indica explícitamente, se deduce del comportamiento del DOF (ej: bokeh extremo en primer plano → foco en plano medio).
-· Integración con coordenadas: el foco puede delimitarse en X/Y.
-  · Ejemplo: foco en el libro botánico abierto (X: 35-65%, Y: 80-98%); foco en el florero (X: 20-35%, Y: 50-95%).
-· Ejemplos generales: foco en el iris; foco en la cara del hablante; foco en la laptop; foco en el punto de contacto; foco súper nítido en los ojos; foco en la acción de compartir comida.
+· Focus on a body part: focus on the eye, iris; focus on the face; focus on the hands; focus on the lips.
+· Focus on the active subject or speaker: focus on the speaker; focus on the person laughing; focus on the doctor.
+· Focus on the companion or secondary subject: focus on the companion; focus on the patient; focus on the woman.
+· Focus on the main action: focus on the action of sharing food; focus on the pointing gesture; focus on the toast.
+· Focus on objects or between objects: focus on the laptop; focus on the cup; focus between the glass and the plate.
+· Focus on a point of physical interaction: focus on the point of contact; focus between the hand and the face; focus on the glove millimeters from the face.
+· Implicit focus through blur: when not explicitly indicated, it is inferred from the DOF behavior (e.g., extreme foreground bokeh → focus in the midground).
+· Integration with coordinates: the focus can be delimited in X/Y.
+  · Example: focus on the open botanical book (X: 35-65%, Y: 80-98%); focus on the vase (X: 20-35%, Y: 50-95%).
+· General examples: focus on the iris; focus on the speaker's face; focus on the laptop; focus on the point of contact; super-sharp focus on the eyes; focus on the action of sharing food.
 
-N7 = Distorsión y Perspectiva
-Define el ángulo de cámara, la perspectiva física y la distorsión óptica de la lente.
+N7 = Distortion and Perspective
+Defines the camera angle, the physical perspective, and the optical distortion of the lens.
 
-· Ángulos de cámara: A nivel de ojos (eye-level), Picado, Contrapicado, Cenital (90°), Nadir (90°), A ras de suelo, A nivel de mesa, Perspectiva baja/alta, Supino, Holandés / inclinado (cámara rotada), Aberrante.
-· Proximidad física: Muy cercana, Cercana, Lejana, Extrema.
-· Distorsión óptica: Cero distorsión de barril, Distorsión de barril, Distorsión de cojín, Distorsión periférica natural, Gran angular extremo, Perspectiva forzada, Ojo de pez.
-· Perspectiva implícita por lente: 35mm (natural ligeramente amplia), 50mm (natural), 85mm (compresión de fondo), 200mm (compresión extrema).
-· Ejemplos: ángulo a nivel de ojos; picado desde arriba; contrapicado desde abajo; cenital absoluto; nadir desde el suelo; perspectiva muy baja a nivel de mesa; cámara a ras de suelo; ángulo holandés inclinado; cero distorsión de barril; ojo de pez; perspectiva forzada con gran angular; compresión de fondo con 85mm.
+· Camera angles: eye-level, high angle (picado), low angle (contrapicado), top-down/bird's-eye view (90°), nadir/worm's-eye view (90°), ground level, table level, low/high perspective, supine, Dutch/tilted (rotated camera), aberrant.
+· Physical proximity: very close, close, far, extreme.
+· Optical distortion: zero barrel distortion, barrel distortion, pincushion distortion, natural peripheral distortion, extreme wide angle, forced perspective, fisheye.
+· Lens-implied perspective: 35mm (naturally slightly wide), 50mm (natural), 85mm (background compression), 200mm (extreme compression).
+· Examples: eye-level angle; high angle from above; low angle from below; absolute top-down/bird's-eye view; nadir from ground level; very low table-level perspective; camera at ground level; tilted Dutch angle; zero barrel distortion; fisheye; forced perspective with a wide angle; background compression with 85mm.
 
-N8 = Relación de Aspecto
-Proporción dimensional del encuadre final. Puede indicarse de forma explícita (16:9, 3:2, 1:1, 21:9, 9:16) o inferirse por el formato de destino. También se deduce del tipo de cámara/sensor (full frame 3:2, micro cuatro tercios 4:3). Contempla formatos cinematográficos (2.39:1, 1.85:1) y verticales para redes sociales (9:16, 4:5).
+N8 = Aspect Ratio
+Dimensional proportion of the final frame. It can be stated explicitly (16:9, 3:2, 1:1, 21:9, 9:16) or inferred from the target format. It can also be deduced from the camera/sensor type (full frame 3:2, Micro Four Thirds 4:3). It includes cinematic formats (2.39:1, 1.85:1) and vertical formats for social media (9:16, 4:5).
 
-· Ejemplos: 16:9; 3:2; 1:1; 21:9; 9:16; 2.39:1 cinematográfico; 1.85:1; 4:3; 4:5 vertical.
+· Examples: 16:9; 3:2; 1:1; 21:9; 9:16; 2.39:1 cinematic; 1.85:1; 4:3; 4:5 vertical.
 
-M5 – Composición, Estructura y Matriz Espacial
+M5 – Composition, Structure and Spatial Matrix
 
-N1 = Geometría y Estructura
-Tipo de organización visual del cuadro. Incluye organizaciones clásicas (regla de los tercios, encuadre centrado, simétrica, equilibrada), variantes asimétricas (asimétrica, radicalmente descentrado, caótica), dinámicas (composición dinámica), y estructuras geométricas específicas (diagonal, triangular, circular, radial, áurea).
+N1 = Geometry and Structure
+Type of visual organization of the frame. Includes classical organizations (rule of thirds, centered framing, symmetrical, balanced), asymmetrical variants (asymmetrical, radically off-center, chaotic), dynamic compositions, and specific geometric structures (diagonal, triangular, circular, radial, golden ratio).
 
-· Integración con coordenadas: la estructura puede describirse por regiones del lienzo.
-  · Ejemplo: capa izquierda (X: 0-25%), capa media (X: 25-75%), capa derecha (X: 75-100%); base inferior (Y: 85-100%).
-· Ejemplos: radicalmente descentrado; asimétrica caótica; composición dinámica y asimétrica; regla de tercios; equilibrada; encuadre centrado; simétrica; estructura diagonal; composición triangular; proporción áurea.
+· Integration with coordinates: the structure can be described by regions of the canvas.
+  · Example: left layer (X: 0-25%), middle layer (X: 25-75%), right layer (X: 75-100%); bottom base (Y: 85-100%).
+· Examples: radically off-center; chaotic asymmetrical; dynamic and asymmetrical composition; rule of thirds; balanced; centered framing; symmetrical; diagonal structure; triangular composition; golden ratio.
 
-N2 = Capas y Elementos en Primer Plano (Método de Inmersión)
-Elementos humanos cortados por el marco (hombro, espalda, cabeza, manos), objetos magnificados y desenfocados (laptop, taza, jarra, plato, cubiertos) y primer plano invasivo (inferior, lateral, full-bleed) que generan profundidad, contexto y sensación de presencia dentro de la escena.
+N2 = Layers and Foreground Elements (Immersion Method)
+Human elements cut off by the frame (shoulder, back, head, hands), magnified and blurred objects (laptop, cup, pitcher, plate, cutlery), and invasive foreground (bottom, side, full-bleed) create depth, context, and a sense of presence within the scene.
 
-· Integración con coordenadas: los elementos invasivos se delimitan en X/Y.
-  · Ejemplo: hombro cortado por borde izquierdo (X: 0-12%, Y: 30-90%); frascos desenfocados en primer plano inferior (X: 20-38%, Y: 85-100%).
-· Ejemplos: hombro y espalda en suéter oscuro cortados por el borde izquierdo; jarra de vino y plato con restos de comida borrosos en la parte inferior derecha; esquina de laptop y taza magnificadas y desenfocadas; primer plano invasivo inferior; cortes en hombros y cabezas.
+· Integration with coordinates: invasive elements are delimited in X/Y.
+  · Example: shoulder cut off by the left edge (X: 0-12%, Y: 30-90%); blurred jars in the lower foreground (X: 20-38%, Y: 85-100%).
+· Examples: shoulder and back in a dark sweater cut off by the left edge; wine pitcher and plate with blurred food remnants in the lower right; magnified and blurred corner of a laptop and cup; invasive lower foreground; cuts on shoulders and heads.
 
-N3 = Dinámica de Diseño / Integración con el Formato
-Relación de la imagen con el formato o diseño final. Incluye full-bleed / sangrado total, cortes intencionales (hombros, cabezas), interacción con el marco (invasión, desborde), sujetos u objetos fuera de marco, y recorte editorial.
+N3 = Design Dynamics / Integration with the Format
+The image's relationship to the final format or design. Includes full-bleed, intentional cropping (shoulders, heads), frame interaction (invasion, overflow), subjects or objects off-frame, and editorial cropping.
 
-· Ejemplos: full-bleed design; encuadre invasivo con cortes en hombros/cabezas; interacción invadiendo el marco; sujetos parcialmente fuera de marco; wide ambiental con recorte editorial.
+· Examples: full-bleed design; invasive framing with cuts at shoulders/heads; interaction invading the frame; subjects partially out of frame; environmental wide shot with editorial cropping.
 
-N4 = Espacio Negativo / Copy Space
-Área libre de la imagen destinada a texto publicitario, copy, titulares o logos. Se define por su ubicación (izquierda, derecha, tercio superior, tercio inferior, centro), su proporción (amplio, reducido, tercio, mitad) y su finalidad (texto, headline, copy, logo). Puede estar vacío o contener elementos desenfocados que no compiten visualmente (espacio negativo bokeh).
+N4 = Negative Space / Copy Space
+Free area of the image intended for advertising text, copy, headlines, or logos. It is defined by its location (left, right, upper third, lower third, center), its proportion (large, small, third, half), and its purpose (text, headline, copy, logo). It can be empty or contain blurred elements that do not visually compete (bokeh negative space).
 
-· Integración con coordenadas: el área libre se delimita en X/Y.
-  · Ejemplo: copy space tercio superior derecho (X: 75-100%, Y: 0-20%); área limpia lateral izquierda (X: 0-15%, Y: 10-50%).
-· Ejemplos: copy space amplio a la izquierda para texto; espacio negativo en el tercio superior para copy; área limpia a la derecha para logo; espacio negativo bokeh con plantas y particiones; tercio inferior libre para headline publicitario.
+· Integration with coordinates: the free area is delimited in X/Y.
+  · Example: copy space in the upper-right third (X: 75-100%, Y: 0-20%); clean area on the left side (X: 0-15%, Y: 10-50%).
+· Examples: large copy space on the left for text; negative space in the upper third for copy; clean area on the right for a logo; bokeh negative space with plants and partitions; free lower third for an advertising headline.
 
-N5 = Contenido del Espacio Negativo (Add-on Condicional)
-Módulo condicional. En caso de haber espacio negativo, manifiesta qué compone ese espacio.
+N5 = Negative Space Content (Conditional Add-on)
+Conditional module. If negative space is present, it specifies what makes up that space.
 
-· Elementos desenfocados que aportan atmósfera: plantas, particiones, estanterías, multitud difusa.
-· Objetos o props: tazas, laptops, muebles.
-· Elementos tipográficos y de diseño: texto, tipografía, tamaño de tipografía, proporción tipográfica, ubicación del copy, logos, marcas.
-· Nota: nodo ampliable, funciona como plugin.
-· Ejemplos: espacio negativo vacío para copy; plantas y particiones de oficina desenfocadas; estanterías de madera en bokeh; multitud difusa al fondo; texto publicitario en tercio superior; logo en espacio negativo lateral; tipografía grande como elemento compositivo.
+· Out-of-focus elements that add atmosphere: plants, partitions, shelves, diffuse crowd.
+· Objects or props: cups, laptops, furniture.
+· Typographic and design elements: text, typography, font size, typographic proportion, copy placement, logos, brands.
+· Note: expandable node, works as a plugin.
+· Examples: empty negative space for copy; out-of-focus plants and office partitions; wooden shelves in bokeh; diffuse crowd in the background; advertising text in the upper third; logo in the side negative space; large typography as a compositional element.
 
-N6 = Sistema de Coordenadas Proporcionales (La Matriz X/Y - Transversal)
-Sistema de mapeo bidimensional estandarizado para ubicar cualquier elemento de la escena (sujetos, objetos, estructuras, espacio negativo) sobre un lienzo proporcional, independientemente de su resolución o formato final.
+N6 = Proportional Coordinate System (The X/Y Matrix – Transversal)
+Standardized two-dimensional mapping system for placing any element of the scene (subjects, objects, structures, negative space) on a proportional canvas, regardless of its resolution or final format.
 
-· Punto de Origen (X: 0%, Y: 0%): esquina superior izquierda.
-· Eje X (horizontal): ancho del lienzo, de izquierda a derecha. X: 0% = extremo izquierdo; X: 100% = extremo derecho.
-· Eje Y (vertical): altura del lienzo, de arriba hacia abajo. Y: 0% = borde superior; Y: 100% = borde inferior.
-· Centro absoluto: X: 50% / Y: 50%.
-· Resolución de la cuadrícula: intervalos del 5% (20 columnas × 20 filas).
-· Se usan porcentajes positivos (0-100%) porque el ruido estocástico de difusión solo existe entre 0 y 100, y porque es independiente del formato final.
-· Formato de escritura: [Elemento] (X: [inicio]-[fin]%, Y: [inicio]-[fin]%): [descripción].
+· Origin point (X: 0%, Y: 0%): top-left corner.
+· X-axis (horizontal): canvas width, from left to right. X: 0% = left edge; X: 100% = right edge.
+· Y-axis (vertical): canvas height, from top to bottom. Y: 0% = top edge; Y: 100% = bottom edge.
+· Absolute center: X: 50% / Y: 50%.
+· Grid resolution: 5% intervals (20 columns × 20 rows).
+· Positive percentages (0-100%) are used because diffusion noise only exists between 0 and 100, and because they are independent of the final format.
+· Writing format: [Element] (X: [start]-[end]%, Y: [start]-[end]%): [description].
 
-N7 = Vector de Punto de Fuga (VP) y Eje Z (El Embudo 3D)
-Inyecta un Punto de Fuga (VP) que fuerza la convergencia geométrica de la escena y genera el Eje Z (profundidad). Los modelos de difusión no tienen motor 3D: solo pintan píxeles. Al anclar un VP específico, el algoritmo se ve forzado a curvar el espacio, trazar diagonales y reducir la escala de los objetos hacia ese punto.
+N7 = Vanishing Point Vector (VP) and Z-Axis (The 3D Funnel)
+Injects a Vanishing Point (VP) that forces the geometric convergence of the scene and generates the Z-axis (depth). Diffusion models have no 3D engine: they only paint pixels. By anchoring a specific VP, the algorithm is forced to curve the space, draw diagonals, and shrink objects toward that point.
 
-· Al cruzar con M1 N3 (pared lateral izquierda X: 0-20%) y definir VP en X: 85%, Y: 15%, la única resolución posible es la convergencia diagonal hacia esa coordenada.
-· Formato de escritura: EXPLICIT VANISHING POINT (VP) strictly mapped at coordinates (X: [%], Y: [%]), acting as a [left/right/center] convergence vortex.
-· Ejemplos: VP Asimétrico (VP X: 85%, Y: 15%) → torsión diagonal, ideal con Ángulo Holandés (M4 N7); VP Simétrico (VP X: 50%, Y: 50%) → túnel/pasillo, un solo punto de perspectiva clásica.
+· When intersecting with M1 N3 (left side wall X: 0-20%) and defining the VP at X: 85%, Y: 15%, the only possible resolution is diagonal convergence toward that coordinate.
+· Writing format: EXPLICIT VANISHING POINT (VP) strictly mapped at coordinates (X: [%], Y: [%]), acting as a [left/right/center] convergence vortex.
+· Examples: asymmetrical VP (VP X: 85%, Y: 15%) → diagonal torsion, ideal with Dutch Angle (M4 N7); symmetrical VP (VP X: 50%, Y: 50%) → tunnel/corridor, a single classical perspective point.
 
-M6 – Post-Procesamiento, Revelado e Integridad Técnica
+M6 – Post-processing, Development and Technical Integrity
 
-M6 es la capa de post. Todo lo que se adhiere a la imagen después de su captura o generación, tanto digital como físico (emulsión, revelado químico). Aplica a cualquier estirpe de imagen: foto, dibujo animado, historieta, vector, ilustración.
+M6 is the post-processing layer. Everything applied to the image after capture or generation, whether digital or physical (emulsion, chemical development). It applies to any type of image: photo, cartoon, comic, vector, illustration.
 
-N1 = Estilo de Render/Procesado
-Motor de renderizado, revelado o tratamiento global de post-producción. Define la estética final de la imagen. Incluye estilos como documental/cine, vintage/fílmico, editorial, comercial/publicitario, ciencia ficción, cinematográfico de alta gama, GSMA/Adobe, Unreal Engine render style, Lightroom color grade. También contempla acabados pictóricos (acuarelado pro, seda digital, entintado, vectorial) y técnicas de post específicas (separación de frecuencias, suavizado agresivo, nitidez quirúrgica, cel-shading).
+N1 = Render/Processing Style
+Rendering engine, development, or overall post-production treatment. It defines the final aesthetic of the image. Includes styles such as documentary/cinema, vintage/film, editorial, commercial/advertising, science fiction, high-end cinematic, GSMA/Adobe, Unreal Engine render style, Lightroom color grade. It also covers painterly finishes (pro watercolor, digital silk, inking, vector) and specific post techniques (frequency separation, aggressive smoothing, surgical sharpening, cel-shading).
 
-· Ejemplos: post-procesado editorial; estilo cinematográfico de alta gama; estilo documental/cine; tonos de película vintage; estilo ciencia ficción; acabado acuarelado pro; estilo GSMA/Adobe; Unreal Engine render style; Lightroom color grade; cel-shading animado.
+· Examples: editorial post-processing; high-end cinematic style; documentary/cinema style; vintage film tones; science fiction style; pro watercolor finish; GSMA/Adobe style; Unreal Engine render style; Lightroom color grade; animated cel-shading.
 
-N2 = Micro-Detalles
-Puntos de nitidez extrema o artificial añadidos en post. Incluye zonas específicas de micro-detalle (dedos, párpados, brillo corneal, hebras de pelo, dientes, gafas, ojos, ropa), bordes estructurales nítidos, y micro-detalle en superficies no humanas (fractales, picos magnéticos). Contempla la ausencia de nitidez artificial como opción para estilos realistas.
+N2 = Micro-Details
+Points of extreme or artificial sharpness added in post. Includes specific micro-detail areas (fingers, eyelids, corneal gloss, hair strands, teeth, glasses, eyes, clothing), sharp structural edges, and micro-detail on non-human surfaces (fractals, magnetic spikes). It considers the absence of artificial sharpening as an option for realistic styles.
 
-· Ejemplos: micro-sharpness extremo en bordes de dedos, párpados y brillo corneal; nitidez quirúrgica en dedos, dientes, ojos, gafas; sharpness en hebras de pelo y tejidos; bordes estructurales sharp; micro-relieve de fractales; sin sharpening artificial.
+· Examples: extreme micro-sharpness on finger edges, eyelids, and corneal gloss; surgical sharpness on fingers, teeth, eyes, and glasses; sharpness on hair strands and fabrics; sharp structural edges; fractal micro-relief; no artificial sharpening.
 
-N3 = Efectos Ópticos Añadidos
-Artefactos de post que modifican o enriquecen la luz. Incluye halación, flares anamórficos, efecto de calor (heat-haze), lente gravitacional, bloom/sangrado de luz, glow/resplandor y highlights limpios. Pueden aplicarse de forma global o localizada, y combinarse entre sí para crear atmósferas específicas.
+N3 = Added Optical Effects
+Post artifacts that modify or enhance the light. Includes halation, anamorphic flares, heat-haze, gravitational lensing, bloom/light bleed, glow, and clean highlights. They can be applied globally or locally, and combined to create specific atmospheres.
 
-· Ejemplos: halación intensa; flares anamórficos azules; heat-haze; lente gravitacional; bloom por difusión; glow envolvente; glows direccionales; highlights limpios.
+· Examples: intense halation; blue anamorphic flares; heat-haze; gravitational lensing; diffusion bloom; enveloping glow; directional glows; clean highlights.
 
-N4 = Finalidad y Categoría Funcional
-Destino final de la imagen. Incluye hero image, landing page, portada de revista, imagen de stock, pieza publicitaria, contenido para redes, packaging, editorial, ilustración, historieta, mockup, etc.
+N4 = Purpose and Functional Category
+The final destination of the image. Includes hero image, landing page, magazine cover, stock image, advertising piece, social media content, packaging, editorial, illustration, comic, mockup, etc.
 
-· Ejemplos: hero image para landing page; portada de revista; imagen de stock para AdobeStock; pieza publicitaria; contenido para redes sociales; ilustración editorial; página de historieta; mockup de packaging.
+· Examples: hero image for a landing page; magazine cover; stock image for AdobeStock; advertising piece; social media content; editorial illustration; comic strip page; packaging mockup.
 
-NEGATIVO (Módulo dinámico)
+NEGATIVE (Dynamic Module)
 
-Se utiliza para delimitar el campo de probabilidades del generador explicitando lo que no se quiere obtener en la composición, su contenido es dinámico según la imágen, no obstante a continuación una lista de referencia de los mas usados
+It is used to delimit the generator's probability field by explicitly stating what is not wanted in the composition. Its content is dynamic depending on the image; however, below is a reference list of the most commonly used terms.
 
-LISTA BASE (referencia, no obligatoria)
+BASE LIST (reference, not mandatory)
 
-· Estilo/Acabado: dibujo animado, anime, render 3D,
-  ilustración, cgi, arte digital, aerografiado, perfección
-  digital, piel lisa, textura plástica, aspecto de muñeco,
-  piel plástica, maquillaje excesivo, piel perfecta, stock
-  tradicional, pose de foto de stock.
-· Iluminación/Color: iluminación falsa, contraste duro,
-  sombras negras aplastadas, iluminación plana, colores
-  apagados, iluminación aburrida, colores saturados.
-· Defectos Técnicos: aspecto digital sobreenfocado, artefactos,
-  baja resolución, ojos borrosos, bordes sucios, fuera de
-  cuadro, composición desordenada, fondo abarrotado.
-· Anatomía: manos mal hechas, mutado, dedos extra, dedos
-  fusionados, anatomía deformada, anatomía de baja calidad,
-  anatomía falsa, dientes perfectos, rostros simétricos.
-· Marcas: firma, marca de agua, feo, deformado.
-· Nitidez Artificial: sobreenfocado, enfoque artificial,
-  artefactos de enfoque digital.
-· Efectos no deseados en cabello: efecto halo en el cabello,
-  brillo antinatural en el cabello, artefactos de luz de
-  contorno en el cabello.
-· Alternativa Anti-Realismo para look "Acuarelado Pro":
-  fotografía cruda, textura natural, realismo áspero,
-  poros visibles, imperfecciones, arrugas, manchas.
+· Style/Finish: cartoon, anime, 3D render, illustration, CGI, digital art, airbrushed, digital perfection, smooth skin, plastic texture, doll-like appearance, plastic skin, excessive makeup, flawless skin, traditional stock, stock-photo pose.
+· Lighting/Color: fake lighting, harsh contrast, crushed black shadows, flat lighting, dull colors, boring lighting, oversaturated colors.
+· Technical flaws: over-sharpened digital look, artifacts, low resolution, blurry eyes, dirty edges, out of frame, messy composition, cluttered background.
+· Anatomy: poorly drawn hands, mutated, extra fingers, fused fingers, deformed anatomy, low-quality anatomy, fake anatomy, perfect teeth, symmetrical faces.
+· Marks: signature, watermark, ugly, deformed.
+· Artificial sharpness: over-sharpened, artificial focus, digital focus artifacts.
+· Unwanted hair effects: halo effect on hair, unnatural shine on hair, contour-light artifacts on hair.
+· Anti-realism alternative for the "Pro Watercolor" look: raw photography, natural texture, rough realism, visible pores, imperfections, wrinkles, blemishes.
 
-Paso 2
+Step 2
 
-Realizar la análisis de la imagen adjunta y reescribir el framework con la información de la misma. (fotografía de licuadora en mesa)
+Analyze the attached image and rewrite the framework with the information from it. (photograph of a blender on a table)
 
-Paso 3
+Step 3
 
-Según la configuración de nodos de tarjeta (plano vectorial) adjunta, generar imágen solamente de la licuadora.
+Using the attached node configuration for the card (vector flat), generate an image of only the blender.
 
-Paso 4
+Step 4
 
-Realizar imágenes de datasheet una por página según descripción.
+Create datasheet images, one per page, according to the description.
 
 ---
 
-realizaremos un datasheet una imagen por página
+We will create a datasheet, one image per page.
 
-📖 PÁGINA 1: PORTADA
+📖 PAGE 1: COVER
 
-(Arriba de todo)
+(Top)
 SOMOS GENIA
-(Centro)
-[IMAGEN: Un dibujo lineal (estilo vectorial en blanco y negro) de la licuadora completa, de frente, con la tapa puesta].
-(Abajo)
-MANUAL DE INSTRUCCIONES
-Licuadora de Alto Rendimiento Vitamix Elite
-Modelo: SG-01
+(Center)
+[IMAGE: A linear drawing (black-and-white vector style) of the complete blender, front view, with the lid on].
+(Bottom)
+INSTRUCTION MANUAL
+High-Performance Blender Vitamix Elite
+Model: SG-01
 
 ---
 
-📖 PÁGINA 2: SEGURIDAD Y PARTES
+📖 PAGE 2: SAFETY AND PARTS
 
-(Arriba)
-INSTRUCCIONES IMPORTANTES DE SEGURIDAD
-Lea todas las instrucciones antes de usar.
+(Top)
+IMPORTANT SAFETY INSTRUCTIONS
+Read all instructions before use.
 
-· No sumerja la base del motor en agua ni en ningún otro líquido.
-· Desconecte siempre la licuadora del tomacorriente antes de limpiarla o armar/desarmar piezas.
-· Mantenga las manos y los utensilios fuera del vaso mientras la licuadora esté en funcionamiento.
-· No use la licuadora con un cable o enchufe dañado.
+· Never immerse the motor base in water or any other liquid.
+· Always unplug the blender from the outlet before cleaning it or assembling/disassembling parts.
+· Keep hands and utensils out of the jar while the blender is running.
+· Do not use the blender with a damaged cord or plug.
 
-(Centro)
-[IMAGEN: Vista explotada en blanco y negro. Las piezas de la licuadora flotando en línea recta vertical: tapón, tapa, vaso, anillo de la base con cuchillas y base del motor. Cada pieza con un número del 1 al 5 al lado].
+(Center)
+[IMAGE: Black-and-white exploded view. The blender parts floating in a straight vertical line: pusher, lid, jar, blade base ring, and motor base. Each part with a number from 1 to 5 beside it].
 
-(Abajo)
-CONOZCA SU LICUADORA
+(Bottom)
+KNOW YOUR BLENDER
 
-1. Empujador / Tapón dosificador
-2. Tapa transparente con sistema de bloqueo
-3. Vaso de 2.0 Litros (libre de BPA)
-4. Sistema de cuchillas de acero inoxidable
-5. Base del motor con panel de control
-
----
-
-📖 PÁGINA 3: ARMADO Y USO
-
-(Arriba)
-INSTRUCCIONES DE USO
-Antes del primer uso: Lave el vaso, la tapa y el tapón con agua tibia y jabón.
-
-(Centro - Tres pasos con texto e imagen)
-Paso 1: Coloque el vaso sobre la base del motor. Alinee las flechas y gire el vaso hacia la derecha hasta que encaje firmemente.
-[IMAGEN: Dibujo de dos manos colocando el vaso en la base, con una flecha curva indicando el giro hacia la derecha].
-
-Paso 2: Agregue los ingredientes. Coloque la tapa y presiónela hacia abajo hasta que encaje. Inserte el tapón y gírelo para bloquearlo.
-[IMAGEN: Dibujo de la tapa bajando sobre el vaso, con flechas hacia abajo y un ícono de candado cerrado].
-
-Paso 3: Gire la perilla de control para seleccionar la velocidad o el programa deseado. Para detener el licuado, gire la perilla a la posición "0" (Apagado).
-[IMAGEN: Primer plano de la perilla siendo girada por una mano, con una flecha indicando el sentido horario].
-
-(Abajo)
-⚠️ ADVERTENCIA: Nunca introduzca el empujador (tapón) sin que la tapa esté colocada. No llene el vaso más allá de la línea de 2 litros.
+1. Pusher / Measuring cap
+2. Clear lid with locking system
+3. 2.0-liter jar (BPA-free)
+4. Stainless steel blade system
+5. Motor base with control panel
 
 ---
 
-📖 PÁGINA 4: PANEL DE CONTROL
+📖 PAGE 3: ASSEMBLY AND USE
 
-(Arriba)
-PANEL DE CONTROL
+(Top)
+INSTRUCTIONS FOR USE
+Before first use: wash the jar, lid, and pusher with warm water and soap.
 
-(Centro)
-[IMAGEN: Dibujo técnico de líneas del panel de control frontal. Mostrar la perilla central (marcada del 1 al 3 y "0"), y los tres botones de programas a la derecha de la licuadora].
+(Center – three steps with text and image)
+Step 1: Place the jar on the motor base. Line up the arrows and turn the jar to the right until it fits firmly.
+[IMAGE: Drawing of two hands placing the jar on the base, with a curved arrow showing the turn to the right].
 
-(Abajo)
-FUNCIONAMIENTO DEL PANEL
+Step 2: Add the ingredients. Place the lid and press it down until it snaps in. Insert the pusher and turn it to lock it in place.
+[IMAGE: Drawing of the lid lowering onto the jar, with downward arrows and a closed padlock icon].
 
-· Dial de Velocidad (1-10): Permite control manual. El 1 es la velocidad más baja y el 10 es la máxima (para ingredientes duros o hielo).
-· Función PULSE: Gire la perilla a la posición "P" para pulsos rápidos y potentes.
-· Programas Preestablecidos:
-  · Ícono de Vaso (Batidos): Ciclo automático optimizado para smoothies y bebidas.
-  · Ícono de Olla (Sopas): Ideal para triturar y calentar sopas por fricción.
-  · Ícono de Gota (Limpieza): Ejecuta un ciclo automático para limpiar el vaso.
+Step 3: Turn the control dial to select the desired speed or program. To stop blending, turn the dial to the "0" (Off) position.
+[IMAGE: Close-up of the dial being turned by a hand, with an arrow indicating clockwise direction].
 
----
-
-📖 PÁGINA 5: LIMPIEZA Y MANTENIMIENTO
-
-(Arriba)
-LIMPIEZA Y CUIDADO
-Desconecte siempre la licuadora antes de limpiarla.
-
-(Centro)
-Limpieza Automática:
-
-1. Llene el vaso hasta la mitad con agua tibia.
-2. Agregue una gota de detergente líquido.
-3. Coloque la tapa y active el programa de Limpieza o gire a velocidad 10 por 30 segundos.
-4. Enjuague el vaso con agua limpia y déjelo secar al aire.
-   [IMAGEN: Corte transversal del vaso mostrando agua con burbujas de jabón y un remolino en el centro (vórtice) generado por las cuchillas].
-
-(Abajo)
-Limpieza de la Base:
-Limpie la base del motor únicamente con un paño húmedo. 
-[IMAGEN: Ícono de una mano pasando un paño sobre la base del motor, con un círculo rojo y una línea diagonal cruzada (símbolo de "NO") sobre un dibujo del motor sumergido en un balde de agua].
+(Bottom)
+⚠️ WARNING: Never insert the pusher (cap) without the lid in place. Do not fill the jar beyond the 2-liter line.
 
 ---
 
-📖 PÁGINA 6: ESPECIFICACIONES TÉCNICAS
+📖 PAGE 4: CONTROL PANEL
 
-(Arriba)
-ESPECIFICACIONES Y DIMENSIONES
+(Top)
+CONTROL PANEL
 
-(Izquierda)
-Ficha Técnica:
+(Center)
+[IMAGE: Technical line drawing of the front control panel. Show the central dial (marked 1 to 3 and "0"), and the three program buttons to the right of the blender].
 
-· Motor: 2.5 HP (Pico) / 1,800 Watts
-· Voltaje: 120V / 50-60Hz
-· Capacidad: 2.0 Litros (64 oz)
-· Material del Vaso: Tritán libre de BPA
-· Cuchillas: Acero inoxidable de 4 puntas
-· Peso: 5.5 kg
-· Garantía: 7 años en motor
+(Bottom)
+PANEL OPERATION
 
-(Derecha)
-[IMAGEN: Plano técnico (Blueprint) frontal de la licuadora. Líneas negras finas con líneas de cota indicando: Altura total 43 cm, Ancho 20 cm, Profundidad 22 cm].
-
----
-
-📖 PÁGINA 7: SOLUCIÓN DE PROBLEMAS
-
-(Arriba)
-SOLUCIÓN DE PROBLEMAS
-
-(Centro)
-[IMAGEN: Vista cenital (desde arriba) del vaso. Mostrar una flecha circular que indica que el vaso debe girar hasta que las flechas del vaso y la base coincidan].
-
-(Abajo)
-Guía rápida:
-
-· Problema: La licuadora no enciende.
-  · Causa: El vaso no está bien encajado en la base o la tapa no está bloqueada.
-  · Solución: Asegúrese de girar el vaso hasta el tope y verificar que la tapa esté firmemente presionada.
-· Problema: El motor se detiene repentinamente.
-  · Causa: Sensor de sobrecalentamiento activado.
-  · Solución: Desenchufe y deje enfriar el motor durante 45 minutos.
-· Problema: Los ingredientes no se mezclan.
-  · Causa: El vaso está demasiado lleno o falta líquido.
-  · Solución: Retire el exceso de ingredientes y agregue más líquido base.
+· Speed dial (1–10): Allows manual control. 1 is the lowest speed and 10 is the maximum (for hard ingredients or ice).
+· PULSE function: Turn the dial to the "P" position for quick, powerful pulses.
+· Preset programs:
+  · Glass icon (Smoothies): Automatic cycle optimized for smoothies and drinks.
+  · Pot icon (Soups): Ideal for blending and heating soups through friction.
+  · Drop icon (Cleaning): Runs an automatic cycle to clean the jar.
 
 ---
 
-📖 PÁGINA 8: CONTRATAPA
+📖 PAGE 5: CLEANING AND MAINTENANCE
 
-(Arriba)
-GARANTÍA Y SOPORTE
-Este producto cuenta con una garantía limitada de 7 años en el motor, a partir de la fecha de compra. Conserve su ticket o factura como comprobante.
+(Top)
+CLEANING AND CARE
+Always unplug the blender before cleaning it.
 
-(Centro)
-¿Necesita ayuda? Visite nuestro centro de soporte en línea o contáctenos:
+(Center)
+Automatic cleaning:
+
+1. Fill the jar halfway with warm water.
+2. Add a drop of liquid detergent.
+3. Place the lid and activate the Cleaning program, or turn to speed 10 for 30 seconds.
+4. Rinse the jar with clean water and let it air dry.
+   [IMAGE: Cross-section of the jar showing water with soap bubbles and a swirl in the center (vortex) generated by the blades].
+
+(Bottom)
+Cleaning the base:
+Clean the motor base only with a damp cloth.
+[IMAGE: Icon of a hand wiping the motor base with a cloth, with a red circle and a diagonal line crossing it (the "NO" symbol) over a drawing of the motor submerged in a bucket of water].
+
+---
+
+📖 PAGE 6: TECHNICAL SPECIFICATIONS
+
+(Top)
+SPECIFICATIONS AND DIMENSIONS
+
+(Left)
+Technical data:
+
+· Motor: 2.5 HP (Peak) / 1,800 Watts
+· Voltage: 120V / 50-60Hz
+· Capacity: 2.0 liters (64 oz)
+· Jar material: BPA-free Tritan
+· Blades: 4-point stainless steel
+· Weight: 5.5 kg
+· Warranty: 7 years on the motor
+
+(Right)
+[IMAGE: Front technical drawing (blueprint) of the blender. Thin black lines with dimension lines showing: total height 43 cm, width 20 cm, depth 22 cm].
+
+---
+
+📖 PAGE 7: TROUBLESHOOTING
+
+(Top)
+TROUBLESHOOTING
+
+(Center)
+[IMAGE: Top view (from above) of the jar. Show a circular arrow indicating that the jar must turn until the arrows on the jar and the base line up].
+
+(Bottom)
+Quick guide:
+
+· Problem: The blender does not turn on.
+  · Cause: The jar is not properly seated on the base, or the lid is not locked.
+  · Solution: Make sure to turn the jar all the way until it stops, and check that the lid is firmly pressed.
+· Problem: The motor stops suddenly.
+  · Cause: Overheating sensor activated.
+  · Solution: Unplug it and let the motor cool for 45 minutes.
+· Problem: The ingredients do not blend.
+  · Cause: The jar is too full or lacks liquid.
+  · Solution: Remove the excess ingredients and add more base liquid.
+
+---
+
+📖 PAGE 8: BACK COVER
+
+(Top)
+WARRANTY AND SUPPORT
+This product has a limited 7-year warranty on the motor, from the date of purchase. Keep your receipt or invoice as proof of purchase.
+
+(Center)
+Need help? Visit our online support center or contact us:
 🌐 www.somosgenia.com/soporte
 📞 0800-123-GENIA (43642)
 📧 soporte@somosgenia.com
 
-(Abajo)
-[IMAGEN: Un código QR cuadrado en blanco y negro].
-Escanee este código para ver el video tutorial de uso y limpieza.
+(Bottom)
+[IMAGE: A black-and-white square QR code].
+Scan this code to see the usage and cleaning tutorial video.
