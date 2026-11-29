@@ -38,6 +38,8 @@ The Obelisco rendered with fine detail: signage, people, vehicles and architectu
 
 Built for corporate and professional use: product design, architecture, corporate infographics and brand content. Each project shows what the framework demonstrates.
 
+> **Note on the images:** the images in this gallery are illustrative examples of what the framework can generate. They may show technical discrepancies with reality (for example in fine details, text, proportions or physical accuracy). They do not guarantee any specific result.
+
 ### 🏛️ Architecture & Interiors
 <div align="center">
   <a href="./case-studies/architecture"><img src="case-studies/architecture/architecture.png" width="500"></a>
