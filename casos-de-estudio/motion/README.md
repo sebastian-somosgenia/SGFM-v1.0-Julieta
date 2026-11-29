@@ -4,7 +4,7 @@
 
 | Full Body Wide Shot | Action Pose | Close-up Detail |
 | :---: | :---: | :---: |
-| ![Mocap 1](motion_001.jpg) | ![Mocap 2](motion_002.jpg) | ![Mocap 3](motion_003.jpg) |
+| ![Mocap 1](motion-001.jpg) | ![Mocap 2](motion-002.jpg) | ![Mocap 3](motion-003.jpg) |
 
 *(The exact prompt is available in the `prompt.txt` file inside this folder).*
 

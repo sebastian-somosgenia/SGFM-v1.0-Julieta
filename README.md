@@ -30,6 +30,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 ### Case Studies (R&D)
 *   🏛️ **[Architecture](./casos-de-estudio/architecture)** - High-end interior visualization.
+*   🐱 **[Gatos](./assets/proyectos/gatos)** - Cat photos and videos.
 *   🦍 **[Gorila](./casos-de-estudio/gorila)** - Hyperrealistic animal textures.
 *   🎥 **[Motion](./casos-de-estudio/motion)** - VFX, Mocap suits, and anatomical integrity.
 
@@ -46,7 +47,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 <div align="center">
   <a href="./assets/proyectos/motor">
-    <img src="assets/proyectos/motor/motor_001.jpg" width="500">
+    <img src="assets/proyectos/motor/motor-001.jpg" width="500">
   </a>
 </div>
 
@@ -133,9 +134,18 @@ However, if you want the **Shortcut**, the ready-to-use assets, and the pre-conf
 
 ---
 
+---
+
 ## 🗂️ Índice completo del repositorio
 
 Todo lo que contiene el repo, carpeta por carpeta. Cada enlace lleva al archivo directamente.
+
+### Raíz del repositorio
+
+- 📄 [LICENSE.txt](./LICENSE.txt)
+- 📄 [README.md](./README.md)
+- 📄 [SGFM-v1.0-JULIETA.md](./SGFM-v1.0-JULIETA.md)
+- 📄 [explicacion.txt](./explicacion.txt)
 
 ### `assets/proyectos/astronauta/`
 3 imágenes · 0 videos · 0 textos
@@ -145,8 +155,8 @@ Todo lo que contiene el repo, carpeta por carpeta. Cada enlace lleva al archivo 
 ### `assets/proyectos/gatos/`
 0 imágenes · 2 videos · 0 textos
 
-- 🎥 [video_01.mp4](./assets/proyectos/gatos/video_01.mp4)
-- 🎥 [video_02.mp4](./assets/proyectos/gatos/video_02.mp4)
+- 🎥 [video-01.mp4](./assets/proyectos/gatos/video-01.mp4)
+- 🎥 [video-02.mp4](./assets/proyectos/gatos/video-02.mp4)
 
 ### `assets/proyectos/gatos/fotos-1/`
 6 imágenes · 0 videos · 0 textos
@@ -159,9 +169,9 @@ Todo lo que contiene el repo, carpeta por carpeta. Cada enlace lleva al archivo 
 - 🖼️ Imágenes: [fotos-2-001.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-001.jpeg), [fotos-2-002.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-002.jpeg), [fotos-2-003.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-003.jpeg), [fotos-2-004.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-004.jpeg), [fotos-2-005.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-005.jpeg), [fotos-2-006.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-006.jpeg), [fotos-2-007.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-007.jpeg), [fotos-2-008.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-008.jpeg)
 
 ### `assets/proyectos/guerrero/`
-12 imágenes · 1 videos · 0 textos
+12 imágenes · 1 video · 0 textos
 
-- 🎥 [video_01.mp4](./assets/proyectos/guerrero/video_01.mp4)
+- 🎥 [video-01.mp4](./assets/proyectos/guerrero/video-01.mp4)
 - 🖼️ Imágenes: [guerrero-001.webp](./assets/proyectos/guerrero/guerrero-001.webp), [guerrero-002.webp](./assets/proyectos/guerrero/guerrero-002.webp), [guerrero-003.webp](./assets/proyectos/guerrero/guerrero-003.webp), [guerrero-004.webp](./assets/proyectos/guerrero/guerrero-004.webp), [guerrero-005.webp](./assets/proyectos/guerrero/guerrero-005.webp), [guerrero-006.webp](./assets/proyectos/guerrero/guerrero-006.webp), [guerrero-007.jpg](./assets/proyectos/guerrero/guerrero-007.jpg), [guerrero-008.webp](./assets/proyectos/guerrero/guerrero-008.webp), [guerrero-009.webp](./assets/proyectos/guerrero/guerrero-009.webp), [guerrero-010.webp](./assets/proyectos/guerrero/guerrero-010.webp), [guerrero-011.jpg](./assets/proyectos/guerrero/guerrero-011.jpg), [guerrero-012.jpg](./assets/proyectos/guerrero/guerrero-012.jpg)
 
 ### `assets/proyectos/montanas/`
@@ -172,21 +182,21 @@ Todo lo que contiene el repo, carpeta por carpeta. Cada enlace lleva al archivo 
 ### `assets/proyectos/motor/`
 3 imágenes · 0 videos · 0 textos
 
-- 🖼️ Imágenes: [motor_001.jpg](./assets/proyectos/motor/motor_001.jpg), [motor_002.jpg](./assets/proyectos/motor/motor_002.jpg), [motor_003.jpg](./assets/proyectos/motor/motor_003.jpg)
+- 🖼️ Imágenes: [motor-001.jpg](./assets/proyectos/motor/motor-001.jpg), [motor-002.jpg](./assets/proyectos/motor/motor-002.jpg), [motor-003.jpg](./assets/proyectos/motor/motor-003.jpg)
 
 ### `assets/proyectos/naranja-y-connie/`
-0 imágenes · 1 videos · 0 textos
+0 imágenes · 1 video · 0 textos
 
-- 🎥 [video_01.mp4](./assets/proyectos/naranja-y-connie/video_01.mp4)
+- 🎥 [video-01.mp4](./assets/proyectos/naranja-y-connie/video-01.mp4)
 
 ### `assets/proyectos/naranja-y-connie/dibujos-animados/`
 0 imágenes · 5 videos · 0 textos
 
-- 🎥 [video_01.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video_01.mp4)
-- 🎥 [video_02.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video_02.mp4)
-- 🎥 [video_03.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video_03.mp4)
-- 🎥 [video_04.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video_04.mp4)
-- 🎥 [video_05.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video_05.mp4)
+- 🎥 [video-01.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video-01.mp4)
+- 🎥 [video-02.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video-02.mp4)
+- 🎥 [video-03.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video-03.mp4)
+- 🎥 [video-04.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video-04.mp4)
+- 🎥 [video-05.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video-05.mp4)
 
 ### `assets/proyectos/naranja-y-connie/imagenes-checkpoints/`
 8 imágenes · 0 videos · 0 textos
@@ -199,16 +209,16 @@ Todo lo que contiene el repo, carpeta por carpeta. Cada enlace lleva al archivo 
 - 🖼️ Imágenes: [obelisco-001.jpg](./assets/proyectos/obelisco/obelisco-001.jpg), [obelisco-002.jpg](./assets/proyectos/obelisco/obelisco-002.jpg), [obelisco-003.jpg](./assets/proyectos/obelisco/obelisco-003.jpg), [obelisco-004.jpg](./assets/proyectos/obelisco/obelisco-004.jpg), [obelisco-005.jpg](./assets/proyectos/obelisco/obelisco-005.jpg), [obelisco-006.jpg](./assets/proyectos/obelisco/obelisco-006.jpg)
 
 ### `assets/proyectos/robots/`
-6 imágenes · 1 videos · 0 textos
+6 imágenes · 1 video · 0 textos
 
-- 🎥 [video_01.mp4](./assets/proyectos/robots/video_01.mp4)
+- 🎥 [video-01.mp4](./assets/proyectos/robots/video-01.mp4)
 - 🖼️ Imágenes: [robots-001.png](./assets/proyectos/robots/robots-001.png), [robots-002.png](./assets/proyectos/robots/robots-002.png), [robots-003.png](./assets/proyectos/robots/robots-003.png), [robots-004.png](./assets/proyectos/robots/robots-004.png), [robots-005.png](./assets/proyectos/robots/robots-005.png), [robots-006.png](./assets/proyectos/robots/robots-006.png)
 
 ### `assets/proyectos/samurai/`
 7 imágenes · 2 videos · 0 textos
 
-- 🎥 [video_01.mp4](./assets/proyectos/samurai/video_01.mp4)
-- 🎥 [video_02.mp4](./assets/proyectos/samurai/video_02.mp4)
+- 🎥 [video-01.mp4](./assets/proyectos/samurai/video-01.mp4)
+- 🎥 [video-02.mp4](./assets/proyectos/samurai/video-02.mp4)
 - 🖼️ Imágenes: [portada.webp](./assets/proyectos/samurai/portada.webp), [samurai-001.webp](./assets/proyectos/samurai/samurai-001.webp), [samurai-002.webp](./assets/proyectos/samurai/samurai-002.webp), [samurai-003.webp](./assets/proyectos/samurai/samurai-003.webp), [samurai-004.webp](./assets/proyectos/samurai/samurai-004.webp), [samurai-005.webp](./assets/proyectos/samurai/samurai-005.webp), [samurai-006.webp](./assets/proyectos/samurai/samurai-006.webp)
 
 ### `assets/tarjetas/`
@@ -222,13 +232,13 @@ Todo lo que contiene el repo, carpeta por carpeta. Cada enlace lleva al archivo 
 - 🖼️ Imágenes: [tipos-001.webp](./assets/tarjetas/tipos/tipos-001.webp), [tipos-002.webp](./assets/tarjetas/tipos/tipos-002.webp), [tipos-003.webp](./assets/tarjetas/tipos/tipos-003.webp), [tipos-004.webp](./assets/tarjetas/tipos/tipos-004.webp)
 
 ### `casos-de-estudio/3d/`
-3 imágenes · 0 videos · 1 textos
+3 imágenes · 0 videos · 1 texto
 
 - 📝 [prompt.txt](./casos-de-estudio/3d/prompt.txt)
-- 🖼️ Imágenes: [3d_001.jpg](./casos-de-estudio/3d/3d_001.jpg), [3d_002.jpg](./casos-de-estudio/3d/3d_002.jpg), [3d_003.jpg](./casos-de-estudio/3d/3d_003.jpg)
+- 🖼️ Imágenes: [3d-001.jpg](./casos-de-estudio/3d/3d-001.jpg), [3d-002.jpg](./casos-de-estudio/3d/3d-002.jpg), [3d-003.jpg](./casos-de-estudio/3d/3d-003.jpg)
 
 ### `casos-de-estudio/architecture/`
-12 imágenes · 0 videos · 1 textos
+12 imágenes · 0 videos · 1 texto
 
 - 📝 [prompt.txt](./casos-de-estudio/architecture/prompt.txt)
 - 🖼️ Imágenes: [architecture-001.jpg](./casos-de-estudio/architecture/architecture-001.jpg), [architecture-002.jpg](./casos-de-estudio/architecture/architecture-002.jpg), [architecture-003.jpg](./casos-de-estudio/architecture/architecture-003.jpg), [architecture-004.jpg](./casos-de-estudio/architecture/architecture-004.jpg), [architecture-005.jpg](./casos-de-estudio/architecture/architecture-005.jpg), [architecture-006.jpg](./casos-de-estudio/architecture/architecture-006.jpg), [architecture-007.jpg](./casos-de-estudio/architecture/architecture-007.jpg), [architecture-008.jpg](./casos-de-estudio/architecture/architecture-008.jpg), [architecture-009.jpg](./casos-de-estudio/architecture/architecture-009.jpg), [architecture-010.jpg](./casos-de-estudio/architecture/architecture-010.jpg), [architecture-011.jpg](./casos-de-estudio/architecture/architecture-011.jpg), [architecture.png](./casos-de-estudio/architecture/architecture.png)
@@ -236,8 +246,8 @@ Todo lo que contiene el repo, carpeta por carpeta. Cada enlace lleva al archivo 
 ### `casos-de-estudio/gorila/`
 0 imágenes · 0 videos · 2 textos
 
-- 📝 [prompt_2521.txt](./casos-de-estudio/gorila/prompt_2521.txt)
-- 📝 [prompt_861.txt](./casos-de-estudio/gorila/prompt_861.txt)
+- 📝 [prompt-2521.txt](./casos-de-estudio/gorila/prompt-2521.txt)
+- 📝 [prompt-861.txt](./casos-de-estudio/gorila/prompt-861.txt)
 
 ### `casos-de-estudio/gorila/copiloto/`
 6 imágenes · 0 videos · 0 textos
@@ -262,19 +272,20 @@ Todo lo que contiene el repo, carpeta por carpeta. Cada enlace lleva al archivo 
 ### `casos-de-estudio/gorila/videos/`
 0 imágenes · 2 videos · 0 textos
 
-- 🎥 [video_prompt_01.mp4](./casos-de-estudio/gorila/videos/video_prompt_01.mp4)
-- 🎥 [video_prompt_02.mp4](./casos-de-estudio/gorila/videos/video_prompt_02.mp4)
+- 🎥 [video-prompt-01.mp4](./casos-de-estudio/gorila/videos/video-prompt-01.mp4)
+- 🎥 [video-prompt-02.mp4](./casos-de-estudio/gorila/videos/video-prompt-02.mp4)
 
 ### `casos-de-estudio/licuadora/`
-10 imágenes · 0 videos · 1 textos
+10 imágenes · 0 videos · 1 texto · 1 PDF
 
-- 📝 [pasos_licuadora.txt](./casos-de-estudio/licuadora/pasos_licuadora.txt)
+- 📝 [pasos-licuadora.txt](./casos-de-estudio/licuadora/pasos-licuadora.txt)
+- 📄 [datasheet.pdf](./casos-de-estudio/licuadora/datasheet.pdf)
 - 🖼️ Imágenes: [licuadora-001.jpg](./casos-de-estudio/licuadora/licuadora-001.jpg), [licuadora-002.jpg](./casos-de-estudio/licuadora/licuadora-002.jpg), [licuadora-003.jpg](./casos-de-estudio/licuadora/licuadora-003.jpg), [licuadora-004.jpg](./casos-de-estudio/licuadora/licuadora-004.jpg), [licuadora-005.jpg](./casos-de-estudio/licuadora/licuadora-005.jpg), [licuadora-006.jpg](./casos-de-estudio/licuadora/licuadora-006.jpg), [licuadora-007.jpg](./casos-de-estudio/licuadora/licuadora-007.jpg), [licuadora-008.jpg](./casos-de-estudio/licuadora/licuadora-008.jpg), [licuadora-009.jpg](./casos-de-estudio/licuadora/licuadora-009.jpg), [licuadora-010.jpg](./casos-de-estudio/licuadora/licuadora-010.jpg)
 
 ### `casos-de-estudio/motion/`
-3 imágenes · 0 videos · 1 textos
+3 imágenes · 0 videos · 1 texto
 
 - 📝 [prompt.txt](./casos-de-estudio/motion/prompt.txt)
-- 🖼️ Imágenes: [motion_001.jpg](./casos-de-estudio/motion/motion_001.jpg), [motion_002.jpg](./casos-de-estudio/motion/motion_002.jpg), [motion_003.jpg](./casos-de-estudio/motion/motion_003.jpg)
+- 🖼️ Imágenes: [motion-001.jpg](./casos-de-estudio/motion/motion-001.jpg), [motion-002.jpg](./casos-de-estudio/motion/motion-002.jpg), [motion-003.jpg](./casos-de-estudio/motion/motion-003.jpg)
 
-**Total:** 139 imágenes · 14 videos · 6 textos
+**Total:** 139 imágenes · 14 videos · 6 textos · 1 PDF

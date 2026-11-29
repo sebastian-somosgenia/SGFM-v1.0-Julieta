@@ -3,8 +3,8 @@
 Full production project focusing on cultural accuracy, armor materials, and dynamic combat poses.
 
 ### Video Tests
-<video src="video_01.mp4" controls width="100%"></video>
-<video src="video_02.mp4" controls width="100%"></video>
+<video src="video-01.mp4" controls width="100%"></video>
+<video src="video-02.mp4" controls width="100%"></video>
 
 ### Image Iterations
 | 1 | 2 | 3 |

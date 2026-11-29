@@ -3,7 +3,7 @@
 Testing dynamic action poses, metallic armor reflections, and dramatic combat lighting.
 
 ### Video Tests
-<video src="video_01.mp4" controls width="100%"></video>
+<video src="video-01.mp4" controls width="100%"></video>
 
 ### Image Iterations
 | 1 | 2 | 3 |

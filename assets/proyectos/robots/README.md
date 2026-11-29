@@ -3,7 +3,7 @@
 Testing the framework's ability to render complex mechanical geometries, metallic surfaces, and emissive LED lighting.
 
 ### Video Tests
-<video src="video_01.mp4" controls width="100%"></video>
+<video src="video-01.mp4" controls width="100%"></video>
 
 ### Image Iterations
 | 1 | 2 | 3 |

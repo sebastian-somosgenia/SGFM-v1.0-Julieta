@@ -13,7 +13,13 @@ Testing the framework's ability to generate hyperrealistic fur, eye reflections,
 | ![Gato 4](assets/proyectos/gatos/fotos-2/assets/proyectos/gatos/Fotos 2/fotos-2-001.jpeg) | ![Gato 5](assets/proyectos/gatos/fotos-2/assets/proyectos/gatos/Fotos 2/fotos-2-002.jpeg) | ![Gato 6](assets/proyectos/gatos/fotos-2/assets/proyectos/gatos/Fotos 2/fotos-2-003.jpeg) |
 
 ### Video Tests
-<video src="video_01.mp4" controls width="100%"></video>
+<video src="video-01.mp4" controls width="100%"></video>
+
+
+## Subcarpetas
+
+*   📁 [Fotos 1](./fotos-1)
+*   📁 [Fotos 2](./fotos-2)
 
 ---
 [⬅️ Back to Projects](../)

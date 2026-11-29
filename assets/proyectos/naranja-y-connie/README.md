@@ -3,7 +3,7 @@
 Character interaction, stylized lighting, and 3D animation style transfer.
 
 ### Video Tests
-<video src="video_01.mp4" controls width="100%"></video>
+<video src="video-01.mp4" controls width="100%"></video>
 
 ### Animation Frames
 | 1 | 2 | 3 |

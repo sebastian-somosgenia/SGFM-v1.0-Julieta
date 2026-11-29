@@ -7,6 +7,7 @@ A massive database of over **270+ images** generated across different checkpoint
 *   ⚔️ **[Guerrero](./guerrero)** - Combat poses and dynamic lighting.
 *   🤖 **[Robots](./robots)** - Hard surface modeling and LED reflections.
 *   🎥 **[Naranja y Connie](./naranja-y-connie)** - Stylized character animation.
+*   🐱 **[Gatos](./gatos)** - Fotos y videos de gatos.
 *   🦍 **[Gorila](../../casos-de-estudio/gorila)** - Hyperrealistic animal textures.
 
 ## 🌍 Environments & Sci-Fi
