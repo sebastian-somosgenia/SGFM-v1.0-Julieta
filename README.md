@@ -138,7 +138,7 @@ However, if you want the **Shortcut**, the ready-to-use assets, and the pre-conf
 
 ---
 
-## 🗂️ Índice completo del repositorio
+## 🗂️ Complete repository index
 
 Everything in the repository, folder by folder. Each link goes directly to the file.
 
