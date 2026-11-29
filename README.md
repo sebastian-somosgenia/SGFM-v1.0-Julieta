@@ -6,7 +6,7 @@
 
 ## SOMOS GENIA MODULAR FRAMEWORK V1.0 - JULIETA
 
-By Somos Genia
+By Somos Genia, a research and development (R&D) company.
 It is a pleasure for us to present a new perspective in the field of AI, specifically within the framework of image generation. We have designed the Modular v1.0 - Julieta framework. It is used to orchestrate controlled, predictable and repeatable results based on a technical structure of seven modules; to do this, it draws on the communication system with which the computer was programmed, using the compatible structure and leaving it solely in a rendering/deployment function. Techniques include vector relationship mapping within the context window of multimodal LLM models, natural language iteration, image parameter extraction, and more.
 
 Below you will find prompt samples and examples where you can observe the versatility of the method, including realistic images as well as cartoons, blueprints, etc. There will also be video examples that can be iterated using the same prompt.
@@ -131,6 +131,8 @@ However, if you want the **Shortcut**, the ready-to-use assets, and the pre-conf
 *   **SGFM Studio Web App:** Our proprietary web-based canvas for controlled, repeatable generation will be enabled in **January**.
 
 ## 🌐 Community & Updates
+This repository is updated constantly with new examples and news.
+
 *   **YouTube:** [@somosgenia](https://youtube.com/@somosgenia)
 *   **Discord:** [Join the Server](https://discord.gg/x7JCg9PDq)
 *   **Website:** [somosgenia.com](https://www.somosgenia.com)
