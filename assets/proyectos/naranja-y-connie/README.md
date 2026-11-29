@@ -8,7 +8,7 @@ Character interaction, stylized lighting, and 3D animation style transfer.
 ### Animation Frames
 | 1 | 2 | 3 |
 | :---: | :---: | :---: |
-| ![Anim 1](dibujos%20animados/Fotos%201-001.jpeg) | ![Anim 2](dibujos%20animados/Fotos%201-002.jpeg) | ![Anim 3](dibujos%20animados/Fotos%201-003.jpeg) |
+| ![Anim 1](imagenes-checkpoints/imagenes-checkpoints-001.jpg) | ![Anim 2](imagenes-checkpoints/imagenes-checkpoints-002.png) | ![Anim 3](imagenes-checkpoints/imagenes-checkpoints-003.jpg) |
 
 ---
 [⬅️ Back to Projects](../)

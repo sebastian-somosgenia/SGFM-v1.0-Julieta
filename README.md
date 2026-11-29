@@ -42,7 +42,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 ### Industrial & Technical Design
 *   ⚙️ **[Motor (Blueprint)](./assets/proyectos/motor)** - Automotive exploded views.
 *   🧃 **[Licuadora](./casos-de-estudio/licuadora)** - Product datasheets and materials.
-*   🎴 **[Tarjetas](./assets/proyectos/tarjetas)** - Testing Style Cards (M6 variations).
+*   🎴 **[Tarjetas](./assets/tarjetas)** - Testing Style Cards (M6 variations).
 
 <div align="center">
   <a href="./assets/proyectos/motor">

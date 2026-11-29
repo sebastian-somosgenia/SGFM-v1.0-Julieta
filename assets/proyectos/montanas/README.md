@@ -4,7 +4,7 @@ Testing the framework's application in wide environmental shots, atmospheric haz
 
 | 1 | 2 | 3 |
 | :---: | :---: | :---: |
-| ![Montaña 1](monta%C3%B1as-001.jpg) | ![Montaña 2](monta%C3%B1as-002.jpg) | ![Montaña 3](monta%C3%B1as-003.jpg) |
+| ![Montaña 1](montanas-001.jpg) | ![Montaña 2](montanas-002.jpg) | ![Montaña 3](montanas-003.jpg) |
 
 ---
 [⬅️ Back to Projects](../)

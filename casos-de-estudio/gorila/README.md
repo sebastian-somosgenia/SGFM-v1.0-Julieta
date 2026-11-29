@@ -4,7 +4,7 @@ Testing deep skin pores, fur micro-details, and dramatic lighting on animal subj
 
 | Portrait | Detail | Lighting |
 | :---: | :---: | :---: |
-| ![Gorila 1](gorila-001.jpg) | ![Gorila 2](gorila-002.jpg) | ![Gorila 3](gorila-003.jpg) |
+| ![Gorila 1](meta/meta-001.jpg) | ![Gorila 2](meta/meta-002.jpg) | ![Gorila 3](meta/meta-003.jpg) |
 
 ---
 [⬅️ Back to Case Studies](../)
