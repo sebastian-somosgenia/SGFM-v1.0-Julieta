@@ -4,7 +4,7 @@
 
 We generated a 20,000-word prompt detailing the Obelisco (Buenos Aires) filled with hundreds of specific micro-scenes, people, and objects. 
 
-**Result:** 100% Cache Adherence. Zero hallucinations. The AI followed the spatial matrix (M5) perfectly.
+**Result:** Zero hallucinations. The AI followed the spatial matrix (M5).
 
 | Overview | Street Level Detail | Micro-Scene |
 | :---: | :---: | :---: |

@@ -1,6 +1,6 @@
 # 🏛️ Architectural Visualization & Material Integrity
 
-**Status:** Visual Showcase (Iteration process kept private for v2.0 Auto-Agent).
+**Status:** Visual Showcase.
 
 This study demonstrates high-end interior visualization, blending cold exterior lighting (rainy forest) with warm interior lighting (fireplace), while maintaining perfect material integrity.
 

@@ -1,5 +1,5 @@
 # SGFM v1.0 - Julieta Framework
-### The End of Stochasticity in AI Image Generation
+### A system for controlled, predictable and repeatable image generation
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24057863.svg)](https://doi.org/10.5281/zenodo.24057863)
@@ -7,14 +7,14 @@
 ## SOMOS GENIA MODULAR FRAMEWORK V1.0 - JULIETA
 
 By Somos Genia
-It is a pleasure for us to present a new perspective in the field of AI, specifically within the framework of image generation. We have designed the Modular v1.0 - Julieta framework. It is used to orchestrate deterministic results based on a technical structure of seven modules; to do this, it draws on the communication system with which the computer was programmed, using the compatible structure and leaving it solely in a rendering/deployment function. Techniques include vector relationship mapping within the context window of multimodal LLM models, natural language iteration, image parameter extraction, and more.
+It is a pleasure for us to present a new perspective in the field of AI, specifically within the framework of image generation. We have designed the Modular v1.0 - Julieta framework. It is used to orchestrate controlled, predictable and repeatable results based on a technical structure of seven modules; to do this, it draws on the communication system with which the computer was programmed, using the compatible structure and leaving it solely in a rendering/deployment function. Techniques include vector relationship mapping within the context window of multimodal LLM models, natural language iteration, image parameter extraction, and more.
 
 Below you will find prompt samples and examples where you can observe the versatility of the method, including realistic images as well as cartoons, blueprints, etc. There will also be video examples that can be iterated using the same prompt.
 
-We are also leaving 3 complimentary style cards so you can start working right away; these cards are pre-tested presets that, through their node configuration, allow you to achieve different image styles without having to resort to a LoRA or external software.
+We are also leaving 3 complimentary style cards so you can start working right away; these cards are pre-tested presets that, through their text configuration, allow you to achieve different image styles without having to resort to a LoRA or external software.
 
 ## 🏆 The Ultimate Proof: "The Obelisk" (20,000-Word Stress Test)
-We pushed the limits of the AI's context window with a massive **20,000-word prompt** describing the Obelisco filled with hundreds of unique micro-scenes. Result: **Zero hallucination. 100% Cache Adherence.**
+We pushed the limits of the AI's context window with a massive **20,000-word prompt** describing the Obelisco filled with hundreds of unique micro-scenes. Result: **Zero hallucination.**
 
 <div align="center">
   <a href="./assets/projects/obelisk">
@@ -95,7 +95,7 @@ Forget about complex setups. The Julieta Framework was designed for pure, access
 *   ❌ **NO IP-Adapters or ControlNet.**
 *   ❌ **NO ComfyUI nodes or complex workflows.**
 
-You only need a standard prompt window (Midjourney, Flux, DALL-E, Stable Diffusion). We give you the exact text structure to force the AI into deterministic behavior.
+You only need a standard prompt window (Midjourney, Flux, DALL-E, Stable Diffusion). We give you the exact text structure to force the AI into controlled, repeatable behavior.
 
 ---
 
@@ -122,7 +122,7 @@ However, if you want the **Shortcut**, the ready-to-use assets, and the pre-conf
 
 ### ⚙️ Enterprise & Studio (Coming Soon)
 *   **Enterprise API & MCP:** Direct backend connection for agencies to automate workflows without token costs. *(Contact for Enterprise Licensing)*.
-*   **SGFM Studio Web App:** Our proprietary web-based canvas for deterministic generation will be enabled in **January**.
+*   **SGFM Studio Web App:** Our proprietary web-based canvas for controlled, repeatable generation will be enabled in **January**.
 
 ## 🌐 Community & Updates
 *   **YouTube:** [@somosgenia](https://youtube.com/@somosgenia)

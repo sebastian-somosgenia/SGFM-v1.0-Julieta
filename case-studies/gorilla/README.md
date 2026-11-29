@@ -1,10 +1,10 @@
-# 🦍 Hyperrealistic Animal Textures
+# 🦍 A system for controlled, predictable and repeatable results
 
-Testing deep skin pores, fur micro-details, and dramatic lighting on animal subjects.
+Gorilla images from several generators: Nano Banana 2.1, Meta, MAI-Image (Copilot), and fast models.
 
-| Portrait | Detail | Lighting |
+| Nano Banana 2.1 | Meta | MAI-Image (Copilot) |
 | :---: | :---: | :---: |
-| ![Gorilla 1](meta/meta-001.jpg) | ![Gorilla 2](meta/meta-002.jpg) | ![Gorilla 3](meta/meta-003.jpg) |
+| ![Nano Banana 2.1](nano-banana-2.1/nano-banana-2.1-001.jpg) | ![Meta](meta/meta-001.jpg) | ![MAI-Image](copilot/copilot-001.jpg) |
 
 
 ## Subfolders
