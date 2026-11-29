@@ -4,4 +4,4 @@
 
 | Datasheet | Render Detail | Exploded View |
 | :---: | :---: | :---: |
-| ![Blender 1](blender-001.jpg) | ![Blender 2](blender-002.jpg) | ![Blender 3](blender-003.jpg) |
+| ![Kitchen Blender 1](kitchen-blender-001.jpg) | ![Kitchen Blender 2](kitchen-blender-002.jpg) | ![Kitchen Blender 3](kitchen-blender-003.jpg) |

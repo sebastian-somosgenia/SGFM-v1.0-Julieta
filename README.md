@@ -21,12 +21,12 @@ We are also leaving 3 complimentary style cards so you can start working right a
   <i>The 3 free style cards (click to open the folder)</i>
 </div>
 
-## 🏆 The Ultimate Proof: "The Obelisk" (20,000-Word Stress Test)
-We pushed the limits of the AI's context window with a massive **20,000-word prompt** describing the Obelisco filled with hundreds of unique micro-scenes. Result: **Zero hallucination.**
+## 🏆 The Ultimate Proof: "The Obelisco" (20,000-Word Stress Test)
+We pushed the limits of the AI's context window with a massive **20,000-word prompt** describing the Obelisco filled with hundreds of unique micro-scenes.
 
 <div align="center">
-  <a href="./assets/projects/obelisk">
-    <img src="assets/projects/obelisk/obelisk-001.jpg" width="600">
+  <a href="./assets/projects/obelisco">
+    <img src="assets/projects/obelisco/obelisco-001.jpg" width="600">
   </a>
   <br>
   <i>Click the image to explore the 20k Prompt Project</i>
@@ -39,7 +39,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 ### Case Studies (R&D)
 *   🏛️ **[Architecture](./case-studies/architecture)** - High-end interior visualization.
 *   🐱 **[Cats](./assets/projects/cats)** - Cat photos and videos.
-*   🦍 **[Gorilla](./case-studies/gorilla)** - Hyperrealistic animal textures.
+*   🦍 **[Gorilla](./case-studies/gorilla)** - A system for controlled, predictable and repeatable results.
 *   🎥 **[Motion](./case-studies/motion)** - VFX, Mocap suits, and anatomical integrity.
 
 <div align="center">
@@ -50,7 +50,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 ### Industrial & Technical Design
 *   ⚙️ **[Engine (Blueprint)](./assets/projects/engine)** - Automotive exploded views.
-*   🧃 **[Blender](./case-studies/blender)** - Product datasheets and materials.
+*   🧃 **[Kitchen Blender](./case-studies/kitchen-blender)** - Product datasheet and industrial design.
 *   🎴 **[Cards](./assets/cards)** - Testing Style Cards (M6 variations).
 
 <div align="center">
@@ -111,6 +111,8 @@ You only need a standard prompt window (Midjourney, Flux, DALL-E, Stable Diffusi
 
 The framework in this repository, including its text and the 3 free style cards, is **Free and Open Source (CC BY-SA 4.0)**. You can use it, read it, and apply it to your own projects forever.
 
+> **Licensing scope:** the framework (its text, documentation and specification) is CC BY-SA 4.0. The example images, videos, prompts and datasheets in `assets/` and `case-studies/` are **not** covered by this license. They are shown for reference only and are not released for reuse.
+
 However, if you want the **Shortcut**, the ready-to-use assets, and the pre-configured logic to save hundreds of hours, we offer the Premium Ecosystem:
 
 🔥 **LAUNCH OFFER: 50% OFF until December 31st. Installments available.**
@@ -139,12 +141,6 @@ However, if you want the **Shortcut**, the ready-to-use assets, and the pre-conf
 
 ## 📚 Citation
 > Martinez, S. (2026). Somos Genia Framework Modular V1.0 - Julieta. Zenodo. https://doi.org/10.5281/zenodo.24057863
-
----
-
----
-
----
 
 ---
 
@@ -199,10 +195,10 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 
 - 🖼️ Images: [mountains-001.jpg](./assets/projects/mountains/mountains-001.jpg), [mountains-002.jpg](./assets/projects/mountains/mountains-002.jpg), [mountains-003.jpg](./assets/projects/mountains/mountains-003.jpg)
 
-### `assets/projects/obelisk/`
+### `assets/projects/obelisco/`
 6 images · 0 videos · 0 texts
 
-- 🖼️ Images: [obelisk-001.jpg](./assets/projects/obelisk/obelisk-001.jpg), [obelisk-002.jpg](./assets/projects/obelisk/obelisk-002.jpg), [obelisk-003.jpg](./assets/projects/obelisk/obelisk-003.jpg), [obelisk-004.jpg](./assets/projects/obelisk/obelisk-004.jpg), [obelisk-005.jpg](./assets/projects/obelisk/obelisk-005.jpg), [obelisk-006.jpg](./assets/projects/obelisk/obelisk-006.jpg)
+- 🖼️ Images: [obelisco-001.jpg](./assets/projects/obelisco/obelisco-001.jpg), [obelisco-002.jpg](./assets/projects/obelisco/obelisco-002.jpg), [obelisco-003.jpg](./assets/projects/obelisco/obelisco-003.jpg), [obelisco-004.jpg](./assets/projects/obelisco/obelisco-004.jpg), [obelisco-005.jpg](./assets/projects/obelisco/obelisco-005.jpg), [obelisco-006.jpg](./assets/projects/obelisco/obelisco-006.jpg)
 
 ### `assets/projects/orange-and-connie/`
 0 images · 1 video · 0 texts
@@ -254,18 +250,18 @@ Everything in the repository, folder by folder. Each link goes directly to the f
 - 📝 [prompt.txt](./case-studies/architecture/prompt.txt)
 - 🖼️ Images: [architecture-001.jpg](./case-studies/architecture/architecture-001.jpg), [architecture-002.jpg](./case-studies/architecture/architecture-002.jpg), [architecture-003.jpg](./case-studies/architecture/architecture-003.jpg), [architecture-004.jpg](./case-studies/architecture/architecture-004.jpg), [architecture-005.jpg](./case-studies/architecture/architecture-005.jpg), [architecture-006.jpg](./case-studies/architecture/architecture-006.jpg), [architecture-007.jpg](./case-studies/architecture/architecture-007.jpg), [architecture-008.jpg](./case-studies/architecture/architecture-008.jpg), [architecture-009.jpg](./case-studies/architecture/architecture-009.jpg), [architecture-010.jpg](./case-studies/architecture/architecture-010.jpg), [architecture-011.jpg](./case-studies/architecture/architecture-011.jpg), [architecture.png](./case-studies/architecture/architecture.png)
 
-### `case-studies/blender/`
+### `case-studies/kitchen-blender/`
 10 images · 0 videos · 1 text · 1 PDF
 
-- 📝 [blender-steps.txt](./case-studies/blender/blender-steps.txt)
-- 📄 [datasheet.pdf](./case-studies/blender/datasheet.pdf)
-- 🖼️ Images: [blender-001.jpg](./case-studies/blender/blender-001.jpg), [blender-002.jpg](./case-studies/blender/blender-002.jpg), [blender-003.jpg](./case-studies/blender/blender-003.jpg), [blender-004.jpg](./case-studies/blender/blender-004.jpg), [blender-005.jpg](./case-studies/blender/blender-005.jpg), [blender-006.jpg](./case-studies/blender/blender-006.jpg), [blender-007.jpg](./case-studies/blender/blender-007.jpg), [blender-008.jpg](./case-studies/blender/blender-008.jpg), [blender-009.jpg](./case-studies/blender/blender-009.jpg), [blender-010.jpg](./case-studies/blender/blender-010.jpg)
+- 📝 [kitchen-blender-steps.txt](./case-studies/kitchen-blender/kitchen-blender-steps.txt)
+- 📄 [datasheet.pdf](./case-studies/kitchen-blender/datasheet.pdf)
+- 🖼️ Images: [kitchen-blender-001.jpg](./case-studies/kitchen-blender/kitchen-blender-001.jpg), [kitchen-blender-002.jpg](./case-studies/kitchen-blender/kitchen-blender-002.jpg), [kitchen-blender-003.jpg](./case-studies/kitchen-blender/kitchen-blender-003.jpg), [kitchen-blender-004.jpg](./case-studies/kitchen-blender/kitchen-blender-004.jpg), [kitchen-blender-005.jpg](./case-studies/kitchen-blender/kitchen-blender-005.jpg), [kitchen-blender-006.jpg](./case-studies/kitchen-blender/kitchen-blender-006.jpg), [kitchen-blender-007.jpg](./case-studies/kitchen-blender/kitchen-blender-007.jpg), [kitchen-blender-008.jpg](./case-studies/kitchen-blender/kitchen-blender-008.jpg), [kitchen-blender-009.jpg](./case-studies/kitchen-blender/kitchen-blender-009.jpg), [kitchen-blender-010.jpg](./case-studies/kitchen-blender/kitchen-blender-010.jpg)
 
 ### `case-studies/gorilla/`
 0 images · 0 videos · 2 texts
 
-- 📝 [prompt-2521.txt](./case-studies/gorilla/prompt-2521.txt)
-- 📝 [prompt-861.txt](./case-studies/gorilla/prompt-861.txt)
+- 📝 [prompt-12482.txt](./case-studies/gorilla/prompt-12482.txt)
+- 📝 [prompt-5371.txt](./case-studies/gorilla/prompt-5371.txt)
 
 ### `case-studies/gorilla/copilot/`
 6 images · 0 videos · 0 texts

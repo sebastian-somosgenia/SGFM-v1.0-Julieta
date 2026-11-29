@@ -1,6 +1,10 @@
 SGFM v1.0 – Julieta Framework
-Copyright (c) 2026 Sebastián Martínez, bajo el nombre Somos Genia
-Licenciado bajo CC BY-SA 4.0. Texto oficial a continuación.
+Copyright (c) 2026 Sebastián Martínez, operating under the name Somos Genia
+Licensed under CC BY-SA 4.0. The official text follows.
+
+Scope: this license applies to the framework (its text, documentation and specification).
+The example images, videos, prompts and datasheets in assets/ and case-studies/ are not
+covered by this license. They are shown for reference only.
 
 Attribution-ShareAlike 4.0 International
 
