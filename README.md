@@ -96,7 +96,7 @@ We pushed the limits of the AI's context window with a massive **20,000-word pro
 
 ---
 
-## 🛡️ Pure Text. Zero Headaches.
+## 🛡️ Pure Text. No Headaches.
 Forget about complex setups. The Julieta Framework was designed for pure, accessible text-based generation.
 
 *   ❌ **NO LoRA training required.**
