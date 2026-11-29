@@ -38,24 +38,23 @@ The Obelisco rendered with fine detail: signage, people, vehicles and architectu
 
 Built for corporate and professional use: product design, architecture, corporate infographics and brand content. Each project shows what the framework demonstrates.
 
-### Case Studies (R&D)
+### Case Studies: Corporate & Professional
+Commercial and professional applications: corporate infographics and architectural visualization, where text must stay legible and the space must look real.
+
 *   🧊 **[3D Editorial](./case-studies/3d)** - Demonstrates corporate communication: clean infographics with consistent typography and color, ready for business use.
 *   🏛️ **[Architecture](./case-studies/architecture)** - Demonstrates adaptation to professional interior design: materials, lighting and camera geometry for high-end architectural visualization.
+
+<div align="center">
+  <a href="./case-studies/3d"><img src="case-studies/3d/3d-001.jpg" width="340"></a>
+  <a href="./case-studies/architecture"><img src="case-studies/architecture/architecture.png" width="340"></a>
+</div>
+
+### Case Studies: Detail & Control
+Fine-detail and repeatability tests: fur, human motion and composition across several generators.
+
 *   🐱 **[Cats](./assets/projects/cats)** - Demonstrates fine fur and pose control across photos and video.
 *   🦍 **[Gorilla](./case-studies/gorilla)** - Demonstrates controlled composition and lighting across several generators, with the same type of subject.
 *   🎥 **[Motion](./case-studies/motion)** - Demonstrates anatomical integrity and studio lighting in human motion.
-
-<div align="center">
-  <a href="./case-studies/3d">
-    <img src="case-studies/3d/3d-001.jpg" width="500">
-  </a>
-</div>
-
-<div align="center">
-  <a href="./case-studies/architecture">
-    <img src="case-studies/architecture/architecture.png" width="500">
-  </a>
-</div>
 
 ### Industrial & Technical Design
 *   ⚙️ **[Engine (Blueprint)](./assets/projects/engine)** - Demonstrates technical drawing precision: exploded views and component geometry.
