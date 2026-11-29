@@ -130,3 +130,151 @@ However, if you want the **Shortcut**, the ready-to-use assets, and the pre-conf
 
 ## 📚 Citation
 > Martinez, S. (2026). Somos Genia Framework Modular V1.0 - Julieta. Zenodo. https://doi.org/10.5281/zenodo.24057863
+
+---
+
+## 🗂️ Índice completo del repositorio
+
+Todo lo que contiene el repo, carpeta por carpeta. Cada enlace lleva al archivo directamente.
+
+### `assets/proyectos/astronauta/`
+3 imágenes · 0 videos · 0 textos
+
+- 🖼️ Imágenes: [astronauta-001.png](./assets/proyectos/astronauta/astronauta-001.png), [astronauta-002.png](./assets/proyectos/astronauta/astronauta-002.png), [astronauta-003.png](./assets/proyectos/astronauta/astronauta-003.png)
+
+### `assets/proyectos/gatos/`
+0 imágenes · 2 videos · 0 textos
+
+- 🎥 [video_01.mp4](./assets/proyectos/gatos/video_01.mp4)
+- 🎥 [video_02.mp4](./assets/proyectos/gatos/video_02.mp4)
+
+### `assets/proyectos/gatos/fotos-1/`
+6 imágenes · 0 videos · 0 textos
+
+- 🖼️ Imágenes: [fotos-1-001.jpeg](./assets/proyectos/gatos/fotos-1/fotos-1-001.jpeg), [fotos-1-002.jpeg](./assets/proyectos/gatos/fotos-1/fotos-1-002.jpeg), [fotos-1-003.jpeg](./assets/proyectos/gatos/fotos-1/fotos-1-003.jpeg), [fotos-1-004.jpeg](./assets/proyectos/gatos/fotos-1/fotos-1-004.jpeg), [fotos-1-005.jpeg](./assets/proyectos/gatos/fotos-1/fotos-1-005.jpeg), [fotos-1-006.jpeg](./assets/proyectos/gatos/fotos-1/fotos-1-006.jpeg)
+
+### `assets/proyectos/gatos/fotos-2/`
+8 imágenes · 0 videos · 0 textos
+
+- 🖼️ Imágenes: [fotos-2-001.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-001.jpeg), [fotos-2-002.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-002.jpeg), [fotos-2-003.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-003.jpeg), [fotos-2-004.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-004.jpeg), [fotos-2-005.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-005.jpeg), [fotos-2-006.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-006.jpeg), [fotos-2-007.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-007.jpeg), [fotos-2-008.jpeg](./assets/proyectos/gatos/fotos-2/fotos-2-008.jpeg)
+
+### `assets/proyectos/guerrero/`
+12 imágenes · 1 videos · 0 textos
+
+- 🎥 [video_01.mp4](./assets/proyectos/guerrero/video_01.mp4)
+- 🖼️ Imágenes: [guerrero-001.webp](./assets/proyectos/guerrero/guerrero-001.webp), [guerrero-002.webp](./assets/proyectos/guerrero/guerrero-002.webp), [guerrero-003.webp](./assets/proyectos/guerrero/guerrero-003.webp), [guerrero-004.webp](./assets/proyectos/guerrero/guerrero-004.webp), [guerrero-005.webp](./assets/proyectos/guerrero/guerrero-005.webp), [guerrero-006.webp](./assets/proyectos/guerrero/guerrero-006.webp), [guerrero-007.jpg](./assets/proyectos/guerrero/guerrero-007.jpg), [guerrero-008.webp](./assets/proyectos/guerrero/guerrero-008.webp), [guerrero-009.webp](./assets/proyectos/guerrero/guerrero-009.webp), [guerrero-010.webp](./assets/proyectos/guerrero/guerrero-010.webp), [guerrero-011.jpg](./assets/proyectos/guerrero/guerrero-011.jpg), [guerrero-012.jpg](./assets/proyectos/guerrero/guerrero-012.jpg)
+
+### `assets/proyectos/montanas/`
+3 imágenes · 0 videos · 0 textos
+
+- 🖼️ Imágenes: [montanas-001.jpg](./assets/proyectos/montanas/montanas-001.jpg), [montanas-002.jpg](./assets/proyectos/montanas/montanas-002.jpg), [montanas-003.jpg](./assets/proyectos/montanas/montanas-003.jpg)
+
+### `assets/proyectos/motor/`
+3 imágenes · 0 videos · 0 textos
+
+- 🖼️ Imágenes: [motor_001.jpg](./assets/proyectos/motor/motor_001.jpg), [motor_002.jpg](./assets/proyectos/motor/motor_002.jpg), [motor_003.jpg](./assets/proyectos/motor/motor_003.jpg)
+
+### `assets/proyectos/naranja-y-connie/`
+0 imágenes · 1 videos · 0 textos
+
+- 🎥 [video_01.mp4](./assets/proyectos/naranja-y-connie/video_01.mp4)
+
+### `assets/proyectos/naranja-y-connie/dibujos-animados/`
+0 imágenes · 5 videos · 0 textos
+
+- 🎥 [video_01.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video_01.mp4)
+- 🎥 [video_02.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video_02.mp4)
+- 🎥 [video_03.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video_03.mp4)
+- 🎥 [video_04.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video_04.mp4)
+- 🎥 [video_05.mp4](./assets/proyectos/naranja-y-connie/dibujos-animados/video_05.mp4)
+
+### `assets/proyectos/naranja-y-connie/imagenes-checkpoints/`
+8 imágenes · 0 videos · 0 textos
+
+- 🖼️ Imágenes: [imagenes-checkpoints-001.jpg](./assets/proyectos/naranja-y-connie/imagenes-checkpoints/imagenes-checkpoints-001.jpg), [imagenes-checkpoints-002.png](./assets/proyectos/naranja-y-connie/imagenes-checkpoints/imagenes-checkpoints-002.png), [imagenes-checkpoints-003.jpg](./assets/proyectos/naranja-y-connie/imagenes-checkpoints/imagenes-checkpoints-003.jpg), [imagenes-checkpoints-004.webp](./assets/proyectos/naranja-y-connie/imagenes-checkpoints/imagenes-checkpoints-004.webp), [imagenes-checkpoints-005.jpg](./assets/proyectos/naranja-y-connie/imagenes-checkpoints/imagenes-checkpoints-005.jpg), [imagenes-checkpoints-006.webp](./assets/proyectos/naranja-y-connie/imagenes-checkpoints/imagenes-checkpoints-006.webp), [imagenes-checkpoints-007.jpeg](./assets/proyectos/naranja-y-connie/imagenes-checkpoints/imagenes-checkpoints-007.jpeg), [portada.jpg](./assets/proyectos/naranja-y-connie/imagenes-checkpoints/portada.jpg)
+
+### `assets/proyectos/obelisco/`
+6 imágenes · 0 videos · 0 textos
+
+- 🖼️ Imágenes: [obelisco-001.jpg](./assets/proyectos/obelisco/obelisco-001.jpg), [obelisco-002.jpg](./assets/proyectos/obelisco/obelisco-002.jpg), [obelisco-003.jpg](./assets/proyectos/obelisco/obelisco-003.jpg), [obelisco-004.jpg](./assets/proyectos/obelisco/obelisco-004.jpg), [obelisco-005.jpg](./assets/proyectos/obelisco/obelisco-005.jpg), [obelisco-006.jpg](./assets/proyectos/obelisco/obelisco-006.jpg)
+
+### `assets/proyectos/robots/`
+6 imágenes · 1 videos · 0 textos
+
+- 🎥 [video_01.mp4](./assets/proyectos/robots/video_01.mp4)
+- 🖼️ Imágenes: [robots-001.png](./assets/proyectos/robots/robots-001.png), [robots-002.png](./assets/proyectos/robots/robots-002.png), [robots-003.png](./assets/proyectos/robots/robots-003.png), [robots-004.png](./assets/proyectos/robots/robots-004.png), [robots-005.png](./assets/proyectos/robots/robots-005.png), [robots-006.png](./assets/proyectos/robots/robots-006.png)
+
+### `assets/proyectos/samurai/`
+7 imágenes · 2 videos · 0 textos
+
+- 🎥 [video_01.mp4](./assets/proyectos/samurai/video_01.mp4)
+- 🎥 [video_02.mp4](./assets/proyectos/samurai/video_02.mp4)
+- 🖼️ Imágenes: [portada.webp](./assets/proyectos/samurai/portada.webp), [samurai-001.webp](./assets/proyectos/samurai/samurai-001.webp), [samurai-002.webp](./assets/proyectos/samurai/samurai-002.webp), [samurai-003.webp](./assets/proyectos/samurai/samurai-003.webp), [samurai-004.webp](./assets/proyectos/samurai/samurai-004.webp), [samurai-005.webp](./assets/proyectos/samurai/samurai-005.webp), [samurai-006.webp](./assets/proyectos/samurai/samurai-006.webp)
+
+### `assets/tarjetas/`
+3 imágenes · 0 videos · 0 textos
+
+- 🖼️ Imágenes: [tarjetas-001.jpg](./assets/tarjetas/tarjetas-001.jpg), [tarjetas-002.jpg](./assets/tarjetas/tarjetas-002.jpg), [tarjetas-003.jpg](./assets/tarjetas/tarjetas-003.jpg)
+
+### `assets/tarjetas/tipos/`
+4 imágenes · 0 videos · 0 textos
+
+- 🖼️ Imágenes: [tipos-001.webp](./assets/tarjetas/tipos/tipos-001.webp), [tipos-002.webp](./assets/tarjetas/tipos/tipos-002.webp), [tipos-003.webp](./assets/tarjetas/tipos/tipos-003.webp), [tipos-004.webp](./assets/tarjetas/tipos/tipos-004.webp)
+
+### `casos-de-estudio/3d/`
+3 imágenes · 0 videos · 1 textos
+
+- 📝 [prompt.txt](./casos-de-estudio/3d/prompt.txt)
+- 🖼️ Imágenes: [3d_001.jpg](./casos-de-estudio/3d/3d_001.jpg), [3d_002.jpg](./casos-de-estudio/3d/3d_002.jpg), [3d_003.jpg](./casos-de-estudio/3d/3d_003.jpg)
+
+### `casos-de-estudio/architecture/`
+12 imágenes · 0 videos · 1 textos
+
+- 📝 [prompt.txt](./casos-de-estudio/architecture/prompt.txt)
+- 🖼️ Imágenes: [architecture-001.jpg](./casos-de-estudio/architecture/architecture-001.jpg), [architecture-002.jpg](./casos-de-estudio/architecture/architecture-002.jpg), [architecture-003.jpg](./casos-de-estudio/architecture/architecture-003.jpg), [architecture-004.jpg](./casos-de-estudio/architecture/architecture-004.jpg), [architecture-005.jpg](./casos-de-estudio/architecture/architecture-005.jpg), [architecture-006.jpg](./casos-de-estudio/architecture/architecture-006.jpg), [architecture-007.jpg](./casos-de-estudio/architecture/architecture-007.jpg), [architecture-008.jpg](./casos-de-estudio/architecture/architecture-008.jpg), [architecture-009.jpg](./casos-de-estudio/architecture/architecture-009.jpg), [architecture-010.jpg](./casos-de-estudio/architecture/architecture-010.jpg), [architecture-011.jpg](./casos-de-estudio/architecture/architecture-011.jpg), [architecture.png](./casos-de-estudio/architecture/architecture.png)
+
+### `casos-de-estudio/gorila/`
+0 imágenes · 0 videos · 2 textos
+
+- 📝 [prompt_2521.txt](./casos-de-estudio/gorila/prompt_2521.txt)
+- 📝 [prompt_861.txt](./casos-de-estudio/gorila/prompt_861.txt)
+
+### `casos-de-estudio/gorila/copiloto/`
+6 imágenes · 0 videos · 0 textos
+
+- 🖼️ Imágenes: [copiloto-001.jpg](./casos-de-estudio/gorila/copiloto/copiloto-001.jpg), [copiloto-002.jpg](./casos-de-estudio/gorila/copiloto/copiloto-002.jpg), [copiloto-003.jpg](./casos-de-estudio/gorila/copiloto/copiloto-003.jpg), [copiloto-004.jpg](./casos-de-estudio/gorila/copiloto/copiloto-004.jpg), [copiloto-005.jpg](./casos-de-estudio/gorila/copiloto/copiloto-005.jpg), [copiloto-006.jpg](./casos-de-estudio/gorila/copiloto/copiloto-006.jpg)
+
+### `casos-de-estudio/gorila/meta/`
+6 imágenes · 0 videos · 0 textos
+
+- 🖼️ Imágenes: [meta-001.jpg](./casos-de-estudio/gorila/meta/meta-001.jpg), [meta-002.jpg](./casos-de-estudio/gorila/meta/meta-002.jpg), [meta-003.jpg](./casos-de-estudio/gorila/meta/meta-003.jpg), [meta-004.jpg](./casos-de-estudio/gorila/meta/meta-004.jpg), [meta-005.jpg](./casos-de-estudio/gorila/meta/meta-005.jpg), [meta-006.jpg](./casos-de-estudio/gorila/meta/meta-006.jpg)
+
+### `casos-de-estudio/gorila/modelos-fast/`
+24 imágenes · 0 videos · 0 textos
+
+- 🖼️ Imágenes: [modelos-fast-001.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-001.jpg), [modelos-fast-002.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-002.jpg), [modelos-fast-003.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-003.jpg), [modelos-fast-004.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-004.jpg), [modelos-fast-005.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-005.jpg), [modelos-fast-006.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-006.jpg), [modelos-fast-007.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-007.jpg), [modelos-fast-008.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-008.jpg), [modelos-fast-009.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-009.jpg), [modelos-fast-010.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-010.jpg), [modelos-fast-011.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-011.jpg), [modelos-fast-012.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-012.jpg), [modelos-fast-013.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-013.jpg), [modelos-fast-014.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-014.jpg), [modelos-fast-015.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-015.jpg), [modelos-fast-016.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-016.jpg), [modelos-fast-017.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-017.jpg), [modelos-fast-018.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-018.jpg), [modelos-fast-019.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-019.jpg), [modelos-fast-020.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-020.jpg), [modelos-fast-021.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-021.jpg), [modelos-fast-022.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-022.jpg), [modelos-fast-023.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-023.jpg), [modelos-fast-024.jpg](./casos-de-estudio/gorila/modelos-fast/modelos-fast-024.jpg)
+
+### `casos-de-estudio/gorila/nano-banana-2.1/`
+6 imágenes · 0 videos · 0 textos
+
+- 🖼️ Imágenes: [nano-banana-2.1-001.jpg](./casos-de-estudio/gorila/nano-banana-2.1/nano-banana-2.1-001.jpg), [nano-banana-2.1-002.jpg](./casos-de-estudio/gorila/nano-banana-2.1/nano-banana-2.1-002.jpg), [nano-banana-2.1-003.jpg](./casos-de-estudio/gorila/nano-banana-2.1/nano-banana-2.1-003.jpg), [nano-banana-2.1-004.jpg](./casos-de-estudio/gorila/nano-banana-2.1/nano-banana-2.1-004.jpg), [nano-banana-2.1-005.jpg](./casos-de-estudio/gorila/nano-banana-2.1/nano-banana-2.1-005.jpg), [nano-banana-2.1-006.jpg](./casos-de-estudio/gorila/nano-banana-2.1/nano-banana-2.1-006.jpg)
+
+### `casos-de-estudio/gorila/videos/`
+0 imágenes · 2 videos · 0 textos
+
+- 🎥 [video_prompt_01.mp4](./casos-de-estudio/gorila/videos/video_prompt_01.mp4)
+- 🎥 [video_prompt_02.mp4](./casos-de-estudio/gorila/videos/video_prompt_02.mp4)
+
+### `casos-de-estudio/licuadora/`
+10 imágenes · 0 videos · 1 textos
+
+- 📝 [pasos_licuadora.txt](./casos-de-estudio/licuadora/pasos_licuadora.txt)
+- 🖼️ Imágenes: [licuadora-001.jpg](./casos-de-estudio/licuadora/licuadora-001.jpg), [licuadora-002.jpg](./casos-de-estudio/licuadora/licuadora-002.jpg), [licuadora-003.jpg](./casos-de-estudio/licuadora/licuadora-003.jpg), [licuadora-004.jpg](./casos-de-estudio/licuadora/licuadora-004.jpg), [licuadora-005.jpg](./casos-de-estudio/licuadora/licuadora-005.jpg), [licuadora-006.jpg](./casos-de-estudio/licuadora/licuadora-006.jpg), [licuadora-007.jpg](./casos-de-estudio/licuadora/licuadora-007.jpg), [licuadora-008.jpg](./casos-de-estudio/licuadora/licuadora-008.jpg), [licuadora-009.jpg](./casos-de-estudio/licuadora/licuadora-009.jpg), [licuadora-010.jpg](./casos-de-estudio/licuadora/licuadora-010.jpg)
+
+### `casos-de-estudio/motion/`
+3 imágenes · 0 videos · 1 textos
+
+- 📝 [prompt.txt](./casos-de-estudio/motion/prompt.txt)
+- 🖼️ Imágenes: [motion_001.jpg](./casos-de-estudio/motion/motion_001.jpg), [motion_002.jpg](./casos-de-estudio/motion/motion_002.jpg), [motion_003.jpg](./casos-de-estudio/motion/motion_003.jpg)
+
+**Total:** 139 imágenes · 14 videos · 6 textos

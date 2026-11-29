@@ -4,7 +4,7 @@ This folder contains 24 images generated using "Fast" (low-latency) models. The 
 
 | 1 | 2 | 3 | 4 |
 | :---: | :---: | :---: | :---: |
-| ![Model 1](modelos%20fast-001.jpg) | ![Model 2](modelos%20fast-002.jpg) | ![Model 3](modelos%20fast-003.jpg) | ![Model 4](modelos%20fast-004.jpg) |
+| ![Model 1](modelos-fast-001.jpg) | ![Model 2](modelos-fast-002.jpg) | ![Model 3](modelos-fast-003.jpg) | ![Model 4](modelos-fast-004.jpg) |
 
 *(Explore the rest of the 24 images in the folder).*
 
