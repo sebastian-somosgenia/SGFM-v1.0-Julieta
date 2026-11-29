@@ -36,12 +36,20 @@ The Obelisco rendered with fine detail: signage, people, vehicles and architectu
 
 ## 🖼️ The Gallery: Engine-Agnostic Projects
 
+Built for corporate and professional use: product design, architecture, corporate infographics and brand content. Each project shows what the framework demonstrates.
+
 ### Case Studies (R&D)
-*   🧊 **[3D Editorial](./case-studies/3d)** - Commercial infographics and corporate rendering.
-*   🏛️ **[Architecture](./case-studies/architecture)** - High-end interior visualization.
-*   🐱 **[Cats](./assets/projects/cats)** - Cat photos and videos.
-*   🦍 **[Gorilla](./case-studies/gorilla)** - A system for controlled, predictable and repeatable results.
-*   🎥 **[Motion](./case-studies/motion)** - VFX, Mocap suits, and anatomical integrity.
+*   🧊 **[3D Editorial](./case-studies/3d)** - Demonstrates corporate communication: clean infographics with consistent typography and color, ready for business use.
+*   🏛️ **[Architecture](./case-studies/architecture)** - Demonstrates adaptation to professional interior design: materials, lighting and camera geometry for high-end architectural visualization.
+*   🐱 **[Cats](./assets/projects/cats)** - Demonstrates fine fur and pose control across photos and video.
+*   🦍 **[Gorilla](./case-studies/gorilla)** - Demonstrates controlled composition and lighting across several generators, with the same type of subject.
+*   🎥 **[Motion](./case-studies/motion)** - Demonstrates anatomical integrity and studio lighting in human motion.
+
+<div align="center">
+  <a href="./case-studies/3d">
+    <img src="case-studies/3d/3d-001.jpg" width="500">
+  </a>
+</div>
 
 <div align="center">
   <a href="./case-studies/architecture">
@@ -50,9 +58,9 @@ The Obelisco rendered with fine detail: signage, people, vehicles and architectu
 </div>
 
 ### Industrial & Technical Design
-*   ⚙️ **[Engine (Blueprint)](./assets/projects/engine)** - Automotive exploded views.
-*   🧃 **[Kitchen Blender](./case-studies/kitchen-blender)** - Product datasheet and industrial design.
-*   🎴 **[Cards](./assets/cards)** - Testing Style Cards (M6 variations).
+*   ⚙️ **[Engine (Blueprint)](./assets/projects/engine)** - Demonstrates technical drawing precision: exploded views and component geometry.
+*   🧃 **[Kitchen Blender](./case-studies/kitchen-blender)** - Demonstrates product and industrial design: datasheet pages, materials and product presentation for companies.
+*   🎴 **[Cards](./assets/cards)** - Demonstrates that a text configuration alone changes the render style (M6).
 
 <div align="center">
   <a href="./assets/projects/engine">
@@ -61,20 +69,13 @@ The Obelisco rendered with fine detail: signage, people, vehicles and architectu
 </div>
 
 ### Characters & Creatures
-*   🥷 **[Samurai](./assets/projects/samurai)** - Armor textures, motion, and cultural accuracy.
-*   ⚔️ **[Warrior](./assets/projects/warrior)** - Combat poses and dynamic lighting.
-*   🤖 **[Robots](./assets/projects/robots)** - Hard surface modeling and LED reflections.
-
-<div align="center">
-  <a href="./assets/projects/samurai">
-    <img src="assets/projects/samurai/cover.webp" width="500">
-  </a>
-</div>
+*   ⚔️ **[Warrior](./assets/projects/warrior)** - Demonstrates dynamic poses and armor reflections under dramatic light.
+*   🤖 **[Robots](./assets/projects/robots)** - Demonstrates hard-surface detail and LED reflections.
 
 ### Sci-Fi & Environments
-*   👨‍🚀 **[Astronaut](./assets/projects/astronaut)** - Spacesuit materials and sci-fi lighting.
-*   🏔️ **[Mountains](./assets/projects/mountains)** - Landscapes and atmospheric perspective.
-*   🦊 **[Orange and Connie](./assets/projects/orange-and-connie)** - Stylized character animation.
+*   👨‍🚀 **[Astronaut](./assets/projects/astronaut)** - Demonstrates material detail and sci-fi lighting.
+*   🏔️ **[Mountains](./assets/projects/mountains)** - Demonstrates atmospheric perspective in landscapes.
+*   🦊 **[Orange and Connie](./assets/projects/orange-and-connie)** - Demonstrates stylized character animation across cartoon styles.
 
 <div align="center">
   <a href="./assets/projects/orange-and-connie">
