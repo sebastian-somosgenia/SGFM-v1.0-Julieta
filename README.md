@@ -11,6 +11,8 @@ It is a pleasure for us to present a new perspective in the field of AI, specifi
 
 Below you will find prompt samples and examples where you can observe the versatility of the method, including realistic images as well as cartoons, blueprints, etc. There will also be video examples that can be iterated using the same prompt.
 
+The case studies include their prompts. The framework and the 3 free style cards are available for download in this repository, so you can start iterating right away.
+
 We are also leaving 3 complimentary style cards so you can start working right away; these cards are pre-tested presets that, through their text configuration, allow you to achieve different image styles without having to resort to a LoRA or external software.
 
 <div align="center">
