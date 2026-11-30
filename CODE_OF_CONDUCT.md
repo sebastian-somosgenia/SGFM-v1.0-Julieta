@@ -1,1 +1,1 @@
-Our community is dedicated to providing a harassment-free experience for everyone. We do not tolerate harassment of participants in any form. Be respectful, and help each other build better professional images.
+Our community is dedicated to providing a harassment-free experience for everyone. We do not tolerate harassment of participants in any form. Be respectful, be professional, and help each other build better images. Any violation of these rules will result in a permanent ban
