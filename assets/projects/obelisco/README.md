@@ -15,4 +15,3 @@ A scene of Buenos Aires built around the Obelisco, rendered with fine detail: st
 ![Obelisco 5](obelisco-005.jpg)
 ---
 [⬅️ Back to Projects](../)
-pp
