@@ -103,33 +103,26 @@ Forget about complex setups. The Julieta Framework was designed for pure, access
 
 You only need a standard prompt window (Midjourney, Flux, DALL-E, Stable Diffusion). We give you the exact text structure to force the AI into controlled, repeatable behavior.
 
----
+## 📚 Documentation & Premium Ecosystem
 
-## 🎁 The Premium Shortcut (What you get)
+The core methodology in this repository is **Free and Open Source (CC BY-SA 4.0)**. You can use it, read it, and apply it to your own projects forever.
 
-The framework in this repository, including its text and the 3 free style cards, is **Free and Open Source (CC BY-SA 4.0)**. You can use it, read it, and apply it to your own projects forever.
+However, for professionals and institutions seeking the complete implementation guide, we offer the official premium resources:
 
-> **Licensing scope:** the framework (its text, documentation and specification) is CC BY-SA 4.0. The example images, videos, prompts and datasheets in `assets/` and `case-studies/` are **not** covered by this license. They are shown for reference only and are not released for reuse.
+*   📘 **[Get the Official Manual (Spanish)](https://4441142908390.gumroad.com/l/pyinws)**
+*   📘 **[Get the Official Manual (English)](https://4441142908390.gumroad.com/l/eezgod)**
 
-However, if you want the **Shortcut**, the ready-to-use assets, and the pre-configured logic to save hundreds of hours, we offer the Premium Ecosystem:
-
-🔥 **LAUNCH OFFER: 50% OFF until December 31st. Installments available.**
-
-👉 **[Get the Spanish Bundle (Castellano) on Gumroad](https://4441142908390.gumroad.com/l/pyinws)**
-👉 **[Get the English Bundle on Gumroad](https://4441142908390.gumroad.com/l/eezgod)**
-*(Or visit our profile at [somosgenia.gumroad.com](https://somosgenia.gumroad.com))*
-
-**What's inside the Premium Bundle?**
-1.  📘 **The Official Manual:** 147 pages of step-by-step methodology, explaining the framework.
-2.  🎨 **25 Style Cards:** The full collection to unlock specific aesthetics. (The 3 free cards are already included in this repository.)
-3.  📝 **Chapter 2 Prompts:** The chapter that explains the framework, with ready-to-use prompts.
-4.  💬 **Private Discord Access:** Join our community of researchers and designers.
+**The Premium Bundle includes:**
+1.  **The Official Manual:** 147 pages of step-by-step methodology and visual examples.
+2.  **25 Style Cards:** To start iterating immediately, plus the full collection of 25 Style Cards.
+3.  **Chapter 2 Prompts:** Ready-to-use technical prompts.
+4.  **Private Discord Access:** Join our community of researchers and designers.
 
 *(Note: The manual, style cards, and prompt structures are protected under copyright. Commercial resale of the assets is prohibited, but you retain 100% commercial rights to the images you generate).*
 
 ### ⚙️ Enterprise & Studio (Coming Soon)
 *   **Enterprise API & MCP:** Direct backend connection for agencies to automate workflows without token costs. *(Contact for Enterprise Licensing)*.
-*   **SGFM Studio Web App:** Our proprietary web-based canvas for controlled, repeatable generation will be enabled in **January**.
+*   **SGFM Studio Web App:** Our proprietary web-based generation will be enabled in **January**.
 
 ## 🌐 Community & Updates
 This repository is updated constantly with new examples and news.
