@@ -114,7 +114,7 @@ However, for professionals and institutions seeking the complete implementation 
 
 **The Premium Bundle includes:**
 1.  **The Official Manual:** 147 pages of step-by-step methodology and visual examples.
-2.  **3 FREE Style Cards (Gift):** **25 Style Cards** with specific aesthetics.
+2.  **25 Style Cards** with specific aesthetics.
 3.  **Chapter 2 Prompts:** Ready-to-use technical prompts.
 4.  **Private Discord Access:** Join our community of researchers and designers.
 
