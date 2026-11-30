@@ -6,6 +6,7 @@ A scene of Buenos Aires built around the Obelisco, rendered with fine detail: st
 
 <div align="center">
   <video src="obelisco-001.mp4" controls width="720"></video>
+  <video src="https://github.com/sebastian-somosgenia/SGFM-v1.0-Julieta/raw/refs/heads/main/assets/projects/obelisco/obelisco-001.mp4" controls width="100%"></video>
 </div>
 
 ## 🖼️ Stills
