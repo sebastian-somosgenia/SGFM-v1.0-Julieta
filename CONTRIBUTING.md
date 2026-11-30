@@ -1,0 +1,1 @@
+Thank you for your interest in the Julieta Framework. If you want to contribute, please open an Issue first to discuss your idea. We do not accept Pull Requests that modify the core methodology, the license, or the paid assets. You are welcome to share your own Case Studies in the Discussions tab.
