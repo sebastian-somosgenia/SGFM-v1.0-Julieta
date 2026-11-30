@@ -121,10 +121,9 @@ However, if you want the **Shortcut**, the ready-to-use assets, and the pre-conf
 
 **What's inside the Premium Bundle?**
 1.  📘 **The Official Manual:** 147 pages of step-by-step methodology, explaining the framework.
-2.  🧠 **The Skill:** A pre-configured skill that anchors the AI to the Julieta Methodology instantly.
-3.  🎨 **25 Style Cards:** The full collection to unlock specific aesthetics. (The 3 free cards are already included in this repository.)
-4.  📝 **Chapter 2 Prompts:** The chapter that explains the framework, with ready-to-use prompts.
-5.  💬 **Private Discord Access:** Join our community of researchers and designers.
+2.  🎨 **25 Style Cards:** The full collection to unlock specific aesthetics. (The 3 free cards are already included in this repository.)
+3.  📝 **Chapter 2 Prompts:** The chapter that explains the framework, with ready-to-use prompts.
+4.  💬 **Private Discord Access:** Join our community of researchers and designers.
 
 *(Note: The manual, style cards, and prompt structures are protected under copyright. Commercial resale of the assets is prohibited, but you retain 100% commercial rights to the images you generate).*
 
