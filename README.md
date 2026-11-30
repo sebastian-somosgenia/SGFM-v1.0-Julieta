@@ -16,9 +16,9 @@ The case studies include their prompts. The framework and the 3 free style cards
 We are also leaving 3 complimentary style cards so you can start working right away; these cards are pre-tested presets that, through their text configuration, allow you to achieve different image styles without having to resort to a LoRA or external software.
 
 <div align="center">
-  <a href="./assets/cards"><img src="assets/cards/cards-001.jpg" width="210"></a>
-  <a href="./assets/cards"><img src="assets/cards/cards-002.jpg" width="210"></a>
-  <a href="./assets/cards"><img src="assets/cards/cards-003.jpg" width="210"></a>
+  <a href="./assets/cards"><img src="assets/cards/cards-001.jpg" width="190"></a>
+  <a href="./assets/cards"><img src="assets/cards/cards-002.jpg" width="190"></a>
+  <a href="./assets/cards"><img src="assets/cards/cards-003.jpg" width="190"></a>
   <br>
   <i>The 3 free style cards (click to open the folder)</i>
 </div>
